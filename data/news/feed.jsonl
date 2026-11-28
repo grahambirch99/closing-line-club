@@ -295,3 +295,4 @@
 {"kind": "qb", "source": "sleeper", "team": "SF", "player": "Brock Purdy", "pos": "QB", "text": "Brock Purdy (SF QB) status questionable -> out [Ankle]", "at": "2026-11-27T22:37:09.262997+00:00"}
 {"kind": "injury", "team": "", "player": "Mike Evans", "pos": "", "source": "rotoworld-fb", "text": "Mike Evans (Achilles) questionable vs. Seahawks", "at": "2026-11-27T23:01:44.719744+00:00"}
 {"kind": "injury", "team": "", "player": "Davis Allen", "pos": "", "source": "rotoworld-fb", "text": "McVay: Davis Allen (ankle) to be placed on IR", "at": "2026-11-28T17:00:57.427769+00:00"}
+{"kind": "injury", "team": "", "player": "Brock Bowers", "pos": "", "source": "rapsheet", "text": "The Raiders sign TE Carter Runyon to their active roster, with Brock Bowers questionable once again.", "at": "2026-11-28T21:41:31.181724+00:00"}
