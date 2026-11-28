@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T02:35:55Z",
+ "generated_at": "2026-11-28T22:05:36Z",
  "current_week": 12,
  "weeks": [
   {
    "week": 12,
    "dates": "Nov 26\u201330",
    "record": {
-    "w": 7,
+    "w": 8,
     "l": 6,
     "p": 0,
     "units": 0.21,
@@ -30,7 +30,7 @@
     "n_clv_any": 0
    },
    "clv_record": {
-    "w": 7,
+    "w": 8,
     "l": 6,
     "p": 0,
     "units": 0.21,
@@ -425,8 +425,8 @@
      "edge": null,
      "worst": "",
      "analysis": "Wind Unders angle (paper): forecast 13.6 mph at kickoff.",
-     "status": "pending",
-     "actual": "",
+     "status": "W",
+     "actual": "final total 32 vs 37.5",
      "clv": null,
      "units": null,
      "posted": "2026-11-26T23:54:00Z",
