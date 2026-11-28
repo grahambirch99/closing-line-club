@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-11-28T21:41:31.181724+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "The Raiders sign TE Carter Runyon to their active roster, with Brock Bowers questionable once again."
+  },
+  {
    "at": "2026-11-28T17:00:57.427769+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Colston Loveland (knee) ruled out vs. Lions"
-  },
-  {
-   "at": "2026-11-26T14:19:17.455634+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Christian Watson in concussion protocol Thursday"
   }
  ]
 }
