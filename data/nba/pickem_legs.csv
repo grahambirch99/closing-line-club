@@ -567,7 +567,7 @@ pk-2f2c60fafd-un-point-bilalcoulibaly-8.5,nba,2026-11-28T21:10:01Z,2026-11-28T22
 pk-2f2c60fafd-un-point-jalensuggs-12.5,nba,2026-11-28T21:10:01Z,2026-11-28T22:10:00Z,Orlando Magic @ Washington Wizards,underdog,player_points,Jalen Suggs,12.5,Under,0.5454,Pinnacle,0,356,,W,11
 pk-2f2c60fafd-un-rebou-alexsarr-7.5,nba,2026-11-28T21:10:01Z,2026-11-28T22:10:00Z,Orlando Magic @ Washington Wizards,underdog,player_rebounds,Alex Sarr,7.5,Under,0.5575,Pinnacle,0,356,0.5173,W,4
 pk-638cefeed6-pr-assis-ajaymitchell-3.5,nba,2026-11-29T00:10:04Z,2026-11-29T01:10:00Z,Oklahoma City Thunder @ Milwaukee Bucks,prizepicks,player_assists,Ajay Mitchell,3.5,Over,0.5448,Pinnacle,0,360,,W,6
-pk-c4b53c6aeb-pr-assis-kevindurant-4,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_assists,Kevin Durant,4,Under,0.5544,Kalshi,0,361,,pending,
-pk-c4b53c6aeb-pr-point-tarieason-9.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Tari Eason,9.5,Under,0.5439,Pinnacle,0,361,,pending,
-pk-c4b53c6aeb-pr-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,,pending,
-pk-c4b53c6aeb-un-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,underdog,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,,pending,
+pk-c4b53c6aeb-pr-assis-kevindurant-4,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_assists,Kevin Durant,4,Under,0.5544,Kalshi,0,361,0.5544,P,4
+pk-c4b53c6aeb-pr-point-tarieason-9.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Tari Eason,9.5,Under,0.5439,Pinnacle,0,361,0.5439,L,15
+pk-c4b53c6aeb-pr-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,0.5497,W,6
+pk-c4b53c6aeb-un-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,underdog,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,0.5497,W,6
