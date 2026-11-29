@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-11-29T19:39:36.347955+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Bengals WR Tee Higgins, questionable with a hamstring injury, is officially inactive. Coach Zac Taylor had expressed a belief that he would go. Instead, caution."
+  },
+  {
    "at": "2026-11-28T21:41:31.181724+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Colston Loveland (CHI TE) status questionable -> out [Knee]"
-  },
-  {
-   "at": "2026-11-26T18:51:32.891463+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Colston Loveland (knee) ruled out vs. Lions"
   }
  ]
 }
