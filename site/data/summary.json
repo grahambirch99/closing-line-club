@@ -1609,6 +1609,12 @@
    "week": 12,
    "label": "Broncos at Steelers: Under 37.5 points",
    "units": 20.25
+  },
+  {
+   "id": "wind-eaa993c3d62d6b5aeb6142cdd7862fd5-39.5",
+   "week": 12,
+   "label": "Raiders at Browns: Under 39.5 points",
+   "units": 20.25
   }
  ],
  "clv_by_week": [
