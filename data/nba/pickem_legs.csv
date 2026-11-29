@@ -571,3 +571,6 @@ pk-c4b53c6aeb-pr-assis-kevindurant-4,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:0
 pk-c4b53c6aeb-pr-point-tarieason-9.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Tari Eason,9.5,Under,0.5439,Pinnacle,0,361,0.5439,L,15
 pk-c4b53c6aeb-pr-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,0.5497,W,6
 pk-c4b53c6aeb-un-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,underdog,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,0.5497,W,6
+pk-4bd283b56c-pr-assis-bamadebayo-3.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,prizepicks,player_assists,Bam Adebayo,3.5,Under,0.5606,Pinnacle,0,364,,pending,
+pk-4bd283b56c-un-point-sammerrill-8.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,underdog,player_points,Sam Merrill,8.5,Over,0.5489,Pinnacle,0,364,,pending,
+pk-4bd283b56c-un-rebou-andrewwiggins-2.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,underdog,player_rebounds,Andrew Wiggins,2.5,Over,0.563,Kalshi,1,364,,pending,
