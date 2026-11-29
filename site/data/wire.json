@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-11-29T21:02:36.379755+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brenton Strange evaluated for a concussion vs TEN"
+  },
+  {
+   "at": "2026-11-29T20:44:28.155500+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Ollie Gordon (knee) questionable to return vs Jets"
+  },
+  {
    "at": "2026-11-29T19:39:36.347955+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Derrick Henry (concussion) gets full practice"
-  },
-  {
-   "at": "2026-11-26T19:01:05.734908+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "With Justin Herbert in the NFL\u2019s concussion protocol, the Chargers signed QB Jake Browning to the active roster"
-  },
-  {
-   "at": "2026-11-26T18:57:37.227058+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Colston Loveland (CHI TE) status questionable -> out [Knee]"
   }
  ]
 }
