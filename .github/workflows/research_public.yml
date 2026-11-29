@@ -69,6 +69,8 @@ jobs:
         run: |
           P=$(tar czf - -C p "$OUT" | base64 -w0)
           echo "payload ${#P} chars" | tee -a /tmp/run.log
+          # workflow inputs are capped at 65,535 characters: fail loudly instead of losing the output (Nov 29)
+          if [ ${#P} -gt 64000 ]; then echo "::error title=research output too large::payload ${#P} chars > 64,000; output NOT saved. Write less to --out."; exit 1; fi
           gh api -X POST repos/grahambirch99/nfl-odds-logger/actions/workflows/lean_save.yml/dispatches \
             -f ref=main -f "inputs[payload]=$P" 2>&1 | tee -a /tmp/run.log
       - name: Log summary (run annotation)
