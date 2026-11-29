@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:02:01Z",
+ "generated_at": "2026-11-29T19:45:46Z",
  "current_week": 12,
  "weeks": [
   {
@@ -1661,7 +1661,7 @@
      "fair": null,
      "edge": null,
      "worst": "",
-     "analysis": "Wind Unders angle (paper): forecast 13.2 mph at kickoff.",
+     "analysis": "Wind Unders angle (paper): forecast 13.3 mph at kickoff.",
      "status": "pending",
      "actual": "",
      "clv": null,
