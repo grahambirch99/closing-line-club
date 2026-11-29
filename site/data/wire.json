@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-11-29T21:12:09.859089+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Brenton Strange (JAX TE) status questionable -> out [Concussion]"
+  },
+  {
    "at": "2026-11-29T21:02:36.379755+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Brock Bowers (ankle) limited again Thursday"
-  },
-  {
-   "at": "2026-11-26T21:41:18.771595+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Derrick Henry (concussion) gets full practice"
   }
  ]
 }
