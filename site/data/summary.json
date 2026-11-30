@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 158,
-  "l": 127,
+  "w": 160,
+  "l": 129,
   "p": 0,
-  "units": 16.97,
-  "roi": 11.3,
-  "clv": 1.14,
+  "units": 16.59,
+  "roi": 10.9,
+  "clv": 1.17,
   "beat": 73,
-  "n_clv": 48,
-  "clv_any": 0.58,
-  "n_clv_any": 250
+  "n_clv": 49,
+  "clv_any": 0.62,
+  "n_clv_any": 254
  },
  "real_money": {
-  "w": 91,
+  "w": 92,
   "l": 94,
   "p": 0,
-  "units": 3.85,
-  "roi": 4.0,
+  "units": 4.4,
+  "roi": 4.6,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.37,
-  "n_clv_any": 174
+  "clv_any": 0.38,
+  "n_clv_any": 175
  },
  "status": {
   "nfl-v1": {
@@ -51,30 +51,30 @@
   }
  },
  "gate": {
-  "w": 21,
-  "l": 18,
+  "w": 22,
+  "l": 19,
   "p": 0,
-  "units": 2.42,
-  "roi": 9.0,
-  "clv": 0.54,
-  "beat": 72,
-  "n_clv": 18,
-  "clv_any": 0.69,
-  "n_clv_any": 34,
+  "units": 2.23,
+  "roi": 7.9,
+  "clv": 0.66,
+  "beat": 74,
+  "n_clv": 19,
+  "clv_any": 0.86,
+  "n_clv_any": 36,
   "goal": 150,
   "deadline": "2027-01-13"
  },
  "xmkt": {
   "w": 3,
-  "l": 12,
+  "l": 13,
   "p": 0,
-  "units": -6.17,
-  "roi": -57.4,
+  "units": -6.92,
+  "roi": -60.2,
   "clv": 1.88,
   "beat": 75,
   "n_clv": 8,
-  "clv_any": 1.8,
-  "n_clv_any": 15,
+  "clv_any": 1.84,
+  "n_clv_any": 16,
   "goal": 50
  },
  "cfb": {
@@ -1851,10 +1851,34 @@
    "units": 16.97
   },
   {
+   "id": "2026-W12-0139",
+   "week": 12,
+   "label": "Jack Bech: Over 2.5 receptions",
+   "units": 16.22
+  },
+  {
+   "id": "2026-W12-0140",
+   "week": 12,
+   "label": "Michael Mayer: Over 2.5 receptions",
+   "units": 16.79
+  },
+  {
+   "id": "2026-W12-0141",
+   "week": 12,
+   "label": "Mike Washington Jr.: Over 9.5 rush attempts",
+   "units": 16.04
+  },
+  {
+   "id": "pp-173-961",
+   "week": 12,
+   "label": "Dylan Sampson: Under 18.5 rushing yards",
+   "units": 16.59
+  },
+  {
    "id": "wind-eaa993c3d62d6b5aeb6142cdd7862fd5-39.5",
    "week": 12,
    "label": "Raiders at Browns: Under 39.5 points",
-   "units": 16.97
+   "units": 16.59
   }
  ],
  "clv_by_week": [
@@ -1880,38 +1904,38 @@
   },
   {
    "week": 12,
-   "clv": 2.67,
-   "n": 7
+   "clv": 2.69,
+   "n": 8
   }
  ],
  "by_type": [
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 105,
+   "w": 106,
    "l": 81,
    "p": 0,
-   "units": 14.8,
-   "roi": 15.9,
+   "units": 15.36,
+   "roi": 16.4,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.31,
-   "n_clv_any": 176
+   "clv_any": 0.32,
+   "n_clv_any": 177
   },
   {
    "type": "Game-day picks, rules v2",
    "id": "nfl-v2",
-   "w": 21,
-   "l": 18,
+   "w": 22,
+   "l": 19,
    "p": 0,
-   "units": 2.42,
-   "roi": 9.0,
-   "clv": 0.54,
-   "beat": 72,
-   "n_clv": 18,
-   "clv_any": 0.69,
-   "n_clv_any": 34
+   "units": 2.23,
+   "roi": 7.9,
+   "clv": 0.66,
+   "beat": 74,
+   "n_clv": 19,
+   "clv_any": 0.86,
+   "n_clv_any": 36
   },
   {
    "type": "Saturday preview",
@@ -1928,6 +1952,20 @@
    "n_clv_any": 16
   },
   {
+   "type": "Game-day picks, new markets",
+   "id": "nfl-xmkt",
+   "w": 3,
+   "l": 13,
+   "p": 0,
+   "units": -6.92,
+   "roi": -60.2,
+   "clv": 1.88,
+   "beat": 75,
+   "n_clv": 8,
+   "clv_any": 1.84,
+   "n_clv_any": 16
+  },
+  {
    "type": "Wind Unders angle",
    "id": "wind",
    "w": 11,
@@ -1940,20 +1978,6 @@
    "n_clv": 0,
    "clv_any": null,
    "n_clv_any": 0
-  },
-  {
-   "type": "Game-day picks, new markets",
-   "id": "nfl-xmkt",
-   "w": 3,
-   "l": 12,
-   "p": 0,
-   "units": -6.17,
-   "roi": -57.4,
-   "clv": 1.88,
-   "beat": 75,
-   "n_clv": 8,
-   "clv_any": 1.8,
-   "n_clv_any": 15
   },
   {
    "type": "College football props",
