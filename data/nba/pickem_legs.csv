@@ -598,3 +598,6 @@ pk-99e180a053-pr-rebou-rudygobert-10.5,nba,2026-11-30T01:10:12Z,2026-11-30T02:10
 pk-99e180a053-un-rebou-rudygobert-10.5,nba,2026-11-30T01:10:12Z,2026-11-30T02:10:00Z,Minnesota Timberwolves @ Sacramento Kings,underdog,player_rebounds,Rudy Gobert,10.5,Under,0.5427,Pinnacle,0,373,0.5043,L,11
 pk-162f2ba4fa-pr-assis-traeyoung-8,nba,2026-11-30T23:10:01Z,2026-12-01T00:10:00Z,Washington Wizards @ Charlotte Hornets,prizepicks,player_assists,Trae Young,8,Over,0.5425,Kalshi,0,376,,pending,
 pk-162f2ba4fa-pr-rebou-nazreid-8.5,nba,2026-11-30T23:10:01Z,2026-12-01T00:10:00Z,Washington Wizards @ Charlotte Hornets,prizepicks,player_rebounds,Naz Reid,8.5,Under,0.5558,Pinnacle,0,376,,pending,
+pk-c0731b6c03-pr-assis-shaigilgeousalex-6,nba,2026-11-30T23:40:04Z,2026-12-01T00:40:00Z,Oklahoma City Thunder @ Brooklyn Nets,prizepicks,player_assists,Shai Gilgeous-Alexander,6,Under,0.5473,Kalshi,0,377,,pending,
+pk-c0731b6c03-pr-point-kenrichwilliams-9.5,nba,2026-11-30T23:40:04Z,2026-12-01T00:40:00Z,Oklahoma City Thunder @ Brooklyn Nets,prizepicks,player_points,Kenrich Williams,9.5,Under,0.545,Kalshi,0,377,,pending,
+pk-d9f21ab3a4-pr-assis-lukadoncic-6.5,nba,2026-11-30T23:40:04Z,2026-12-01T00:40:00Z,Los Angeles Lakers @ Houston Rockets,prizepicks,player_assists,Luka Doncic,6.5,Over,0.5448,Pinnacle,0,377,,pending,
