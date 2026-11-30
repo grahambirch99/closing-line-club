@@ -1,2 +1,2 @@
-POLICY legs (fair >= 56.2%): 52-41 (55.9% vs fair 58.5%, break-even 56.2%), 63 games
-shadow legs (54.2-56.2%): 239-211 (53.1% vs fair 54.9%, break-even 56.2%), 161 games
+POLICY legs (fair >= 56.2%): 53-41 (56.4% vs fair 58.5%, break-even 56.2%), 64 games
+shadow legs (54.2-56.2%): 246-215 (53.4% vs fair 54.9%, break-even 56.2%), 165 games
