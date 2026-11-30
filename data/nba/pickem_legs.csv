@@ -571,14 +571,14 @@ pk-c4b53c6aeb-pr-assis-kevindurant-4,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:0
 pk-c4b53c6aeb-pr-point-tarieason-9.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Tari Eason,9.5,Under,0.5439,Pinnacle,0,361,0.5439,L,15
 pk-c4b53c6aeb-pr-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,prizepicks,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,0.5497,W,6
 pk-c4b53c6aeb-un-point-jabariwalker-10.5,nba,2026-11-29T00:40:06Z,2026-11-29T01:40:00Z,Philadelphia 76ers @ Houston Rockets,underdog,player_points,Jabari Walker,10.5,Under,0.5497,Kalshi,0,361,0.5497,W,6
-pk-4bd283b56c-pr-assis-bamadebayo-3.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,prizepicks,player_assists,Bam Adebayo,3.5,Under,0.5606,Pinnacle,0,364,,pending,
-pk-4bd283b56c-un-point-sammerrill-8.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,underdog,player_points,Sam Merrill,8.5,Over,0.5489,Pinnacle,0,364,,pending,
-pk-4bd283b56c-un-rebou-andrewwiggins-2.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,underdog,player_rebounds,Andrew Wiggins,2.5,Over,0.563,Kalshi,1,364,,pending,
-pk-ebe57bacdd-pr-assis-paytonpritchard-4,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Boston Celtics @ San Antonio Spurs,prizepicks,player_assists,Payton Pritchard,4,Under,0.5433,Kalshi,0,365,,pending,
-pk-ebe57bacdd-un-point-jaysontatum-24.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Boston Celtics @ San Antonio Spurs,underdog,player_points,Jayson Tatum,24.5,Over,0.545,Kalshi,0,365,,pending,
-pk-ebe57bacdd-un-point-stephoncastle-14.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Boston Celtics @ San Antonio Spurs,underdog,player_points,Stephon Castle,14.5,Over,0.545,Kalshi,0,365,,pending,
-pk-26e59e2a8b-un-point-taylorhendricks-7.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Los Angeles Lakers @ Memphis Grizzlies,underdog,player_points,Taylor Hendricks,7.5,Over,0.5711,Kalshi,1,365,,pending,
-pk-26e59e2a8b-pr-rebou-jakelaravia-3.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Los Angeles Lakers @ Memphis Grizzlies,prizepicks,player_rebounds,Jake LaRavia,3.5,Over,0.555,Kalshi,0,365,,pending,
+pk-4bd283b56c-pr-assis-bamadebayo-3.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,prizepicks,player_assists,Bam Adebayo,3.5,Under,0.5606,Pinnacle,0,364,0.5418,W,3
+pk-4bd283b56c-un-point-sammerrill-8.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,underdog,player_points,Sam Merrill,8.5,Over,0.5489,Pinnacle,0,364,,L,3
+pk-4bd283b56c-un-rebou-andrewwiggins-2.5,nba,2026-11-29T19:40:02Z,2026-11-29T20:40:00Z,Miami Heat @ Cleveland Cavaliers,underdog,player_rebounds,Andrew Wiggins,2.5,Over,0.563,Kalshi,1,364,,L,2
+pk-ebe57bacdd-pr-assis-paytonpritchard-4,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Boston Celtics @ San Antonio Spurs,prizepicks,player_assists,Payton Pritchard,4,Under,0.5433,Kalshi,0,365,0.5433,L,9
+pk-ebe57bacdd-un-point-jaysontatum-24.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Boston Celtics @ San Antonio Spurs,underdog,player_points,Jayson Tatum,24.5,Over,0.545,Kalshi,0,365,0.545,L,23
+pk-ebe57bacdd-un-point-stephoncastle-14.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Boston Celtics @ San Antonio Spurs,underdog,player_points,Stephon Castle,14.5,Over,0.545,Kalshi,0,365,0.545,W,17
+pk-26e59e2a8b-un-point-taylorhendricks-7.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Los Angeles Lakers @ Memphis Grizzlies,underdog,player_points,Taylor Hendricks,7.5,Over,0.5711,Kalshi,1,365,0.5711,W,14
+pk-26e59e2a8b-pr-rebou-jakelaravia-3.5,nba,2026-11-29T20:10:04Z,2026-11-29T21:10:00Z,Los Angeles Lakers @ Memphis Grizzlies,prizepicks,player_rebounds,Jake LaRavia,3.5,Over,0.555,Kalshi,0,365,,W,6
 pk-9e8c8437d6-pr-rebou-jalenbrunson-3,nba,2026-11-29T22:10:01Z,2026-11-29T23:10:00Z,Atlanta Hawks @ New York Knicks,prizepicks,player_rebounds,Jalen Brunson,3,Over,0.5477,Kalshi,0,370,,pending,
 pk-f66a6f6485-pr-point-jamalmurray-23.5,nba,2026-11-29T22:10:01Z,2026-11-29T23:10:00Z,Denver Nuggets @ Toronto Raptors,prizepicks,player_points,Jamal Murray,23.5,Over,0.5448,Pinnacle,0,370,,pending,
 pk-f66a6f6485-un-point-jamalmurray-23.5,nba,2026-11-29T22:10:01Z,2026-11-29T23:10:00Z,Denver Nuggets @ Toronto Raptors,underdog,player_points,Jamal Murray,23.5,Over,0.5448,Pinnacle,0,370,,pending,
