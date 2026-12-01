@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-11-30T19:55:01Z",
+ "generated_at": "2026-12-01T06:02:06Z",
  "current_week": 12,
  "weeks": [
   {
    "week": 12,
    "dates": "Nov 26\u201330",
    "record": {
-    "w": 30,
+    "w": 31,
     "l": 30,
     "p": 0,
-    "units": -2.54,
-    "roi": -8.1,
+    "units": -2.1,
+    "roi": -6.6,
     "clv": 2.69,
     "beat": 75,
     "n_clv": 8,
-    "clv_any": 0.52,
-    "n_clv_any": 54
+    "clv_any": 0.55,
+    "n_clv_any": 55
    },
    "paper_record": {
     "w": 4,
@@ -30,16 +30,16 @@
     "n_clv_any": 11
    },
    "clv_record": {
-    "w": 30,
+    "w": 31,
     "l": 30,
     "p": 0,
-    "units": -2.54,
-    "roi": -8.1,
+    "units": -2.1,
+    "roi": -6.6,
     "clv": 2.69,
     "beat": 75,
     "n_clv": 8,
-    "clv_any": 0.52,
-    "n_clv_any": 54
+    "clv_any": 0.55,
+    "n_clv_any": 55
    },
    "picks": [
     {
@@ -1867,10 +1867,10 @@
      "edge": 3.6,
      "worst": "",
      "analysis": "Mid-week props model (paper): price +3.6% vs the sharp fair price (Kalshi ladder). Kalshi only; Pinnacle disagrees.",
-     "status": "pending",
-     "actual": "",
-     "clv": null,
-     "units": null,
+     "status": "W",
+     "actual": "5 receiving yards",
+     "clv": 2.61,
+     "units": 0.45,
      "posted": "2026-11-27T19:53:50Z",
      "system": "Props model: Kalshi only \u00b7 Pinnacle disagrees",
      "strategy": "props-midweek",

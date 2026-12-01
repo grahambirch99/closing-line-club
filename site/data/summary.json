@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 162,
+  "w": 163,
   "l": 129,
   "p": 0,
-  "units": 17.49,
-  "roi": 11.4,
+  "units": 17.94,
+  "roi": 11.7,
   "clv": 1.17,
   "beat": 73,
   "n_clv": 49,
   "clv_any": 0.62,
-  "n_clv_any": 256
+  "n_clv_any": 257
  },
  "real_money": {
-  "w": 94,
+  "w": 95,
   "l": 94,
   "p": 0,
-  "units": 5.3,
-  "roi": 5.4,
+  "units": 5.75,
+  "roi": 5.9,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.38,
-  "n_clv_any": 177
+  "clv_any": 0.4,
+  "n_clv_any": 178
  },
  "status": {
   "nfl-v1": {
@@ -1903,6 +1903,12 @@
    "week": 12,
    "label": "Raiders at Browns: Under 39.5 points",
    "units": 17.49
+  },
+  {
+   "id": "pp-168-921",
+   "week": 12,
+   "label": "John Metchie III: Under 10.5 receiving yards",
+   "units": 17.94
   }
  ],
  "clv_by_week": [
@@ -1936,16 +1942,16 @@
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 108,
+   "w": 109,
    "l": 81,
    "p": 0,
-   "units": 16.25,
-   "roi": 17.2,
+   "units": 16.7,
+   "roi": 17.6,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.32,
-   "n_clv_any": 179
+   "clv_any": 0.34,
+   "n_clv_any": 180
   },
   {
    "type": "Game-day picks, rules v2",
