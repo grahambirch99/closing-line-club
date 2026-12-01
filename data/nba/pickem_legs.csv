@@ -603,3 +603,9 @@ pk-c0731b6c03-pr-point-kenrichwilliams-9.5,nba,2026-11-30T23:40:04Z,2026-12-01T0
 pk-d9f21ab3a4-pr-assis-lukadoncic-6.5,nba,2026-11-30T23:40:04Z,2026-12-01T00:40:00Z,Los Angeles Lakers @ Houston Rockets,prizepicks,player_assists,Luka Doncic,6.5,Over,0.5448,Pinnacle,0,377,0.5448,W,9
 pk-31e81e4a50-pr-assis-cooperflagg-6.5,nba,2026-12-01T00:10:07Z,2026-12-01T01:10:00Z,Boston Celtics @ Dallas Mavericks,prizepicks,player_assists,Cooper Flagg,6.5,Under,0.5443,Kalshi,0,379,0.5443,W,5
 pk-8d7d3f1801-pr-point-kelelware-13.5,nba,2026-12-01T00:10:07Z,2026-12-01T01:10:00Z,San Antonio Spurs @ Milwaukee Bucks,prizepicks,player_points,Kel'el Ware,13.5,Under,0.5664,Kalshi,1,379,0.5664,L,20
+pk-968478b41b-pr-rebou-jarrettallen-9,nba,2026-12-01T23:10:01Z,2026-12-02T00:10:00Z,Indiana Pacers @ Cleveland Cavaliers,prizepicks,player_rebounds,Jarrett Allen,9,Over,0.5431,Kalshi,0,384,,pending,
+pk-968478b41b-pr-rebou-obitoppin-4,nba,2026-12-01T23:10:01Z,2026-12-02T00:10:00Z,Indiana Pacers @ Cleveland Cavaliers,prizepicks,player_rebounds,Obi Toppin,4,Under,0.5491,Kalshi,0,384,,pending,
+pk-3247d10b99-pr-point-tyresemaxey-19.5,nba,2026-12-01T23:10:01Z,2026-12-02T00:10:00Z,Memphis Grizzlies @ Philadelphia 76ers,prizepicks,player_points,Tyrese Maxey,19.5,Over,0.725,Kalshi,1,384,,pending,
+pk-3247d10b99-pr-point-tyresemaxey-24.5,nba,2026-12-01T23:10:01Z,2026-12-02T00:10:00Z,Memphis Grizzlies @ Philadelphia 76ers,prizepicks,player_points,Tyrese Maxey,24.5,Under,0.5498,Pinnacle,0,384,,pending,
+pk-3247d10b99-un-point-tyresemaxey-24.5,nba,2026-12-01T23:10:01Z,2026-12-02T00:10:00Z,Memphis Grizzlies @ Philadelphia 76ers,underdog,player_points,Tyrese Maxey,24.5,Under,0.5498,Pinnacle,0,384,,pending,
+pk-3247d10b99-pr-rebou-camspencer-2.5,nba,2026-12-01T23:10:01Z,2026-12-02T00:10:00Z,Memphis Grizzlies @ Philadelphia 76ers,prizepicks,player_rebounds,Cam Spencer,2.5,Over,0.5426,Kalshi,0,384,,pending,
