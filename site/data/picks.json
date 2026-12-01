@@ -1,7 +1,48 @@
 {
- "generated_at": "2026-12-01T06:02:06Z",
- "current_week": 12,
+ "generated_at": "2026-12-01T11:55:12Z",
+ "current_week": 13,
  "weeks": [
+  {
+   "week": 13,
+   "dates": "Dec 3\u20137",
+   "record": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "roi": null,
+    "clv": null,
+    "beat": null,
+    "n_clv": 0,
+    "clv_any": null,
+    "n_clv_any": 0
+   },
+   "paper_record": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "roi": null,
+    "clv": null,
+    "beat": null,
+    "n_clv": 0,
+    "clv_any": null,
+    "n_clv_any": 0
+   },
+   "clv_record": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "roi": null,
+    "clv": null,
+    "beat": null,
+    "n_clv": 0,
+    "clv_any": null,
+    "n_clv_any": 0
+   },
+   "picks": []
+  },
   {
    "week": 12,
    "dates": "Nov 26\u201330",
