@@ -302,3 +302,4 @@
 {"kind": "injury", "source": "sleeper", "team": "JAX", "player": "Brenton Strange", "pos": "TE", "text": "Brenton Strange (JAX TE) status questionable -> out [Concussion]", "at": "2026-11-29T21:12:09.859089+00:00"}
 {"kind": "injury", "team": "", "player": "Brock Bowers", "pos": "", "source": "rapsheet", "text": "Raiders TE Brock Bowers is officially inactive because of an ankle injury.", "at": "2026-11-29T23:56:08.295772+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "LV", "player": "Brock Bowers", "pos": "TE", "text": "Brock Bowers (LV TE) status questionable -> out [Ankle]", "at": "2026-11-30T00:02:10.763488+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "CLE", "player": "Deshaun Watson", "pos": "QB", "text": "Deshaun Watson (CLE QB) status questionable -> out [Knee]", "at": "2026-12-01T00:34:24.450456+00:00"}
