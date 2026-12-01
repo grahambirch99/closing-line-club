@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-01T00:34:24.450456+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Deshaun Watson (CLE QB) status questionable -> out [Knee]"
+  },
+  {
    "at": "2026-11-30T00:02:10.763488+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Dallas Goedert (shoulder) ruled out vs. Cowboys"
-  },
-  {
-   "at": "2026-11-26T22:46:16.285547+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Saquon Barkley questionable to return with stinger"
   }
  ]
 }
