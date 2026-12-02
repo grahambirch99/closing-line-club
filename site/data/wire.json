@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-02T19:17:05.761484+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Carson Beck (ARI QB) status questionable -> doubtful [Back]"
+  },
+  {
    "at": "2026-12-02T18:36:59.522477+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Denzel Boston (quad) questionable vs. Raiders"
-  },
-  {
-   "at": "2026-11-27T17:46:21.189291+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Carson Beck (ARI QB) status questionable -> out [Back]"
   }
  ]
 }
