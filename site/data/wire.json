@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-02T23:21:49.375211+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Saquon Barkley (neck) limited Wednesday"
+  },
+  {
+   "at": "2026-12-02T23:03:36.585664+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "DeVonta Smith (glute/elbow) DNP on Wednesday"
+  },
+  {
+   "at": "2026-12-02T23:03:36.585664+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "David Montgomery (foot) limited on Wednesday"
+  },
+  {
    "at": "2026-12-02T21:48:57.140705+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Brock Bowers (ankle) officially questionable"
-  },
-  {
-   "at": "2026-11-27T20:27:12.840804+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Bengals WR Tee Higgins did not practice today and is questionable because of a hamstring injury."
-  },
-  {
-   "at": "2026-11-27T20:27:12.840804+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "The Vikings have ruled out WR Jordan Addison, OT Christian Darrisaw and CB Isaiah Rodgers"
-  },
-  {
-   "at": "2026-11-27T20:21:08.123420+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Tee Higgins (hamstring) questionable vs. Saints"
   }
  ]
 }
