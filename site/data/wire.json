@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-02T18:36:59.522477+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Dallas Goedert (PHI TE) status questionable -> doubtful [Shoulder]"
+  },
+  {
    "at": "2026-12-02T17:16:17.983175+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Carson Beck (ARI QB) status questionable -> out [Back]"
-  },
-  {
-   "at": "2026-11-27T17:40:12.089621+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Carson Beck (back) ruled out vs. Commanders"
   }
  ]
 }
