@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-02T17:16:17.983175+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Harold Fannin enters concussion protocol"
+  },
+  {
    "at": "2026-12-02T14:14:05.506481+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Carson Beck (back) ruled out vs. Commanders"
-  },
-  {
-   "at": "2026-11-27T16:01:18.464480+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Omar Cooper (ankle/groin) ruled out vs. Dolphins"
   }
  ]
 }
