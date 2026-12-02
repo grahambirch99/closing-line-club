@@ -620,7 +620,7 @@ pk-53f52d3ce9-pr-rebou-jakobewalter-4,nba,2026-12-02T00:40:10Z,2026-12-02T01:40:
 pk-2dbdfa1ac3-pr-point-devinbooker-19.5,nba,2026-12-02T01:10:13Z,2026-12-02T02:10:00Z,Los Angeles Clippers @ Phoenix Suns,prizepicks,player_points,Devin Booker,19.5,Over,0.765,Kalshi,1,391,0.765,L,13
 pk-2dbdfa1ac3-pr-rebou-derrickjones-3.5,nba,2026-12-02T01:10:13Z,2026-12-02T02:10:00Z,Los Angeles Clippers @ Phoenix Suns,prizepicks,player_rebounds,Derrick Jones,3.5,Over,0.545,Kalshi,0,391,,L,3
 pk-2dbdfa1ac3-pr-point-khamanmaluach-7.5,nba,2026-12-02T01:10:13Z,2026-12-02T02:10:00Z,Los Angeles Clippers @ Phoenix Suns,prizepicks,player_points,Khaman Maluach,7.5,Under,0.5654,Kalshi,1,391,0.5654,W,5
-pk-91ed2dba95-pr-assis-yaxellendeborg-3.5,nba,2026-12-02T02:10:18Z,2026-12-02T03:10:00Z,Utah Jazz @ Golden State Warriors,prizepicks,player_assists,Yaxel Lendeborg,3.5,Over,0.5448,Pinnacle,0,394,,pending,
-pk-91ed2dba95-un-assis-yaxellendeborg-3.5,nba,2026-12-02T02:10:18Z,2026-12-02T03:10:00Z,Utah Jazz @ Golden State Warriors,underdog,player_assists,Yaxel Lendeborg,3.5,Over,0.5448,Pinnacle,0,394,,pending,
+pk-91ed2dba95-pr-assis-yaxellendeborg-3.5,nba,2026-12-02T02:10:18Z,2026-12-02T03:10:00Z,Utah Jazz @ Golden State Warriors,prizepicks,player_assists,Yaxel Lendeborg,3.5,Over,0.5448,Pinnacle,0,394,0.5448,L,3
+pk-91ed2dba95-un-assis-yaxellendeborg-3.5,nba,2026-12-02T02:10:18Z,2026-12-02T03:10:00Z,Utah Jazz @ Golden State Warriors,underdog,player_assists,Yaxel Lendeborg,3.5,Over,0.5448,Pinnacle,0,394,,L,3
 pk-88fb69b40d-pr-rebou-sidycissoko-4,nba,2026-12-02T03:10:01Z,2026-12-02T04:10:00Z,Minnesota Timberwolves @ Portland Trail Blazers,prizepicks,player_rebounds,Sidy Cissoko,4,Under,0.5508,Kalshi,0,396,,pending,
 pk-88fb69b40d-pr-point-joanberinger-5.5,nba,2026-12-02T03:10:01Z,2026-12-02T04:10:00Z,Minnesota Timberwolves @ Portland Trail Blazers,prizepicks,player_points,Joan Beringer,5.5,Under,0.5608,Kalshi,0,396,,pending,
