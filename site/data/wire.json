@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-02T14:14:05.506481+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Justin Herbert (LAC QB) status out -> questionable [Concussion]"
+  },
+  {
+   "at": "2026-12-02T14:14:05.506481+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Carson Beck (ARI QB) status out -> questionable [Back]"
+  },
+  {
+   "at": "2026-12-02T14:14:05.506481+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Brock Purdy (SF QB) status out -> questionable [Ankle]"
+  },
+  {
    "at": "2026-12-01T19:44:58.531632+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Omar Cooper (ankle/groin) ruled out vs. Dolphins"
-  },
-  {
-   "at": "2026-11-27T15:58:15.486745+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Parker Washington (JAX WR) status questionable -> out [Shoulder]"
-  },
-  {
-   "at": "2026-11-27T15:42:41.572225+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Parker Washington (shoulder) ruled out vs. Titans"
-  },
-  {
-   "at": "2026-11-26T23:17:04.332643+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Dallas Goedert (PHI TE) status questionable -> out [Shoulder]"
   }
  ]
 }
