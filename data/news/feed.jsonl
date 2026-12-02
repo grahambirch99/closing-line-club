@@ -311,3 +311,5 @@
 {"kind": "injury", "source": "sleeper", "team": "PHI", "player": "Dallas Goedert", "pos": "TE", "text": "Dallas Goedert (PHI TE) status questionable -> doubtful [Shoulder]", "at": "2026-12-02T18:36:59.522477+00:00"}
 {"kind": "qb", "source": "sleeper", "team": "ARI", "player": "Carson Beck", "pos": "QB", "text": "Carson Beck (ARI QB) status questionable -> doubtful [Back]", "at": "2026-12-02T19:17:05.761484+00:00"}
 {"kind": "injury", "team": "", "player": "Brock Purdy", "pos": "", "source": "rotoworld-fb", "text": "Brock Purdy (ankle) will be limited on Wednesday", "at": "2026-12-02T19:26:45.452091+00:00"}
+{"kind": "injury", "team": "", "player": "Carnell Tate", "pos": "", "source": "rotoworld-fb", "text": "Carnell Tate (shoulder/neck) limited on Wednesday", "at": "2026-12-02T21:42:52.948847+00:00"}
+{"kind": "injury", "team": "", "player": "Malik Nabers", "pos": "", "source": "rotoworld-fb", "text": "Malik Nabers (heel) DNP, 'probably good' for Wk 13", "at": "2026-12-02T21:48:57.140705+00:00"}
