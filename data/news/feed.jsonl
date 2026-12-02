@@ -310,3 +310,4 @@
 {"kind": "injury", "team": "", "player": "Harold Fannin", "pos": "", "source": "rotoworld-fb", "text": "Harold Fannin enters concussion protocol", "at": "2026-12-02T17:16:17.983175+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "PHI", "player": "Dallas Goedert", "pos": "TE", "text": "Dallas Goedert (PHI TE) status questionable -> doubtful [Shoulder]", "at": "2026-12-02T18:36:59.522477+00:00"}
 {"kind": "qb", "source": "sleeper", "team": "ARI", "player": "Carson Beck", "pos": "QB", "text": "Carson Beck (ARI QB) status questionable -> doubtful [Back]", "at": "2026-12-02T19:17:05.761484+00:00"}
+{"kind": "injury", "team": "", "player": "Brock Purdy", "pos": "", "source": "rotoworld-fb", "text": "Brock Purdy (ankle) will be limited on Wednesday", "at": "2026-12-02T19:26:45.452091+00:00"}
