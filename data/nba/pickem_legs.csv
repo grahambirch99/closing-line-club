@@ -624,3 +624,9 @@ pk-91ed2dba95-pr-assis-yaxellendeborg-3.5,nba,2026-12-02T02:10:18Z,2026-12-02T03
 pk-91ed2dba95-un-assis-yaxellendeborg-3.5,nba,2026-12-02T02:10:18Z,2026-12-02T03:10:00Z,Utah Jazz @ Golden State Warriors,underdog,player_assists,Yaxel Lendeborg,3.5,Over,0.5448,Pinnacle,0,394,,L,3
 pk-88fb69b40d-pr-rebou-sidycissoko-4,nba,2026-12-02T03:10:01Z,2026-12-02T04:10:00Z,Minnesota Timberwolves @ Portland Trail Blazers,prizepicks,player_rebounds,Sidy Cissoko,4,Under,0.5508,Kalshi,0,396,0.5508,W,3
 pk-88fb69b40d-pr-point-joanberinger-5.5,nba,2026-12-02T03:10:01Z,2026-12-02T04:10:00Z,Minnesota Timberwolves @ Portland Trail Blazers,prizepicks,player_points,Joan Beringer,5.5,Under,0.5608,Kalshi,0,396,0.5608,L,8
+pk-553f927b33-pr-assis-vjedgecombe-5,nba,2026-12-02T23:10:01Z,2026-12-03T00:10:00Z,Denver Nuggets @ Philadelphia 76ers,prizepicks,player_assists,VJ Edgecombe,5,Over,0.5439,Kalshi,0,398,,pending,
+pk-553f927b33-un-assis-vjedgecombe-5.5,nba,2026-12-02T23:10:01Z,2026-12-03T00:10:00Z,Denver Nuggets @ Philadelphia 76ers,underdog,player_assists,VJ Edgecombe,5.5,Under,0.5539,Pinnacle,0,398,,pending,
+pk-3b94066b7b-pr-point-isaiahjoe-17.5,nba,2026-12-02T23:10:01Z,2026-12-03T00:10:00Z,Memphis Grizzlies @ Detroit Pistons,prizepicks,player_points,Isaiah Joe,17.5,Under,0.5537,Kalshi,0,398,,pending,
+pk-3b94066b7b-un-point-isaiahjoe-17.5,nba,2026-12-02T23:10:01Z,2026-12-03T00:10:00Z,Memphis Grizzlies @ Detroit Pistons,underdog,player_points,Isaiah Joe,17.5,Under,0.5537,Kalshi,0,398,,pending,
+pk-3b94066b7b-pr-point-krismurray-7,nba,2026-12-02T23:10:01Z,2026-12-03T00:10:00Z,Memphis Grizzlies @ Detroit Pistons,prizepicks,player_points,Kris Murray,7,Under,0.5458,Kalshi,0,398,,pending,
+pk-3b94066b7b-pr-point-tyjerome-20,nba,2026-12-02T23:10:01Z,2026-12-03T00:10:00Z,Memphis Grizzlies @ Detroit Pistons,prizepicks,player_points,Ty Jerome,20,Under,0.5434,Kalshi,0,398,,pending,
