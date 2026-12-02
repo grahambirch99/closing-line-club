@@ -304,3 +304,6 @@
 {"kind": "injury", "source": "sleeper", "team": "LV", "player": "Brock Bowers", "pos": "TE", "text": "Brock Bowers (LV TE) status questionable -> out [Ankle]", "at": "2026-11-30T00:02:10.763488+00:00"}
 {"kind": "qb", "source": "sleeper", "team": "CLE", "player": "Deshaun Watson", "pos": "QB", "text": "Deshaun Watson (CLE QB) status questionable -> out [Knee]", "at": "2026-12-01T00:34:24.450456+00:00"}
 {"kind": "qb", "source": "sleeper", "team": "NO", "player": "Tyler Shough", "pos": "QB", "text": "Tyler Shough (NO QB) status questionable -> out [Shoulder - AC Joint]", "at": "2026-12-01T19:44:58.531632+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "LAC", "player": "Justin Herbert", "pos": "QB", "text": "Justin Herbert (LAC QB) status out -> questionable [Concussion]", "at": "2026-12-02T14:14:05.506481+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "ARI", "player": "Carson Beck", "pos": "QB", "text": "Carson Beck (ARI QB) status out -> questionable [Back]", "at": "2026-12-02T14:14:05.506481+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "SF", "player": "Brock Purdy", "pos": "QB", "text": "Brock Purdy (SF QB) status out -> questionable [Ankle]", "at": "2026-12-02T14:14:05.506481+00:00"}
