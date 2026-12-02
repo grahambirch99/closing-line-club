@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:55:12Z",
+ "generated_at": "2026-12-02T20:16:13Z",
  "current_week": 13,
  "weeks": [
   {
@@ -41,7 +41,64 @@
     "clv_any": null,
     "n_clv_any": 0
    },
-   "picks": []
+   "picks": [
+    {
+     "id": "pp-198-971",
+     "week": 13,
+     "kind": "paper",
+     "tier": "A",
+     "market": "player_reception_yds",
+     "title": "Josh Downs",
+     "bet": "Under 34.5 receiving yards",
+     "game": "Chiefs at Rams",
+     "kick": "2026-12-04T01:15:00Z",
+     "kick_label": "Thu 5:15 PM PT",
+     "venue": "Novig",
+     "price": "+125",
+     "stake": 5.0,
+     "implied": 44.4,
+     "fair": 47.4,
+     "edge": 6.8,
+     "worst": "",
+     "analysis": "Mid-week props model (paper): price +6.8% vs the sharp fair price (Kalshi ladder). Kalshi only; Pinnacle has no line.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-02T19:54:14Z",
+     "system": "Props model: Kalshi only \u00b7 Pinnacle has no line",
+     "strategy": "props-midweek",
+     "live": true
+    },
+    {
+     "id": "pp-198-972",
+     "week": 13,
+     "kind": "paper",
+     "tier": "A",
+     "market": "player_rush_yds",
+     "title": "Patrick Mahomes",
+     "bet": "Under 10.5 rushing yards",
+     "game": "Chiefs at Rams",
+     "kick": "2026-12-04T01:15:00Z",
+     "kick_label": "Thu 5:15 PM PT",
+     "venue": "Novig",
+     "price": "+104",
+     "stake": 5.0,
+     "implied": 49.0,
+     "fair": 51.6,
+     "edge": 5.2,
+     "worst": "",
+     "analysis": "Mid-week props model (paper): price +5.2% vs the sharp fair price (Kalshi ladder). Kalshi only; Pinnacle has no line.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-02T19:54:14Z",
+     "system": "Props model: Kalshi only \u00b7 Pinnacle has no line",
+     "strategy": "props-midweek",
+     "live": true
+    }
+   ]
   },
   {
    "week": 12,
