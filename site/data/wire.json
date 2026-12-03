@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-03T22:22:31.705342+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Justin Herbert (concussion) upgrades to full"
+  },
+  {
    "at": "2026-12-03T21:26:40.686568+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Brock Purdy (SF QB) status questionable -> out [Ankle]"
-  },
-  {
-   "at": "2026-11-27T22:28:05.691779+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Justin Herbert (LAC QB) status questionable -> out [Concussion]"
   }
  ]
 }
