@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-03T21:26:40.686568+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tee Higgins (hamstring) officially limited"
+  },
+  {
    "at": "2026-12-03T21:13:53.975535+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Justin Herbert (LAC QB) status questionable -> out [Concussion]"
-  },
-  {
-   "at": "2026-11-27T22:25:04.197075+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Chargers rule out Justin Herbert (concussion)"
   }
  ]
 }
