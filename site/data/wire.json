@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-03T23:14:43.387500+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brock Purdy, Mac Jones limited, Purdy does more"
+  },
+  {
+   "at": "2026-12-03T22:53:27.495410+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Saquon Barkley, Tank Bigsby, Will Shipley limited"
+  },
+  {
+   "at": "2026-12-03T22:53:27.495410+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "DeVonta Smith (glute/elbow) returns, limited Thur."
+  },
+  {
    "at": "2026-12-03T22:22:31.705342+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rapsheet",
    "text": "The Raiders sign TE Carter Runyon to their active roster, with Brock Bowers questionable once again."
-  },
-  {
-   "at": "2026-11-28T17:00:57.427769+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "McVay: Davis Allen (ankle) to be placed on IR"
-  },
-  {
-   "at": "2026-11-27T23:01:44.719744+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Mike Evans (Achilles) questionable vs. Seahawks"
-  },
-  {
-   "at": "2026-11-27T22:37:09.262997+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Brock Purdy (SF QB) status questionable -> out [Ankle]"
   }
  ]
 }
