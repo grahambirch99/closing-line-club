@@ -321,3 +321,4 @@
 {"kind": "injury", "team": "", "player": "Carnell Tate", "pos": "", "source": "rotoworld-fb", "text": "Carnell Tate (shoulder/neck) remains limited", "at": "2026-12-03T21:10:50.355947+00:00"}
 {"kind": "injury", "team": "", "player": "Malik Nabers", "pos": "", "source": "rotoworld-fb", "text": "Malik Nabers (heel), Cam Skattebo (calf) DNP again", "at": "2026-12-03T21:13:53.975535+00:00"}
 {"kind": "injury", "team": "", "player": "Tee Higgins", "pos": "", "source": "rotoworld-fb", "text": "Tee Higgins (hamstring) officially limited", "at": "2026-12-03T21:26:40.686568+00:00"}
+{"kind": "qb", "team": "LAC", "player": "Justin Herbert", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Justin Herbert (concussion) upgrades to full", "at": "2026-12-03T22:22:31.705342+00:00"}
