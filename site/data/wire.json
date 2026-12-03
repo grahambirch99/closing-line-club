@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-03T21:13:53.975535+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Malik Nabers (heel), Cam Skattebo (calf) DNP again"
+  },
+  {
+   "at": "2026-12-03T21:10:50.355947+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Carnell Tate (shoulder/neck) remains limited"
+  },
+  {
    "at": "2026-12-03T19:40:45.630332+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Chargers rule out Justin Herbert (concussion)"
-  },
-  {
-   "at": "2026-11-27T22:24:39.070724+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "49ers QB Brock Purdy has been ruled out with an ankle injury. Mac Jones gets the start."
-  },
-  {
-   "at": "2026-11-27T22:21:34.700623+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "Chargers QB Justin Herbert (concussion) has been officially ruled out vs the Patriots. DJ Uiagalelei starts."
   }
  ]
 }
