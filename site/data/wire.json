@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-03T19:40:45.630332+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Darren Waller (knee) upgrades to limited session"
+  },
+  {
    "at": "2026-12-03T18:19:55.868412+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rapsheet",
    "text": "Chargers QB Justin Herbert (concussion) has been officially ruled out vs the Patriots. DJ Uiagalelei starts."
-  },
-  {
-   "at": "2026-11-27T21:07:34.995108+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Bhayshul Tuten (JAX RB) status questionable -> out [Ankle]"
   }
  ]
 }
