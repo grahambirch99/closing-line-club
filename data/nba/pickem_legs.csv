@@ -665,5 +665,5 @@ pk-be2d10da36-pr-point-collingillespie-13.5,nba,2026-12-03T01:10:12Z,2026-12-03T
 pk-be2d10da36-un-point-collingillespie-13.5,nba,2026-12-03T01:10:12Z,2026-12-03T02:10:00Z,Sacramento Kings @ Phoenix Suns,underdog,player_points,Collin Gillespie,13.5,Under,0.5498,Pinnacle,0,404,0.5498,L,17
 pk-5766d2e354-pr-point-dariusgarland-21.5,nba,2026-12-03T02:40:17Z,2026-12-03T03:40:00Z,Minnesota Timberwolves @ Los Angeles Clippers,prizepicks,player_points,Darius Garland,21.5,Under,0.5427,Pinnacle,0,406,0.5345,W,8
 pk-5766d2e354-pr-rebou-brooklopez-5,nba,2026-12-03T02:40:17Z,2026-12-03T03:40:00Z,Minnesota Timberwolves @ Los Angeles Clippers,prizepicks,player_rebounds,Brook Lopez,5,Under,0.5422,Kalshi,0,406,0.5422,L,11
-pk-c2d0bca6e7-pr-point-darrynpeterson-18.5,nba,2026-12-04T02:10:01Z,2026-12-04T03:10:00Z,Utah Jazz @ Portland Trail Blazers,prizepicks,player_points,Darryn Peterson,18.5,Under,0.5635,Kalshi,1,412,,pending,
-pk-c2d0bca6e7-pr-rebou-jaxsonhayes-6,nba,2026-12-04T02:10:01Z,2026-12-04T03:10:00Z,Utah Jazz @ Portland Trail Blazers,prizepicks,player_rebounds,Jaxson Hayes,6,Under,0.5523,Kalshi,0,412,,pending,
+pk-c2d0bca6e7-pr-point-darrynpeterson-18.5,nba,2026-12-04T02:10:01Z,2026-12-04T03:10:00Z,Utah Jazz @ Portland Trail Blazers,prizepicks,player_points,Darryn Peterson,18.5,Under,0.5635,Kalshi,1,412,0.513,L,22
+pk-c2d0bca6e7-pr-rebou-jaxsonhayes-6,nba,2026-12-04T02:10:01Z,2026-12-04T03:10:00Z,Utah Jazz @ Portland Trail Blazers,prizepicks,player_rebounds,Jaxson Hayes,6,Under,0.5523,Kalshi,0,412,0.5523,L,10
