@@ -330,3 +330,5 @@
 {"kind": "qb", "team": "LAC", "player": "Justin Herbert", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Justin Herbert listed as questionable for Week 13", "at": "2026-12-04T20:01:21.687993+00:00"}
 {"kind": "qb", "team": "CIN", "player": "Joe Burrow", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Joe Burrow, Tee Higgins questionable for Week 13", "at": "2026-12-04T20:07:29.690181+00:00"}
 {"kind": "injury", "team": "", "player": "Pat Freiermuth", "pos": "", "source": "rotoworld-fb", "text": "Pat Freiermuth (illness) given questionable tag", "at": "2026-12-04T20:25:51.354078+00:00"}
+{"kind": "injury", "team": "", "player": "Deebo Samuel", "pos": "", "source": "rotoworld-fb", "text": "Mike Evans questionable, Deebo Samuel out Week 13", "at": "2026-12-04T20:56:34.749137+00:00"}
+{"kind": "qb", "team": "SF", "player": "Brock Purdy", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Brock Purdy (ankle) will start in Wk 13 vs. Giants", "at": "2026-12-04T20:56:34.749137+00:00"}
