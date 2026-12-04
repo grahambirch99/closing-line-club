@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "at": "2026-12-04T21:24:36.945083+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Brenton Strange (JAX TE) status questionable -> out [Concussion]"
+  },
+  {
+   "at": "2026-12-04T21:24:36.945083+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Bhayshul Tuten (JAX RB) status questionable -> out [Ankle]"
+  },
+  {
+   "at": "2026-12-04T21:18:29.116914+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Malik Nabers (heel) questionable for Week 13"
+  },
+  {
+   "at": "2026-12-04T21:12:20.796713+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "DeVonta Smith limited Friday, questionable"
+  },
+  {
    "at": "2026-12-04T20:56:34.749137+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -155,30 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Justin Herbert (LAC QB) status out -> questionable [Concussion]"
-  },
-  {
-   "at": "2026-12-02T14:14:05.506481+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Carson Beck (ARI QB) status out -> questionable [Back]"
-  },
-  {
-   "at": "2026-12-02T14:14:05.506481+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Brock Purdy (SF QB) status out -> questionable [Ankle]"
-  },
-  {
-   "at": "2026-12-01T19:44:58.531632+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Tyler Shough (NO QB) status questionable -> out [Shoulder - AC Joint]"
-  },
-  {
-   "at": "2026-12-01T00:34:24.450456+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Deshaun Watson (CLE QB) status questionable -> out [Knee]"
   }
  ]
 }
