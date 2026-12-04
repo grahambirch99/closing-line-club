@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "at": "2026-12-04T20:25:51.354078+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Pat Freiermuth (illness) given questionable tag"
+  },
+  {
+   "at": "2026-12-04T20:07:29.690181+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Joe Burrow, Tee Higgins questionable for Week 13"
+  },
+  {
+   "at": "2026-12-04T20:01:21.687993+00:00",
+   "kind": "qb",
+   "source": "rapsheet",
+   "text": "Another starting QB for the Cardinals: Kedon Slovis officially will start, coach Mike LaFleur announces. Carson Beck is out."
+  },
+  {
+   "at": "2026-12-04T20:01:21.687993+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tre' Harris (back) questionable to face Bucs"
+  },
+  {
+   "at": "2026-12-04T20:01:21.687993+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Justin Herbert listed as questionable for Week 13"
+  },
+  {
    "at": "2026-12-03T23:14:43.387500+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -149,36 +179,6 @@
    "kind": "injury",
    "source": "rapsheet",
    "text": "Raiders TE Brock Bowers is officially inactive because of an ankle injury."
-  },
-  {
-   "at": "2026-11-29T21:12:09.859089+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Brenton Strange (JAX TE) status questionable -> out [Concussion]"
-  },
-  {
-   "at": "2026-11-29T21:02:36.379755+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brenton Strange evaluated for a concussion vs TEN"
-  },
-  {
-   "at": "2026-11-29T20:44:28.155500+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Ollie Gordon (knee) questionable to return vs Jets"
-  },
-  {
-   "at": "2026-11-29T19:39:36.347955+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Bengals WR Tee Higgins, questionable with a hamstring injury, is officially inactive. Coach Zac Taylor had expressed a belief that he would go. Instead, caution."
-  },
-  {
-   "at": "2026-11-28T21:41:31.181724+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "The Raiders sign TE Carter Runyon to their active roster, with Brock Bowers questionable once again."
   }
  ]
 }
