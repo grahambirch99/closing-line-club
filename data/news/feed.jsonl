@@ -332,3 +332,7 @@
 {"kind": "injury", "team": "", "player": "Pat Freiermuth", "pos": "", "source": "rotoworld-fb", "text": "Pat Freiermuth (illness) given questionable tag", "at": "2026-12-04T20:25:51.354078+00:00"}
 {"kind": "injury", "team": "", "player": "Deebo Samuel", "pos": "", "source": "rotoworld-fb", "text": "Mike Evans questionable, Deebo Samuel out Week 13", "at": "2026-12-04T20:56:34.749137+00:00"}
 {"kind": "qb", "team": "SF", "player": "Brock Purdy", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Brock Purdy (ankle) will start in Wk 13 vs. Giants", "at": "2026-12-04T20:56:34.749137+00:00"}
+{"kind": "injury", "team": "", "player": "Devonta Smith", "pos": "", "source": "rotoworld-fb", "text": "DeVonta Smith limited Friday, questionable", "at": "2026-12-04T21:12:20.796713+00:00"}
+{"kind": "injury", "team": "", "player": "Malik Nabers", "pos": "", "source": "rotoworld-fb", "text": "Malik Nabers (heel) questionable for Week 13", "at": "2026-12-04T21:18:29.116914+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "JAX", "player": "Brenton Strange", "pos": "TE", "text": "Brenton Strange (JAX TE) status questionable -> out [Concussion]", "at": "2026-12-04T21:24:36.945083+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "JAX", "player": "Bhayshul Tuten", "pos": "RB", "text": "Bhayshul Tuten (JAX RB) status questionable -> out [Ankle]", "at": "2026-12-04T21:24:36.945083+00:00"}
