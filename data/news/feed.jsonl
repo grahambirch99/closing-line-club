@@ -336,3 +336,6 @@
 {"kind": "injury", "team": "", "player": "Malik Nabers", "pos": "", "source": "rotoworld-fb", "text": "Malik Nabers (heel) questionable for Week 13", "at": "2026-12-04T21:18:29.116914+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "JAX", "player": "Brenton Strange", "pos": "TE", "text": "Brenton Strange (JAX TE) status questionable -> out [Concussion]", "at": "2026-12-04T21:24:36.945083+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "JAX", "player": "Bhayshul Tuten", "pos": "RB", "text": "Bhayshul Tuten (JAX RB) status questionable -> out [Ankle]", "at": "2026-12-04T21:24:36.945083+00:00"}
+{"kind": "injury", "team": "", "player": "Parker Washington", "pos": "", "source": "rotoworld-fb", "text": "Parker Washington officially ruled out for Week 13", "at": "2026-12-04T21:28:15.728853+00:00"}
+{"kind": "injury", "team": "", "player": "Cam Skattebo", "pos": "", "source": "rapsheet", "text": "Among players ruled out today: Giants RB Cam Skattebo, Jaguars WR Parker Washington, and RB Bhayshul Tuten.", "at": "2026-12-04T21:31:17.674997+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "NYG", "player": "Cam Skattebo", "pos": "RB", "text": "Cam Skattebo (NYG RB) status questionable -> out [Calf]", "at": "2026-12-04T21:34:19.719932+00:00"}
