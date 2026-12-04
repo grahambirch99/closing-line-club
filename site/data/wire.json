@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-04T21:34:19.719932+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Cam Skattebo (NYG RB) status questionable -> out [Calf]"
+  },
+  {
+   "at": "2026-12-04T21:31:17.674997+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Among players ruled out today: Giants RB Cam Skattebo, Jaguars WR Parker Washington, and RB Bhayshul Tuten."
+  },
+  {
+   "at": "2026-12-04T21:28:15.728853+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Parker Washington officially ruled out for Week 13"
+  },
+  {
    "at": "2026-12-04T21:24:36.945083+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -161,24 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Carson Beck (ARI QB) status questionable -> doubtful [Back]"
-  },
-  {
-   "at": "2026-12-02T18:36:59.522477+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Dallas Goedert (PHI TE) status questionable -> doubtful [Shoulder]"
-  },
-  {
-   "at": "2026-12-02T17:16:17.983175+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Harold Fannin enters concussion protocol"
-  },
-  {
-   "at": "2026-12-02T14:14:05.506481+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Justin Herbert (LAC QB) status out -> questionable [Concussion]"
   }
  ]
 }
