@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-04T21:56:03.031735+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "RJ Harvey questionable after three full sessions"
+  },
+  {
    "at": "2026-12-04T21:34:19.719932+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Brock Purdy (ankle) will be limited on Wednesday"
-  },
-  {
-   "at": "2026-12-02T19:17:05.761484+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Carson Beck (ARI QB) status questionable -> doubtful [Back]"
   }
  ]
 }
