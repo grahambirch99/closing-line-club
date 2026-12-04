@@ -1,4 +1,4 @@
-# NBA Test: paper tracking (updated Fri Dec 4 3:05 PM PT)
+# NBA Test: paper tracking (updated Fri Dec 4 3:15 PM PT)
 
 Rules v2 (research/nba_rules_v2_PREREG.md): fair = Pinnacle + Kalshi ladder; Unders >= 3% edge, Overs >= 6% and no
 longer than +233; Novig/ProphetX only. Scorecard: CLV vs the Kalshi ladder at tip ('Kalshi CLV').
@@ -10,21 +10,21 @@ v3 picks Oct 26-27 (3/game, 8/night caps): 14 picks; graded 5-9, -1.56u; lean (w
   v3.1 matchup disagree: 69 picks; graded 34-34, +1.20u; lean (win - cost) +2.8 pts
   v3.1 matchup none: 209 picks; graded 99-105, +1.76u; lean (win - cost) +1.0 pts
 
-v2 paper bets (no longer posted; its Kalshi-CLV gate was circular): 1082 bets; graded 475-594-0, -7.62u (-1.2% ROI)
+v2 paper bets (no longer posted; its Kalshi-CLV gate was circular): 1084 bets; graded 475-594-0, -7.62u (-1.2% ROI)
 v1 (retired Oct 22, Pinnacle-only fair): 56 bets; graded 17-39-0, -10.66u (-31.4% ROI)
-Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5170 bets; graded 2633-2439-0, -35.53u (-1.4% ROI); lean vs entry price +2.0 pts (n=5072)
+Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5188 bets; graded 2633-2439-0, -35.53u (-1.4% ROI); lean vs entry price +2.0 pts (n=5072)
 
 | Group | Edges | Avg est. edge | With close | Avg CLV vs Pinnacle (pts) | Beat close |
 |---|---|---|---|---|---|
-| Paper bets | 1082 | +6.3% | 827 | +1.55 | 75% |
-| All Tier A/B | 2775 | +5.7% | 2030 | +1.53 | 78% |
-| Tier A | 1766 | +7.0% | 1272 | +1.79 | 78% |
-| Tier B | 1009 | +3.5% | 758 | +1.11 | 77% |
-| Tier C (2-3%) | 1635 | +2.5% | 1209 | +0.89 | 73% |
+| Paper bets | 1084 | +6.3% | 827 | +1.55 | 75% |
+| All Tier A/B | 2783 | +5.7% | 2030 | +1.53 | 78% |
+| Tier A | 1770 | +7.0% | 1272 | +1.79 | 78% |
+| Tier B | 1013 | +3.5% | 758 | +1.11 | 77% |
+| Tier C (2-3%) | 1639 | +2.5% | 1209 | +0.89 | 73% |
 | A/B h2h | 52 | +7.5% | 52 | +1.49 | 90% |
-| A/B assists | 784 | +6.4% | 436 | +1.74 | 80% |
-| A/B points | 1123 | +5.4% | 973 | +1.21 | 72% |
-| A/B rebounds | 809 | +5.5% | 567 | +1.95 | 85% |
+| A/B assists | 786 | +6.4% | 436 | +1.74 | 80% |
+| A/B points | 1126 | +5.4% | 973 | +1.21 | 72% |
+| A/B rebounds | 812 | +5.5% | 567 | +1.95 | 85% |
 | A/B spreads | 3 | +4.1% | 1 | -1.39 | 0% |
 | A/B totals | 4 | +3.7% | 1 | -1.15 | 0% |
 
@@ -35,5 +35,5 @@ prop prices rarely move before tip):
 - CLV vs Kalshi ladder at tip (independent): +2.58 (n=1079, 90% > 0) pts
 - Over share of paper bets: 19%
 
-Nights tracked: 41; edges per night: 2026-10-22 31, 2026-10-23 200, 2026-10-24 211, 2026-10-25 168, 2026-10-26 201, 2026-10-27 80, 2026-10-28 237, 2026-10-29 50, 2026-10-30 198, 2026-10-31 172, 2026-11-01 52, 2026-11-02 223, 2026-11-04 173, 2026-11-05 20, 2026-11-06 110, 2026-11-07 82, 2026-11-08 63, 2026-11-09 86, 2026-11-10 93, 2026-11-11 96, 2026-11-12 63, 2026-11-13 100, 2026-11-14 68, 2026-11-15 96, 2026-11-16 91, 2026-11-17 50, 2026-11-18 102, 2026-11-19 50, 2026-11-20 102, 2026-11-21 62, 2026-11-22 75, 2026-11-23 166, 2026-11-24 38, 2026-11-25 115, 2026-11-27 155, 2026-11-28 61, 2026-11-29 130, 2026-11-30 57, 2026-12-01 110, 2026-12-02 126, 2026-12-03 47
-Odds API credits: 19519 left (shared with NFL); NBA spend by night: 2026-11-27 102, 2026-11-28 54, 2026-11-29 96, 2026-11-30 66, 2026-12-01 90, 2026-12-02 96, 2026-12-03 36
+Nights tracked: 42; edges per night: 2026-10-22 31, 2026-10-23 200, 2026-10-24 211, 2026-10-25 168, 2026-10-26 201, 2026-10-27 80, 2026-10-28 237, 2026-10-29 50, 2026-10-30 198, 2026-10-31 172, 2026-11-01 52, 2026-11-02 223, 2026-11-04 173, 2026-11-05 20, 2026-11-06 110, 2026-11-07 82, 2026-11-08 63, 2026-11-09 86, 2026-11-10 93, 2026-11-11 96, 2026-11-12 63, 2026-11-13 100, 2026-11-14 68, 2026-11-15 96, 2026-11-16 91, 2026-11-17 50, 2026-11-18 102, 2026-11-19 50, 2026-11-20 102, 2026-11-21 62, 2026-11-22 75, 2026-11-23 166, 2026-11-24 38, 2026-11-25 115, 2026-11-27 155, 2026-11-28 61, 2026-11-29 130, 2026-11-30 57, 2026-12-01 110, 2026-12-02 126, 2026-12-03 47, 2026-12-04 12
+Odds API credits: 19366 left (shared with NFL); NBA spend by night: 2026-11-28 54, 2026-11-29 96, 2026-11-30 66, 2026-12-01 90, 2026-12-02 96, 2026-12-03 36, 2026-12-04 6
