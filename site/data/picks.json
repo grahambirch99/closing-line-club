@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:16:13Z",
+ "generated_at": "2026-12-04T00:15:37Z",
  "current_week": 13,
  "weeks": [
   {
@@ -42,6 +42,37 @@
     "n_clv_any": 0
    },
    "picks": [
+    {
+     "id": "2026-W13-0142",
+     "week": 13,
+     "kind": "trial",
+     "tier": "A",
+     "market": "player_rush_attempts",
+     "title": "Kenneth Walker III",
+     "bet": "Over 15.5 rush attempts",
+     "game": "Chiefs at Rams",
+     "kick": "2026-12-04T01:15:00Z",
+     "kick_label": "Thu 5:15 PM PT",
+     "venue": "Novig",
+     "price": "+117",
+     "stake": 7.5,
+     "implied": 46.1,
+     "fair": 48.4,
+     "edge": 5.1,
+     "worst": "+113",
+     "analysis": "Novig at +117 beats Pinnacle's no-vig price (48% to hit), a +5.1% edge after inactives were announced.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-03T23:54:39Z",
+     "rules": "nfl-xmkt-paper",
+     "clv_method": "",
+     "close_moved": "",
+     "clv_ok": false,
+     "strategy": "nfl-xmkt",
+     "live": false
+    },
     {
      "id": "pp-198-971",
      "week": 13,
