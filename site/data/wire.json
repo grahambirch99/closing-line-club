@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-04T20:56:34.749137+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Mike Evans questionable, Deebo Samuel out Week 13"
+  },
+  {
+   "at": "2026-12-04T20:56:34.749137+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Brock Purdy (ankle) will start in Wk 13 vs. Giants"
+  },
+  {
    "at": "2026-12-04T20:25:51.354078+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Deshaun Watson (CLE QB) status questionable -> out [Knee]"
-  },
-  {
-   "at": "2026-11-30T00:02:10.763488+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Brock Bowers (LV TE) status questionable -> out [Ankle]"
-  },
-  {
-   "at": "2026-11-29T23:56:08.295772+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Raiders TE Brock Bowers is officially inactive because of an ankle injury."
   }
  ]
 }
