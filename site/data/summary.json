@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 163,
-  "l": 129,
+  "w": 164,
+  "l": 131,
   "p": 0,
-  "units": 17.94,
-  "roi": 11.7,
+  "units": 17.82,
+  "roi": 11.4,
   "clv": 1.17,
   "beat": 73,
   "n_clv": 49,
-  "clv_any": 0.62,
-  "n_clv_any": 257
+  "clv_any": 0.61,
+  "n_clv_any": 260
  },
  "real_money": {
   "w": 95,
-  "l": 94,
+  "l": 96,
   "p": 0,
-  "units": 5.75,
-  "roi": 5.9,
+  "units": 4.75,
+  "roi": 4.8,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.4,
-  "n_clv_any": 178
+  "clv_any": 0.39,
+  "n_clv_any": 180
  },
  "status": {
   "nfl-v1": {
@@ -65,16 +65,16 @@
   "deadline": "2027-01-13"
  },
  "xmkt": {
-  "w": 3,
+  "w": 4,
   "l": 13,
   "p": 0,
-  "units": -6.92,
-  "roi": -60.2,
+  "units": -6.04,
+  "roi": -49.3,
   "clv": 1.88,
   "beat": 75,
   "n_clv": 8,
-  "clv_any": 1.84,
-  "n_clv_any": 16,
+  "clv_any": 1.7,
+  "n_clv_any": 17,
   "goal": 50
  },
  "cfb": {
@@ -1909,6 +1909,24 @@
    "week": 12,
    "label": "John Metchie III: Under 10.5 receiving yards",
    "units": 17.94
+  },
+  {
+   "id": "2026-W13-0142",
+   "week": 13,
+   "label": "Kenneth Walker III: Over 15.5 rush attempts",
+   "units": 18.82
+  },
+  {
+   "id": "pp-198-971",
+   "week": 13,
+   "label": "Josh Downs: Under 34.5 receiving yards",
+   "units": 18.32
+  },
+  {
+   "id": "pp-198-972",
+   "week": 13,
+   "label": "Patrick Mahomes: Under 10.5 rushing yards",
+   "units": 17.82
   }
  ],
  "clv_by_week": [
@@ -1943,15 +1961,15 @@
    "type": "Mid-week props model",
    "id": "props-midweek",
    "w": 109,
-   "l": 81,
+   "l": 83,
    "p": 0,
-   "units": 16.7,
-   "roi": 17.6,
+   "units": 15.71,
+   "roi": 16.4,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.34,
-   "n_clv_any": 180
+   "clv_any": 0.33,
+   "n_clv_any": 182
   },
   {
    "type": "Game-day picks, rules v2",
@@ -1984,16 +2002,16 @@
   {
    "type": "Game-day picks, new markets",
    "id": "nfl-xmkt",
-   "w": 3,
+   "w": 4,
    "l": 13,
    "p": 0,
-   "units": -6.92,
-   "roi": -60.2,
+   "units": -6.04,
+   "roi": -49.3,
    "clv": 1.88,
    "beat": 75,
    "n_clv": 8,
-   "clv_any": 1.84,
-   "n_clv_any": 16
+   "clv_any": 1.7,
+   "n_clv_any": 17
   },
   {
    "type": "Wind Unders angle",
