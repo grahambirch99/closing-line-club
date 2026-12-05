@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:51:04Z",
+ "generated_at": "2026-12-05T17:24:01Z",
  "current_week": 13,
  "weeks": [
   {
@@ -149,15 +149,15 @@
      "worst": "",
      "status": "pending",
      "actual": "",
-     "clv": null,
+     "clv": -1.0,
      "units": null,
      "posted": "2026-12-05T15:45:00Z",
      "analysis": "ProphetX +127 vs Pinnacle's no-margin 50.0%: 12.2% return, 5.5 pts above break-even after fees. College football prop paper test (ACC/Big 12/Notre Dame games, no Big Ten or SEC teams).",
      "system": "College football props",
      "rules": "cfb-props-v1-paper",
-     "clv_method": "",
-     "close_moved": "",
-     "clv_ok": false,
+     "clv_method": "exact",
+     "close_moved": "1",
+     "clv_ok": true,
      "strategy": "cfb-props",
      "live": false
     },
