@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-05T19:38:48.841596+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Schefter: Justin Herbert will start vs. Buccaneers"
+  },
+  {
    "at": "2026-12-04T21:56:03.031735+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Carnell Tate (shoulder/neck) limited on Wednesday"
-  },
-  {
-   "at": "2026-12-02T19:26:45.452091+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brock Purdy (ankle) will be limited on Wednesday"
   }
  ]
 }
