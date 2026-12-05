@@ -1,15 +1,15 @@
 {
  "season": {
   "w": 164,
-  "l": 131,
+  "l": 132,
   "p": 0,
-  "units": 17.82,
-  "roi": 11.4,
-  "clv": 1.17,
-  "beat": 73,
-  "n_clv": 49,
+  "units": 17.32,
+  "roi": 11.1,
+  "clv": 1.13,
+  "beat": 72,
+  "n_clv": 50,
   "clv_any": 0.61,
-  "n_clv_any": 260
+  "n_clv_any": 261
  },
  "real_money": {
   "w": 95,
@@ -92,15 +92,15 @@
  },
  "cfb_props": {
   "w": 6,
-  "l": 3,
+  "l": 4,
   "p": 0,
-  "units": 1.65,
-  "roi": 36.7,
-  "clv": 2.27,
-  "beat": 67,
-  "n_clv": 6,
-  "clv_any": 2.58,
-  "n_clv_any": 9,
+  "units": 1.15,
+  "roi": 23.0,
+  "clv": 1.8,
+  "beat": 57,
+  "n_clv": 7,
+  "clv_any": 2.22,
+  "n_clv_any": 10,
   "goal": 150
  },
  "curve": [
@@ -1927,6 +1927,12 @@
    "week": 13,
    "label": "Patrick Mahomes: Under 10.5 rushing yards",
    "units": 17.82
+  },
+  {
+   "id": "cfb-7343d0c535-player_rush_yds-deucelawrence",
+   "week": 13,
+   "label": "Deuce Lawrence: Over 60.5 rushing yards",
+   "units": 17.32
   }
  ],
  "clv_by_week": [
@@ -1954,6 +1960,11 @@
    "week": 12,
    "clv": 2.69,
    "n": 8
+  },
+  {
+   "week": 13,
+   "clv": -1.0,
+   "n": 1
   }
  ],
  "by_type": [
@@ -2031,15 +2042,15 @@
    "type": "College football props",
    "id": "cfb-props",
    "w": 6,
-   "l": 3,
+   "l": 4,
    "p": 0,
-   "units": 1.65,
-   "roi": 36.7,
-   "clv": 2.27,
-   "beat": 67,
-   "n_clv": 6,
-   "clv_any": 2.58,
-   "n_clv_any": 9
+   "units": 1.15,
+   "roi": 23.0,
+   "clv": 1.8,
+   "beat": 57,
+   "n_clv": 7,
+   "clv_any": 2.22,
+   "n_clv_any": 10
   }
  ]
 }
