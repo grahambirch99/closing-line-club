@@ -340,3 +340,4 @@
 {"kind": "injury", "team": "", "player": "Cam Skattebo", "pos": "", "source": "rapsheet", "text": "Among players ruled out today: Giants RB Cam Skattebo, Jaguars WR Parker Washington, and RB Bhayshul Tuten.", "at": "2026-12-04T21:31:17.674997+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "NYG", "player": "Cam Skattebo", "pos": "RB", "text": "Cam Skattebo (NYG RB) status questionable -> out [Calf]", "at": "2026-12-04T21:34:19.719932+00:00"}
 {"kind": "injury", "team": "", "player": "Rj Harvey", "pos": "", "source": "rotoworld-fb", "text": "RJ Harvey questionable after three full sessions", "at": "2026-12-04T21:56:03.031735+00:00"}
+{"kind": "qb", "team": "LAC", "player": "Justin Herbert", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Schefter: Justin Herbert will start vs. Buccaneers", "at": "2026-12-05T19:38:48.841596+00:00"}
