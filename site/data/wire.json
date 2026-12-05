@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-05T20:21:51.118679+00:00",
+   "kind": "injury",
+   "source": "tompelissero",
+   "text": "Seahawks RB Jadarian Price suffered a torn ACL in practice Thursday and is out for the season, sources tell The Ringer and Netflix Sports. It was a non-contact injury for Price, the first-round draft pick from Notre Dame. Just the latest bad break for Seattle\u2019s offense."
+  },
+  {
    "at": "2026-12-05T19:38:48.841596+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Malik Nabers (heel) DNP, 'probably good' for Wk 13"
-  },
-  {
-   "at": "2026-12-02T21:42:52.948847+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Carnell Tate (shoulder/neck) limited on Wednesday"
   }
  ]
 }
