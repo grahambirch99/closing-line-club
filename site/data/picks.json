@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:28:18Z",
+ "generated_at": "2026-12-05T16:51:04Z",
  "current_week": 13,
  "weeks": [
   {
@@ -128,6 +128,38 @@
      "system": "Props model: Kalshi only \u00b7 Pinnacle has no line",
      "strategy": "props-midweek",
      "live": true
+    },
+    {
+     "id": "cfb-7343d0c535-player_rush_yds-deucelawrence",
+     "week": 13,
+     "kind": "cfb",
+     "tier": "A",
+     "market": "player_rush_yds",
+     "title": "Deuce Lawrence",
+     "bet": "Over 60.5 rushing yards",
+     "game": "Wake Forest Demon Deacons at Miami Hurricanes",
+     "kick": "2026-12-05T17:00:00Z",
+     "kick_label": "Sat 9:00 AM PT",
+     "venue": "ProphetX",
+     "price": "+127",
+     "stake": 5.0,
+     "implied": 44.1,
+     "fair": 50.0,
+     "edge": 12.2,
+     "worst": "",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-05T15:45:00Z",
+     "analysis": "ProphetX +127 vs Pinnacle's no-margin 50.0%: 12.2% return, 5.5 pts above break-even after fees. College football prop paper test (ACC/Big 12/Notre Dame games, no Big Ten or SEC teams).",
+     "system": "College football props",
+     "rules": "cfb-props-v1-paper",
+     "clv_method": "",
+     "close_moved": "",
+     "clv_ok": false,
+     "strategy": "cfb-props",
+     "live": false
     },
     {
      "id": "2026-W13-0143",
