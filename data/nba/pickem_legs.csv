@@ -677,3 +677,8 @@ pk-660e535011-un-point-kevinhuerter-8.5,nba,2026-12-05T23:40:01Z,2026-12-06T00:4
 pk-660e535011-pr-rebou-ausarthompson-7.5,nba,2026-12-05T23:40:01Z,2026-12-06T00:40:00Z,Boston Celtics @ Detroit Pistons,prizepicks,player_rebounds,Ausar Thompson,7.5,Under,0.5539,Pinnacle,0,418,0.5152,L,13
 pk-660e535011-pr-rebou-johncollins-5.5,nba,2026-12-05T23:40:01Z,2026-12-06T00:40:00Z,Boston Celtics @ Detroit Pistons,prizepicks,player_rebounds,John Collins,5.5,Under,0.5558,Pinnacle,0,418,0.5558,W,3
 pk-c831f17ecf-pr-assis-tyjerome-4,nba,2026-12-06T02:10:01Z,2026-12-06T03:10:00Z,Memphis Grizzlies @ Portland Trail Blazers,prizepicks,player_assists,Ty Jerome,4,Over,0.5631,Kalshi,1,420,0.5631,L,3
+pk-98ce6561f7-pr-point-keyontegeorge-21.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Keyonte George,21.5,Under,0.5448,Pinnacle,0,424,,pending,
+pk-98ce6561f7-pr-point-camthomas-13.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Cam Thomas,13.5,Under,0.5591,Kalshi,0,424,,pending,
+pk-98ce6561f7-pr-point-ryanrollins-15.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Ryan Rollins,15.5,Under,0.5489,Pinnacle,0,424,,pending,
+pk-98ce6561f7-pr-rebou-darrynpeterson-4,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_rebounds,Darryn Peterson,4,Over,0.5687,Kalshi,1,424,,pending,
+pk-98ce6561f7-un-rebou-darrynpeterson-4.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,underdog,player_rebounds,Darryn Peterson,4.5,Under,0.5587,Pinnacle,0,424,,pending,
