@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "at": "2026-12-06T20:01:16.208789+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Keon Coleman inactive for Week 13 vs. Patriots"
+  },
+  {
+   "at": "2026-12-06T19:48:53.889539+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Jayden Daniels (WAS QB) status questionable -> out [Ankle]"
+  },
+  {
+   "at": "2026-12-06T19:36:32.263151+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Michael Penix Jr. (ATL QB) status questionable -> out [Shoulder]"
+  },
+  {
+   "at": "2026-12-06T19:36:32.263151+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Vikings WR Jordan Addison (thumb) has a realistic chance to play today, sources say, despite having thumb surgery just a few weeks ago. He's considered to be a game-time decision."
+  },
+  {
    "at": "2026-12-05T20:21:51.118679+00:00",
    "kind": "injury",
    "source": "tompelissero",
@@ -155,30 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Harold Fannin (concussion) resumes practicing"
-  },
-  {
-   "at": "2026-12-02T23:21:49.375211+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Saquon Barkley (neck) limited Wednesday"
-  },
-  {
-   "at": "2026-12-02T23:03:36.585664+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "DeVonta Smith (glute/elbow) DNP on Wednesday"
-  },
-  {
-   "at": "2026-12-02T23:03:36.585664+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "David Montgomery (foot) limited on Wednesday"
-  },
-  {
-   "at": "2026-12-02T21:48:57.140705+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Malik Nabers (heel) DNP, 'probably good' for Wk 13"
   }
  ]
 }

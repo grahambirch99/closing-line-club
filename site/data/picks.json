@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:02:30Z",
+ "generated_at": "2026-12-06T20:18:25Z",
  "current_week": 13,
  "weeks": [
   {
@@ -1435,6 +1435,37 @@
      "close_moved": "",
      "clv_ok": false,
      "strategy": "sat-preview",
+     "live": false
+    },
+    {
+     "id": "2026-W13-0169",
+     "week": 13,
+     "kind": "trial",
+     "tier": "A",
+     "market": "player_receptions",
+     "title": "Jordan Addison",
+     "bet": "Over 3.5 receptions",
+     "game": "Panthers at Vikings",
+     "kick": "2026-12-06T21:25:00Z",
+     "kick_label": "Sun 1:25 PM PT",
+     "venue": "Novig",
+     "price": "+133",
+     "stake": 7.5,
+     "implied": 42.9,
+     "fair": 45.1,
+     "edge": 5.0,
+     "worst": "+129",
+     "analysis": "Novig at +133 beats Pinnacle's no-vig price (45% to hit), a +5.0% edge after inactives were announced.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-06T19:57:33Z",
+     "rules": "nfl-v2-paper",
+     "clv_method": "",
+     "close_moved": "",
+     "clv_ok": false,
+     "strategy": "nfl-v2",
      "live": false
     },
     {
