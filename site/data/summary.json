@@ -1933,6 +1933,12 @@
    "week": 13,
    "label": "Deuce Lawrence: Over 60.5 rushing yards",
    "units": 17.32
+  },
+  {
+   "id": "wind-ae3429e95ee704c7fd001cade20072d0-42.5",
+   "week": 13,
+   "label": "Commanders at Titans: Under 42.5 points",
+   "units": 17.32
   }
  ],
  "clv_by_week": [
