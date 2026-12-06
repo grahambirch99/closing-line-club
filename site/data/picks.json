@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:35:34Z",
+ "generated_at": "2026-12-06T19:45:42Z",
  "current_week": 13,
  "weeks": [
   {
@@ -1620,7 +1620,7 @@
      "fair": null,
      "edge": null,
      "worst": "",
-     "analysis": "Wind Unders angle (paper): forecast 20.7 mph at kickoff.",
+     "analysis": "Wind Unders angle (paper): forecast 17.1 mph at kickoff.",
      "status": "pending",
      "actual": "",
      "clv": null,
@@ -1685,6 +1685,34 @@
      "system": "Props model: Pinnacle only \u00b7 Kalshi disagrees",
      "strategy": "props-midweek",
      "live": true
+    },
+    {
+     "id": "wind-0db4646c964ecdff19957373fe707546-51.5",
+     "week": 13,
+     "kind": "paper",
+     "tier": "",
+     "market": "totals",
+     "title": "Cowboys at Seahawks",
+     "bet": "Under 51.5 points",
+     "game": "Cowboys at Seahawks",
+     "kick": "2026-12-08T01:15:00Z",
+     "kick_label": "Mon 5:15 PM PT",
+     "venue": "DraftKings",
+     "price": "-103",
+     "stake": null,
+     "implied": null,
+     "fair": null,
+     "edge": null,
+     "worst": "",
+     "analysis": "Wind Unders angle (paper): forecast 10.7 mph at kickoff.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-06T19:41:00Z",
+     "system": "Wind Unders angle",
+     "strategy": "wind",
+     "live": false
     }
    ]
   },
