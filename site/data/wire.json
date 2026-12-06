@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-06T20:54:05.253973+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Lions RB Jahmyr Gibbs is officially questionable with an ankle injury."
+  },
+  {
    "at": "2026-12-06T20:01:16.208789+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Darren Waller (knee) upgrades to limited session"
-  },
-  {
-   "at": "2026-12-03T18:19:55.868412+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Harold Fannin (concussion) resumes practicing"
   }
  ]
 }
