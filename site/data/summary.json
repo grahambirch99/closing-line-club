@@ -1,15 +1,15 @@
 {
  "season": {
-  "w": 191,
-  "l": 157,
+  "w": 192,
+  "l": 158,
   "p": 0,
-  "units": 18.91,
-  "roi": 10.1,
-  "clv": 1.08,
+  "units": 18.75,
+  "roi": 10.0,
+  "clv": 1.1,
   "beat": 74,
-  "n_clv": 69,
-  "clv_any": 0.68,
-  "n_clv_any": 308
+  "n_clv": 70,
+  "clv_any": 0.69,
+  "n_clv_any": 310
  },
  "real_money": {
   "w": 104,
@@ -51,16 +51,16 @@
   }
  },
  "gate": {
-  "w": 28,
+  "w": 29,
   "l": 25,
   "p": 0,
-  "units": 2.55,
-  "roi": 6.9,
+  "units": 3.14,
+  "roi": 8.4,
   "clv": 0.98,
   "beat": 74,
   "n_clv": 27,
-  "clv_any": 0.92,
-  "n_clv_any": 47,
+  "clv_any": 0.95,
+  "n_clv_any": 48,
   "goal": 150,
   "deadline": "2027-01-13"
  },
@@ -2145,112 +2145,124 @@
    "units": 19.25
   },
   {
+   "id": "2026-W13-0144",
+   "week": 13,
+   "label": "Courtland Sutton: Over 2.5 receptions",
+   "units": 18.5
+  },
+  {
    "id": "2026-W13-0147",
    "week": 13,
    "label": "Jonah Coleman: Over 2.5 receptions",
-   "units": 18.5
+   "units": 17.75
   },
   {
    "id": "2026-W13-0151",
    "week": 13,
    "label": "Simi Fehoko: Over 2.5 receptions",
-   "units": 17.75
+   "units": 17.0
   },
   {
    "id": "2026-W13-0166",
    "week": 13,
    "label": "RJ Harvey: Over 2.5 receptions",
-   "units": 18.44
+   "units": 17.69
+  },
+  {
+   "id": "2026-W13-0167",
+   "week": 13,
+   "label": "Elijah Moore: Under 9.5 receiving yards",
+   "units": 18.28
   },
   {
    "id": "2026-W13-0168",
    "week": 13,
    "label": "Saquon Barkley: Over 14.5 rush attempts",
-   "units": 17.69
+   "units": 17.53
   },
   {
    "id": "pp-204-995",
    "week": 13,
    "label": "Trey McBride: Under 49.5 receiving yards",
-   "units": 17.19
+   "units": 17.03
   },
   {
    "id": "pp-204-997",
    "week": 13,
    "label": "Ollie Gordon II: Under 2.5 receptions",
-   "units": 17.84
+   "units": 17.68
   },
   {
    "id": "2026-W13-0145",
    "week": 13,
    "label": "James Cook: Over 1.5 receptions",
-   "units": 18.86
+   "units": 18.7
   },
   {
    "id": "2026-W13-0169",
    "week": 13,
    "label": "Jordan Addison: Over 3.5 receptions",
-   "units": 19.86
+   "units": 19.7
   },
   {
    "id": "pp-204-987",
    "week": 13,
    "label": "Khalil Shakir: Under 36.5 receiving yards",
-   "units": 19.36
+   "units": 19.2
   },
   {
    "id": "pp-204-1000",
    "week": 13,
    "label": "Tommy DeVito: Under 164.5 passing yards",
-   "units": 18.86
+   "units": 18.7
   },
   {
    "id": "pp-204-1014",
    "week": 13,
    "label": "Chuba Hubbard: Under 16.5 receiving yards",
-   "units": 18.36
+   "units": 18.2
   },
   {
    "id": "pp-204-1017",
    "week": 13,
    "label": "Aaron Jones: Under 38.5 rushing yards",
-   "units": 17.86
+   "units": 17.7
   },
   {
    "id": "pp-207-1105",
    "week": 13,
    "label": "DeMario Douglas: Under 23.5 receiving yards",
-   "units": 17.36
+   "units": 17.2
   },
   {
    "id": "2026-W13-0150",
    "week": 13,
    "label": "David Montgomery: Over 1.5 receptions",
-   "units": 18.05
+   "units": 17.89
   },
   {
    "id": "2026-W13-0170",
    "week": 13,
    "label": "Jaylen Warren: Over 16.5 rush attempts",
-   "units": 18.8
+   "units": 18.64
   },
   {
    "id": "pp-204-1002",
    "week": 13,
    "label": "Mason Rudolph: Under 163.5 passing yards",
-   "units": 18.3
+   "units": 18.14
   },
   {
    "id": "pp-204-1026",
    "week": 13,
    "label": "Tank Dell: Under 32.5 receiving yards",
-   "units": 18.91
+   "units": 18.75
   },
   {
    "id": "wind-26bf8e165d2d273ed0772a355f07ab16-36.5",
    "week": 13,
    "label": "Texans at Steelers: Under 36.5 points",
-   "units": 18.91
+   "units": 18.75
   }
  ],
  "clv_by_week": [
@@ -2281,8 +2293,8 @@
   },
   {
    "week": 13,
-   "clv": 0.86,
-   "n": 20
+   "clv": 0.92,
+   "n": 21
   }
  ],
  "by_type": [
@@ -2303,30 +2315,30 @@
   {
    "type": "Game-day picks, rules v2",
    "id": "nfl-v2",
-   "w": 28,
+   "w": 29,
    "l": 25,
    "p": 0,
-   "units": 2.55,
-   "roi": 6.9,
+   "units": 3.14,
+   "roi": 8.4,
    "clv": 0.98,
    "beat": 74,
    "n_clv": 27,
-   "clv_any": 0.92,
-   "n_clv_any": 47
+   "clv_any": 0.95,
+   "n_clv_any": 48
   },
   {
    "type": "Saturday preview",
    "id": "sat-preview",
    "w": 17,
-   "l": 9,
+   "l": 10,
    "p": 0,
-   "units": 7.46,
-   "roi": 38.8,
-   "clv": 0.48,
-   "beat": 71,
-   "n_clv": 21,
-   "clv_any": 0.48,
-   "n_clv_any": 21
+   "units": 6.71,
+   "roi": 33.6,
+   "clv": 0.55,
+   "beat": 73,
+   "n_clv": 22,
+   "clv_any": 0.55,
+   "n_clv_any": 22
   },
   {
    "type": "Game-day picks, new markets",
