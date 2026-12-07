@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 187,
-  "l": 156,
+  "w": 191,
+  "l": 157,
   "p": 0,
-  "units": 17.36,
-  "roi": 9.4,
-  "clv": 1.07,
-  "beat": 73,
-  "n_clv": 67,
-  "clv_any": 0.64,
-  "n_clv_any": 304
+  "units": 18.91,
+  "roi": 10.1,
+  "clv": 1.08,
+  "beat": 74,
+  "n_clv": 69,
+  "clv_any": 0.68,
+  "n_clv_any": 308
  },
  "real_money": {
-  "w": 103,
-  "l": 109,
+  "w": 104,
+  "l": 110,
   "p": 0,
-  "units": 2.46,
-  "roi": 2.2,
+  "units": 2.57,
+  "roi": 2.3,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.45,
-  "n_clv_any": 201
+  "clv_any": 0.49,
+  "n_clv_any": 203
  },
  "status": {
   "nfl-v1": {
@@ -65,16 +65,16 @@
   "deadline": "2027-01-13"
  },
  "xmkt": {
-  "w": 7,
+  "w": 8,
   "l": 17,
   "p": 0,
-  "units": -6.53,
-  "roi": -37.3,
-  "clv": 1.78,
-  "beat": 85,
-  "n_clv": 13,
-  "clv_any": 1.7,
-  "n_clv_any": 24,
+  "units": -5.78,
+  "roi": -31.6,
+  "clv": 1.82,
+  "beat": 86,
+  "n_clv": 14,
+  "clv_any": 1.73,
+  "n_clv_any": 25,
   "goal": 50
  },
  "cfb": {
@@ -2221,6 +2221,36 @@
    "week": 13,
    "label": "DeMario Douglas: Under 23.5 receiving yards",
    "units": 17.36
+  },
+  {
+   "id": "2026-W13-0150",
+   "week": 13,
+   "label": "David Montgomery: Over 1.5 receptions",
+   "units": 18.05
+  },
+  {
+   "id": "2026-W13-0170",
+   "week": 13,
+   "label": "Jaylen Warren: Over 16.5 rush attempts",
+   "units": 18.8
+  },
+  {
+   "id": "pp-204-1002",
+   "week": 13,
+   "label": "Mason Rudolph: Under 163.5 passing yards",
+   "units": 18.3
+  },
+  {
+   "id": "pp-204-1026",
+   "week": 13,
+   "label": "Tank Dell: Under 32.5 receiving yards",
+   "units": 18.91
+  },
+  {
+   "id": "wind-26bf8e165d2d273ed0772a355f07ab16-36.5",
+   "week": 13,
+   "label": "Texans at Steelers: Under 36.5 points",
+   "units": 18.91
   }
  ],
  "clv_by_week": [
@@ -2251,24 +2281,24 @@
   },
   {
    "week": 13,
-   "clv": 0.81,
-   "n": 18
+   "clv": 0.86,
+   "n": 20
   }
  ],
  "by_type": [
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 117,
-   "l": 96,
+   "w": 118,
+   "l": 97,
    "p": 0,
-   "units": 13.42,
+   "units": 13.53,
    "roi": 12.6,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.39,
-   "n_clv_any": 203
+   "clv_any": 0.44,
+   "n_clv_any": 205
   },
   {
    "type": "Game-day picks, rules v2",
@@ -2287,35 +2317,35 @@
   {
    "type": "Saturday preview",
    "id": "sat-preview",
-   "w": 16,
+   "w": 17,
    "l": 9,
    "p": 0,
-   "units": 6.77,
-   "roi": 36.6,
-   "clv": 0.49,
-   "beat": 70,
-   "n_clv": 20,
-   "clv_any": 0.49,
-   "n_clv_any": 20
+   "units": 7.46,
+   "roi": 38.8,
+   "clv": 0.48,
+   "beat": 71,
+   "n_clv": 21,
+   "clv_any": 0.48,
+   "n_clv_any": 21
   },
   {
    "type": "Game-day picks, new markets",
    "id": "nfl-xmkt",
-   "w": 7,
+   "w": 8,
    "l": 17,
    "p": 0,
-   "units": -6.53,
-   "roi": -37.3,
-   "clv": 1.78,
-   "beat": 85,
-   "n_clv": 13,
-   "clv_any": 1.7,
-   "n_clv_any": 24
+   "units": -5.78,
+   "roi": -31.6,
+   "clv": 1.82,
+   "beat": 86,
+   "n_clv": 14,
+   "clv_any": 1.73,
+   "n_clv_any": 25
   },
   {
    "type": "Wind Unders angle",
    "id": "wind",
-   "w": 13,
+   "w": 14,
    "l": 5,
    "p": 0,
    "units": 0,
