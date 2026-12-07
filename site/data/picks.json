@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:00:36Z",
+ "generated_at": "2026-12-07T00:13:27Z",
  "current_week": 13,
  "weeks": [
   {
@@ -1638,6 +1638,37 @@
      "system": "Props model: Kalshi only \u00b7 Pinnacle has no line",
      "strategy": "props-midweek",
      "live": true
+    },
+    {
+     "id": "2026-W13-0170",
+     "week": 13,
+     "kind": "trial",
+     "tier": "A",
+     "market": "player_rush_attempts",
+     "title": "Jaylen Warren",
+     "bet": "Over 16.5 rush attempts",
+     "game": "Texans at Steelers",
+     "kick": "2026-12-07T01:20:00Z",
+     "kick_label": "Sun 5:20 PM PT",
+     "venue": "Novig",
+     "price": "+100",
+     "stake": 7.5,
+     "implied": 50.0,
+     "fair": 52.6,
+     "edge": 5.2,
+     "worst": "-104",
+     "analysis": "Novig at +100 beats Pinnacle's no-vig price (53% to hit), a +5.2% edge after inactives were announced.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-06T23:52:32Z",
+     "rules": "nfl-xmkt-paper",
+     "clv_method": "",
+     "close_moved": "",
+     "clv_ok": false,
+     "strategy": "nfl-xmkt",
+     "live": false
     },
     {
      "id": "pp-204-1002",
