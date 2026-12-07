@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:55:52Z",
+ "generated_at": "2026-12-07T23:56:46Z",
  "current_week": 13,
  "weeks": [
   {
@@ -1852,14 +1852,14 @@
      "game": "Cowboys at Seahawks",
      "kick": "2026-12-08T01:15:00Z",
      "kick_label": "Mon 5:15 PM PT",
-     "venue": "DraftKings",
-     "price": "-103",
+     "venue": "Novig",
+     "price": "-111",
      "stake": null,
      "implied": null,
      "fair": null,
      "edge": null,
      "worst": "",
-     "analysis": "Wind Unders angle (paper): forecast 11.8 mph at kickoff.",
+     "analysis": "Wind Unders angle (paper): forecast 13.1 mph at kickoff.",
      "status": "pending",
      "actual": "",
      "clv": null,
