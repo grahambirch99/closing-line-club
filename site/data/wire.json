@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-07T02:27:47.352963+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Steelers RB Rico Dowdle has been ruled out with a concussion."
+  },
+  {
    "at": "2026-12-06T21:49:45.734719+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Malik Nabers (heel), Cam Skattebo (calf) DNP again"
-  },
-  {
-   "at": "2026-12-03T21:10:50.355947+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Carnell Tate (shoulder/neck) remains limited"
   }
  ]
 }
