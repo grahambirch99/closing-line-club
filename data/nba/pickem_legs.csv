@@ -677,17 +677,17 @@ pk-660e535011-un-point-kevinhuerter-8.5,nba,2026-12-05T23:40:01Z,2026-12-06T00:4
 pk-660e535011-pr-rebou-ausarthompson-7.5,nba,2026-12-05T23:40:01Z,2026-12-06T00:40:00Z,Boston Celtics @ Detroit Pistons,prizepicks,player_rebounds,Ausar Thompson,7.5,Under,0.5539,Pinnacle,0,418,0.5152,L,13
 pk-660e535011-pr-rebou-johncollins-5.5,nba,2026-12-05T23:40:01Z,2026-12-06T00:40:00Z,Boston Celtics @ Detroit Pistons,prizepicks,player_rebounds,John Collins,5.5,Under,0.5558,Pinnacle,0,418,0.5558,W,3
 pk-c831f17ecf-pr-assis-tyjerome-4,nba,2026-12-06T02:10:01Z,2026-12-06T03:10:00Z,Memphis Grizzlies @ Portland Trail Blazers,prizepicks,player_assists,Ty Jerome,4,Over,0.5631,Kalshi,1,420,0.5631,L,3
-pk-98ce6561f7-pr-point-keyontegeorge-21.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Keyonte George,21.5,Under,0.5448,Pinnacle,0,424,,pending,
-pk-98ce6561f7-pr-point-camthomas-13.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Cam Thomas,13.5,Under,0.5591,Kalshi,0,424,,pending,
-pk-98ce6561f7-pr-point-ryanrollins-15.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Ryan Rollins,15.5,Under,0.5489,Pinnacle,0,424,,pending,
-pk-98ce6561f7-pr-rebou-darrynpeterson-4,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_rebounds,Darryn Peterson,4,Over,0.5687,Kalshi,1,424,,pending,
-pk-98ce6561f7-un-rebou-darrynpeterson-4.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,underdog,player_rebounds,Darryn Peterson,4.5,Under,0.5587,Pinnacle,0,424,,pending,
-pk-a0f9e8fe2b-pr-point-jamesharden-18.5,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Orlando Magic @ Cleveland Cavaliers,prizepicks,player_points,James Harden,18.5,Under,0.5546,Kalshi,0,426,,pending,
-pk-a0f9e8fe2b-pr-point-jalensuggs-11.5,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Orlando Magic @ Cleveland Cavaliers,prizepicks,player_points,Jalen Suggs,11.5,Under,0.5503,Kalshi,0,426,,pending,
-pk-a0f9e8fe2b-pr-rebou-desmondbane-4,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Orlando Magic @ Cleveland Cavaliers,prizepicks,player_rebounds,Desmond Bane,4,Under,0.5544,Kalshi,0,426,,pending,
-pk-882987ed40-pr-point-joshhart-10.5,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Washington Wizards @ New York Knicks,prizepicks,player_points,Josh Hart,10.5,Under,0.5448,Pinnacle,0,426,,pending,
-pk-2f5dbee524-pr-rebou-derrickjones-4,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Clippers @ Minnesota Timberwolves,prizepicks,player_rebounds,Derrick Jones,4,Under,0.5433,Kalshi,0,428,,pending,
-pk-2f5dbee524-pr-assis-brooklopez-1.5,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Clippers @ Minnesota Timberwolves,prizepicks,player_assists,Brook Lopez,1.5,Under,0.545,Kalshi,0,428,,pending,
-pk-4e4abcf8e4-pr-point-jakelaravia-6.5,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Lakers @ Oklahoma City Thunder,prizepicks,player_points,Jake LaRavia,6.5,Under,0.5448,Pinnacle,0,428,,pending,
-pk-4e4abcf8e4-pr-rebou-sandromamukelash-4,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Lakers @ Oklahoma City Thunder,prizepicks,player_rebounds,Sandro Mamukelashvili,4,Under,0.5473,Kalshi,0,428,,pending,
+pk-98ce6561f7-pr-point-keyontegeorge-21.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Keyonte George,21.5,Under,0.5448,Pinnacle,0,424,0.5448,L,22
+pk-98ce6561f7-pr-point-camthomas-13.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Cam Thomas,13.5,Under,0.5591,Kalshi,0,424,,W,4
+pk-98ce6561f7-pr-point-ryanrollins-15.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_points,Ryan Rollins,15.5,Under,0.5489,Pinnacle,0,424,,W,12
+pk-98ce6561f7-pr-rebou-darrynpeterson-4,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,prizepicks,player_rebounds,Darryn Peterson,4,Over,0.5687,Kalshi,1,424,,L,1
+pk-98ce6561f7-un-rebou-darrynpeterson-4.5,nba,2026-12-06T21:10:01Z,2026-12-06T22:10:00Z,Milwaukee Bucks @ Utah Jazz,underdog,player_rebounds,Darryn Peterson,4.5,Under,0.5587,Pinnacle,0,424,0.5,W,1
+pk-a0f9e8fe2b-pr-point-jamesharden-18.5,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Orlando Magic @ Cleveland Cavaliers,prizepicks,player_points,James Harden,18.5,Under,0.5546,Kalshi,0,426,0.5546,W,12
+pk-a0f9e8fe2b-pr-point-jalensuggs-11.5,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Orlando Magic @ Cleveland Cavaliers,prizepicks,player_points,Jalen Suggs,11.5,Under,0.5503,Kalshi,0,426,0.5503,L,13
+pk-a0f9e8fe2b-pr-rebou-desmondbane-4,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Orlando Magic @ Cleveland Cavaliers,prizepicks,player_rebounds,Desmond Bane,4,Under,0.5544,Kalshi,0,426,0.5544,W,3
+pk-882987ed40-pr-point-joshhart-10.5,nba,2026-12-06T22:10:05Z,2026-12-06T23:10:00Z,Washington Wizards @ New York Knicks,prizepicks,player_points,Josh Hart,10.5,Under,0.5448,Pinnacle,0,426,,L,15
+pk-2f5dbee524-pr-rebou-derrickjones-4,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Clippers @ Minnesota Timberwolves,prizepicks,player_rebounds,Derrick Jones,4,Under,0.5433,Kalshi,0,428,0.5433,L,5
+pk-2f5dbee524-pr-assis-brooklopez-1.5,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Clippers @ Minnesota Timberwolves,prizepicks,player_assists,Brook Lopez,1.5,Under,0.545,Kalshi,0,428,0.545,W,1
+pk-4e4abcf8e4-pr-point-jakelaravia-6.5,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Lakers @ Oklahoma City Thunder,prizepicks,player_points,Jake LaRavia,6.5,Under,0.5448,Pinnacle,0,428,,L,11
+pk-4e4abcf8e4-pr-rebou-sandromamukelash-4,nba,2026-12-06T23:10:10Z,2026-12-07T00:10:00Z,Los Angeles Lakers @ Oklahoma City Thunder,prizepicks,player_rebounds,Sandro Mamukelashvili,4,Under,0.5473,Kalshi,0,428,0.5473,L,6
 pk-c7bd9abc52-pr-point-domantassabonis-14.5,nba,2026-12-07T01:10:18Z,2026-12-07T02:10:00Z,Sacramento Kings @ Denver Nuggets,prizepicks,player_points,Domantas Sabonis,14.5,Under,0.545,Kalshi,0,430,,pending,
