@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:56:46Z",
+ "generated_at": "2026-12-08T00:15:26Z",
  "current_week": 13,
  "weeks": [
   {
@@ -1783,6 +1783,37 @@
      "posted": "2026-12-06T00:09:00Z",
      "system": "Wind Unders angle",
      "strategy": "wind",
+     "live": false
+    },
+    {
+     "id": "2026-W13-0171",
+     "week": 13,
+     "kind": "trial",
+     "tier": "A",
+     "market": "player_pass_yds",
+     "title": "Dak Prescott",
+     "bet": "Under 252.5 passing yards",
+     "game": "Cowboys at Seahawks",
+     "kick": "2026-12-08T01:15:00Z",
+     "kick_label": "Mon 5:15 PM PT",
+     "venue": "Novig",
+     "price": "+102",
+     "stake": 7.5,
+     "implied": 49.5,
+     "fair": 51.6,
+     "edge": 4.2,
+     "worst": "-100",
+     "analysis": "Novig at +102 beats Pinnacle's no-vig price (52% to hit), a +4.2% edge after inactives were announced.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-07T23:54:31Z",
+     "rules": "nfl-xmkt-paper",
+     "clv_method": "",
+     "close_moved": "",
+     "clv_ok": false,
+     "strategy": "nfl-xmkt",
      "live": false
     },
     {
