@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:15:26Z",
+ "generated_at": "2026-12-08T04:12:14Z",
  "current_week": 13,
  "weeks": [
   {
@@ -1865,7 +1865,7 @@
      "analysis": "Mid-week props model (paper): price +3.0% vs the sharp fair price (Pinnacle). Pinnacle only; Kalshi disagrees.",
      "status": "pending",
      "actual": "",
-     "clv": null,
+     "clv": -8.04,
      "units": null,
      "posted": "2026-12-05T02:07:19Z",
      "system": "Props model: Pinnacle only \u00b7 Kalshi disagrees",
