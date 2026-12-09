@@ -1,4 +1,4 @@
-# NBA Test: paper tracking (updated Tue Dec 8 6:26 PM PT)
+# NBA Test: paper tracking (updated Tue Dec 8 10:03 PM PT)
 
 Rules v2 (research/nba_rules_v2_PREREG.md): fair = Pinnacle + Kalshi ladder; Unders >= 3% edge, Overs >= 6% and no
 longer than +233; Novig/ProphetX only. Scorecard: CLV vs the Kalshi ladder at tip ('Kalshi CLV').
@@ -10,9 +10,9 @@ v3 picks Oct 26-27 (3/game, 8/night caps): 14 picks; graded 5-9, -1.56u; lean (w
   v3.1 matchup disagree: 73 picks; graded 34-38, -0.80u; lean (win - cost) +0.1 pts
   v3.1 matchup none: 216 picks; graded 103-108, +2.07u; lean (win - cost) +1.2 pts
 
-v2 paper bets (no longer posted; its Kalshi-CLV gate was circular): 1121 bets; graded 489-615-0, -10.71u (-1.6% ROI)
+v2 paper bets (no longer posted; its Kalshi-CLV gate was circular): 1121 bets; graded 491-617-0, -10.35u (-1.5% ROI)
 v1 (retired Oct 22, Pinnacle-only fair): 56 bets; graded 17-39-0, -10.66u (-31.4% ROI)
-Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5466 bets; graded 2768-2554-0, -28.67u (-1.1% ROI); lean vs entry price +2.2 pts (n=5322)
+Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5466 bets; graded 2787-2575-0, -29.58u (-1.1% ROI); lean vs entry price +2.1 pts (n=5362)
 
 | Group | Edges | Avg est. edge | With close | Avg CLV vs Pinnacle (pts) | Beat close |
 |---|---|---|---|---|---|
