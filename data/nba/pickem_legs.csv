@@ -704,3 +704,9 @@ pk-c3b57d1696-pr-point-krismurray-6.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:
 pk-c3b57d1696-pr-rebou-zachedey-7.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_rebounds,Zach Edey,7.5,Under,0.5518,Pinnacle,0,440,0.5518,L,11
 pk-c3b57d1696-un-rebou-zachedey-7.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,underdog,player_rebounds,Zach Edey,7.5,Under,0.5518,Pinnacle,0,440,,L,11
 pk-c3b57d1696-pr-rebou-isaiahstewart-4,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_rebounds,Isaiah Stewart,4,Over,0.542,Kalshi,0,440,0.542,W,6
+pk-9cfc9baa97-pr-assis-karlanthonytowns-4,nba,2026-12-10T23:10:01Z,2026-12-11T00:10:00Z,New York Knicks @ Charlotte Hornets,prizepicks,player_assists,Karl-Anthony Towns,4,Under,0.5507,Kalshi,0,442,,pending,
+pk-9cfc9baa97-pr-assis-dennisschroder-2.5,nba,2026-12-10T23:10:01Z,2026-12-11T00:10:00Z,New York Knicks @ Charlotte Hornets,prizepicks,player_assists,Dennis Schroder,2.5,Over,0.5537,Kalshi,0,442,,pending,
+pk-9cfc9baa97-un-assis-dennisschroder-2.5,nba,2026-12-10T23:10:01Z,2026-12-11T00:10:00Z,New York Knicks @ Charlotte Hornets,underdog,player_assists,Dennis Schroder,2.5,Over,0.5537,Kalshi,0,442,,pending,
+pk-08522dc3db-pr-assis-franzwagner-7,nba,2026-12-10T23:10:01Z,2026-12-11T00:10:00Z,Chicago Bulls @ Orlando Magic,prizepicks,player_assists,Franz Wagner,7,Under,0.5527,Kalshi,0,442,,pending,
+pk-0127f11f2b-pr-assis-joelembiid-4.5,nba,2026-12-10T23:10:01Z,2026-12-11T00:10:00Z,Detroit Pistons @ Philadelphia 76ers,prizepicks,player_assists,Joel Embiid,4.5,Under,0.5439,Pinnacle,0,442,,pending,
+pk-0127f11f2b-pr-point-kevinhuerter-10.5,nba,2026-12-10T23:10:01Z,2026-12-11T00:10:00Z,Detroit Pistons @ Philadelphia 76ers,prizepicks,player_points,Kevin Huerter,10.5,Under,0.5448,Pinnacle,0,442,,pending,
