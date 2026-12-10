@@ -349,3 +349,11 @@
 {"kind": "injury", "team": "", "player": "Jahmyr Gibbs", "pos": "", "source": "rapsheet", "text": "Lions RB Jahmyr Gibbs is officially questionable with an ankle injury.", "at": "2026-12-06T20:54:05.253973+00:00"}
 {"kind": "injury", "team": "", "player": "Ollie Gordon", "pos": "", "source": "rotoworld-fb", "text": "Ollie Gordon (ankle) questionable to return", "at": "2026-12-06T21:49:45.734719+00:00"}
 {"kind": "injury", "team": "", "player": "Rico Dowdle", "pos": "", "source": "rapsheet", "text": "Steelers RB Rico Dowdle has been ruled out with a concussion.", "at": "2026-12-07T02:27:47.352963+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "WAS", "player": "Jayden Daniels", "pos": "QB", "text": "Jayden Daniels (WAS QB) status out -> questionable [Ankle]", "at": "2026-12-10T01:53:27.563102+00:00"}
+{"kind": "injury", "team": "", "player": "David Montgomery", "pos": "", "source": "rapsheet", "text": "The Texans have placed RB David Montgomery on Injured Reserve, ending his season.", "at": "2026-12-10T01:53:27.563102+00:00"}
+{"kind": "qb", "team": "ATL", "player": "Andy Dalton", "pos": "QB", "strong": true, "source": "tompelissero", "text": "The Falcons placed QB Michael Penix Jr. on injured reserve because of his left shoulder injury. Andy Dalton will start this week.", "at": "2026-12-10T01:53:27.563102+00:00"}
+{"kind": "injury", "team": "", "player": "Emanuel Wilson", "pos": "", "source": "rotoworld-fb", "text": "Emanuel Wilson (shoulder) DNP Wednesday", "at": "2026-12-10T01:53:27.563102+00:00"}
+{"kind": "injury", "team": "", "player": "Tre Harris", "pos": "", "source": "rotoworld-fb", "text": "Tre' Harris (back) DNP Wednesday", "at": "2026-12-10T01:53:27.563102+00:00"}
+{"kind": "injury", "team": "", "player": "Dandre Swift", "pos": "", "source": "rotoworld-fb", "text": "D'Andre Swift (knee) limited at practice on Wed.", "at": "2026-12-10T01:53:27.563102+00:00"}
+{"kind": "injury", "team": "", "player": "Josh Jacobs", "pos": "", "source": "rotoworld-fb", "text": "Josh Jacobs (finger/ankle) limited on Wednesday", "at": "2026-12-10T01:53:27.563102+00:00"}
+{"kind": "injury", "team": "", "player": "Kc Concepcion", "pos": "", "source": "rotoworld-fb", "text": "KC Concepcion (hamstring) limited on Wednesday", "at": "2026-12-10T01:53:27.563102+00:00"}
