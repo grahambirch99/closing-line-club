@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-10T20:42:48.691604+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Rico Dowdle (concussion) practies on Thursday"
+  },
+  {
    "at": "2026-12-10T18:07:27.906183+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Pat Freiermuth (illness) given questionable tag"
-  },
-  {
-   "at": "2026-12-04T20:07:29.690181+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Joe Burrow, Tee Higgins questionable for Week 13"
   }
  ]
 }
