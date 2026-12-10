@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-10T20:58:27.848165+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "D'Andre Swift (knee) limited again on Thursday"
+  },
+  {
    "at": "2026-12-10T20:42:48.691604+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Brock Purdy (ankle) will start in Wk 13 vs. Giants"
-  },
-  {
-   "at": "2026-12-04T20:25:51.354078+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Pat Freiermuth (illness) given questionable tag"
   }
  ]
 }
