@@ -699,8 +699,8 @@ pk-a7a7abf6dc-pr-rebou-yvesmissi-6.5,nba,2026-12-08T00:10:05Z,2026-12-08T01:10:0
 pk-a7a7abf6dc-pr-rebou-zionwilliamson-6,nba,2026-12-08T00:10:05Z,2026-12-08T01:10:00Z,Golden State Warriors @ New Orleans Pelicans,prizepicks,player_rebounds,Zion Williamson,6,Under,0.5555,Kalshi,0,435,0.5555,L,9
 pk-a7a7abf6dc-pr-point-guisantos-9,nba,2026-12-08T00:10:05Z,2026-12-08T01:10:00Z,Golden State Warriors @ New Orleans Pelicans,prizepicks,player_points,Gui Santos,9,Under,0.5561,Kalshi,0,435,,L,13
 pk-a7a7abf6dc-pr-rebou-alhorford-4,nba,2026-12-08T00:10:05Z,2026-12-08T01:10:00Z,Golden State Warriors @ New Orleans Pelicans,prizepicks,player_rebounds,Al Horford,4,Under,0.5619,Kalshi,0,435,0.5619,W,3
-pk-c3b57d1696-pr-point-victorwembanyama-24.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_points,Victor Wembanyama,24.5,Over,0.755,Kalshi,1,440,,pending,
-pk-c3b57d1696-pr-point-krismurray-6.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_points,Kris Murray,6.5,Under,0.5469,Pinnacle,0,440,,pending,
-pk-c3b57d1696-pr-rebou-zachedey-7.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_rebounds,Zach Edey,7.5,Under,0.5518,Pinnacle,0,440,,pending,
-pk-c3b57d1696-un-rebou-zachedey-7.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,underdog,player_rebounds,Zach Edey,7.5,Under,0.5518,Pinnacle,0,440,,pending,
-pk-c3b57d1696-pr-rebou-isaiahstewart-4,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_rebounds,Isaiah Stewart,4,Over,0.542,Kalshi,0,440,,pending,
+pk-c3b57d1696-pr-point-victorwembanyama-24.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_points,Victor Wembanyama,24.5,Over,0.755,Kalshi,1,440,0.755,W,35
+pk-c3b57d1696-pr-point-krismurray-6.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_points,Kris Murray,6.5,Under,0.5469,Pinnacle,0,440,0.5323,W,5
+pk-c3b57d1696-pr-rebou-zachedey-7.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_rebounds,Zach Edey,7.5,Under,0.5518,Pinnacle,0,440,0.5518,L,11
+pk-c3b57d1696-un-rebou-zachedey-7.5,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,underdog,player_rebounds,Zach Edey,7.5,Under,0.5518,Pinnacle,0,440,,L,11
+pk-c3b57d1696-pr-rebou-isaiahstewart-4,nba,2026-12-09T01:40:10Z,2026-12-09T02:40:00Z,San Antonio Spurs @ Memphis Grizzlies,prizepicks,player_rebounds,Isaiah Stewart,4,Over,0.542,Kalshi,0,440,0.542,W,6
