@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-10T18:07:27.906183+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brenton Strange (concussion) practices on Thursday"
+  },
+  {
    "at": "2026-12-10T01:53:27.563102+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Joe Burrow, Tee Higgins questionable for Week 13"
-  },
-  {
-   "at": "2026-12-04T20:01:21.687993+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "Another starting QB for the Cardinals: Kedon Slovis officially will start, coach Mike LaFleur announces. Carson Beck is out."
   }
  ]
 }
