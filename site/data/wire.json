@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-10T23:05:20.168082+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Quinshon Judkins (concussion) misses practice"
+  },
+  {
+   "at": "2026-12-10T22:59:16.035007+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "KC Concepcion (hamstring) limited again in Wk 14"
+  },
+  {
+   "at": "2026-12-10T22:41:03.138858+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "DeVonta Smith (glute/elbow) limited again on Thu."
+  },
+  {
    "at": "2026-12-10T20:58:27.848165+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Malik Nabers (heel) questionable for Week 13"
-  },
-  {
-   "at": "2026-12-04T21:12:20.796713+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "DeVonta Smith limited Friday, questionable"
-  },
-  {
-   "at": "2026-12-04T20:56:34.749137+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Mike Evans questionable, Deebo Samuel out Week 13"
-  },
-  {
-   "at": "2026-12-04T20:56:34.749137+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Brock Purdy (ankle) will start in Wk 13 vs. Giants"
   }
  ]
 }
