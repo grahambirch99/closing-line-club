@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Jayden Daniels (WAS QB) status out -> questionable [Ankle]"
+  },
+  {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "The Texans have placed RB David Montgomery on Injured Reserve, ending his season."
+  },
+  {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "qb",
+   "source": "tompelissero",
+   "text": "The Falcons placed QB Michael Penix Jr. on injured reserve because of his left shoulder injury. Andy Dalton will start this week."
+  },
+  {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Emanuel Wilson (shoulder) DNP Wednesday"
+  },
+  {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tre' Harris (back) DNP Wednesday"
+  },
+  {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "D'Andre Swift (knee) limited at practice on Wed."
+  },
+  {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Josh Jacobs (finger/ankle) limited on Wednesday"
+  },
+  {
+   "at": "2026-12-10T01:53:27.563102+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "KC Concepcion (hamstring) limited on Wednesday"
+  },
+  {
    "at": "2026-12-07T02:27:47.352963+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -131,54 +179,6 @@
    "kind": "qb",
    "source": "rapsheet",
    "text": "Another starting QB for the Cardinals: Kedon Slovis officially will start, coach Mike LaFleur announces. Carson Beck is out."
-  },
-  {
-   "at": "2026-12-04T20:01:21.687993+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Tre' Harris (back) questionable to face Bucs"
-  },
-  {
-   "at": "2026-12-04T20:01:21.687993+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Justin Herbert listed as questionable for Week 13"
-  },
-  {
-   "at": "2026-12-03T23:14:43.387500+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brock Purdy, Mac Jones limited, Purdy does more"
-  },
-  {
-   "at": "2026-12-03T22:53:27.495410+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Saquon Barkley, Tank Bigsby, Will Shipley limited"
-  },
-  {
-   "at": "2026-12-03T22:53:27.495410+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "DeVonta Smith (glute/elbow) returns, limited Thur."
-  },
-  {
-   "at": "2026-12-03T22:22:31.705342+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Justin Herbert (concussion) upgrades to full"
-  },
-  {
-   "at": "2026-12-03T21:26:40.686568+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Tee Higgins (hamstring) officially limited"
-  },
-  {
-   "at": "2026-12-03T21:13:53.975535+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Malik Nabers (heel), Cam Skattebo (calf) DNP again"
   }
  ]
 }
