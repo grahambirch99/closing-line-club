@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-10T23:30:12.427576+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brock Bowers (ankle) limited again on Thursday"
+  },
+  {
    "at": "2026-12-10T23:05:20.168082+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Bhayshul Tuten (JAX RB) status questionable -> out [Ankle]"
-  },
-  {
-   "at": "2026-12-04T21:18:29.116914+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Malik Nabers (heel) questionable for Week 13"
   }
  ]
 }
