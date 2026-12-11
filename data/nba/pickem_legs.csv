@@ -726,14 +726,14 @@ pk-90fc937b95-pr-point-jakobewalter-9.5,nba,2026-12-11T00:10:46Z,2026-12-11T01:1
 pk-90fc937b95-un-point-jakobewalter-9.5,nba,2026-12-11T00:10:46Z,2026-12-11T01:10:00Z,Toronto Raptors @ Milwaukee Bucks,underdog,player_points,Ja'Kobe Walter,9.5,Over,0.545,Kalshi,0,445,,L,5
 pk-88c22bc043-pr-point-shaigilgeousalex-30.5,nba,2026-12-11T01:10:51Z,2026-12-11T02:10:00Z,Oklahoma City Thunder @ Phoenix Suns,prizepicks,player_points,Shai Gilgeous-Alexander,30.5,Over,0.5547,Pinnacle,0,448,0.5547,L,25
 pk-88c22bc043-pr-point-kenrichwilliams-7.5,nba,2026-12-11T01:10:51Z,2026-12-11T02:10:00Z,Oklahoma City Thunder @ Phoenix Suns,prizepicks,player_points,Kenrich Williams,7.5,Under,0.5448,Pinnacle,0,448,,L,8
-pk-082229b340-pr-assis-stephencurry-4,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Denver Nuggets @ Golden State Warriors,prizepicks,player_assists,Stephen Curry,4,Over,0.5492,Kalshi,0,450,,pending,
-pk-082229b340-pr-rebou-aarongordon-5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Denver Nuggets @ Golden State Warriors,prizepicks,player_rebounds,Aaron Gordon,5,Under,0.5442,Kalshi,0,450,,pending,
-pk-478c873076-pr-assis-darrynpeterson-4,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_assists,Darryn Peterson,4,Under,0.547,Kalshi,0,450,,pending,
-pk-478c873076-pr-assis-keyontegeorge-6,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_assists,Keyonte George,6,Under,0.5439,Kalshi,0,450,,pending,
-pk-478c873076-pr-point-keyontegeorge-19.5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_points,Keyonte George,19.5,Under,0.5427,Pinnacle,0,450,,pending,
-pk-478c873076-un-point-keyontegeorge-19.5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,underdog,player_points,Keyonte George,19.5,Under,0.5427,Pinnacle,0,450,,pending,
-pk-478c873076-pr-rebou-jusufnurkic-7,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_rebounds,Jusuf Nurkic,7,Over,0.5431,Kalshi,0,450,,pending,
-pk-478c873076-pr-assis-laurimarkkanen-1.5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_assists,Lauri Markkanen,1.5,Under,0.545,Kalshi,0,450,,pending,
-pk-ab300cf206-pr-rebou-treylyles-5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Minnesota Timberwolves @ Sacramento Kings,prizepicks,player_rebounds,Trey Lyles,5,Over,0.5514,Kalshi,0,450,,pending,
-pk-34ff61dda6-pr-assis-alperensengun-6.5,nba,2026-12-11T02:40:58Z,2026-12-11T03:40:00Z,Houston Rockets @ Los Angeles Clippers,prizepicks,player_assists,Alperen Sengun,6.5,Under,0.551,Pinnacle,0,451,,pending,
-pk-34ff61dda6-pr-rebou-tarieason-5,nba,2026-12-11T02:40:58Z,2026-12-11T03:40:00Z,Houston Rockets @ Los Angeles Clippers,prizepicks,player_rebounds,Tari Eason,5,Under,0.5442,Kalshi,0,451,,pending,
+pk-082229b340-pr-assis-stephencurry-4,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Denver Nuggets @ Golden State Warriors,prizepicks,player_assists,Stephen Curry,4,Over,0.5492,Kalshi,0,450,,W,6
+pk-082229b340-pr-rebou-aarongordon-5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Denver Nuggets @ Golden State Warriors,prizepicks,player_rebounds,Aaron Gordon,5,Under,0.5442,Kalshi,0,450,0.5442,W,3
+pk-478c873076-pr-assis-darrynpeterson-4,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_assists,Darryn Peterson,4,Under,0.547,Kalshi,0,450,0.547,L,5
+pk-478c873076-pr-assis-keyontegeorge-6,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_assists,Keyonte George,6,Under,0.5439,Kalshi,0,450,0.539,L,13
+pk-478c873076-pr-point-keyontegeorge-19.5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_points,Keyonte George,19.5,Under,0.5427,Pinnacle,0,450,,L,26
+pk-478c873076-un-point-keyontegeorge-19.5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,underdog,player_points,Keyonte George,19.5,Under,0.5427,Pinnacle,0,450,,L,26
+pk-478c873076-pr-rebou-jusufnurkic-7,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_rebounds,Jusuf Nurkic,7,Over,0.5431,Kalshi,0,450,0.5431,W,11
+pk-478c873076-pr-assis-laurimarkkanen-1.5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Utah Jazz @ Los Angeles Lakers,prizepicks,player_assists,Lauri Markkanen,1.5,Under,0.545,Kalshi,0,450,0.56,W,0
+pk-ab300cf206-pr-rebou-treylyles-5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Minnesota Timberwolves @ Sacramento Kings,prizepicks,player_rebounds,Trey Lyles,5,Over,0.5514,Kalshi,0,450,0.5588,W,7
+pk-34ff61dda6-pr-assis-alperensengun-6.5,nba,2026-12-11T02:40:58Z,2026-12-11T03:40:00Z,Houston Rockets @ Los Angeles Clippers,prizepicks,player_assists,Alperen Sengun,6.5,Under,0.551,Pinnacle,0,451,0.5606,L,11
+pk-34ff61dda6-pr-rebou-tarieason-5,nba,2026-12-11T02:40:58Z,2026-12-11T03:40:00Z,Houston Rockets @ Los Angeles Clippers,prizepicks,player_rebounds,Tari Eason,5,Under,0.5442,Kalshi,0,451,0.5442,L,6
