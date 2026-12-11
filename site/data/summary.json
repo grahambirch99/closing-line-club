@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 194,
-  "l": 159,
+  "w": 196,
+  "l": 161,
   "p": 0,
-  "units": 19.02,
+  "units": 19.09,
   "roi": 10.0,
   "clv": 1.11,
   "beat": 75,
   "n_clv": 71,
-  "clv_any": 0.67,
-  "n_clv_any": 312
+  "clv_any": 0.66,
+  "n_clv_any": 316
  },
  "real_money": {
-  "w": 104,
-  "l": 111,
+  "w": 106,
+  "l": 113,
   "p": 0,
-  "units": 2.07,
+  "units": 2.14,
   "roi": 1.9,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
   "clv_any": 0.45,
-  "n_clv_any": 204
+  "n_clv_any": 208
  },
  "status": {
   "nfl-v1": {
@@ -2287,6 +2287,30 @@
    "week": 13,
    "label": "Cowboys at Seahawks: Under 51.5 points",
    "units": 19.02
+  },
+  {
+   "id": "pp-229-1130",
+   "week": 14,
+   "label": "Aaron Jones: Under 1.5 receptions",
+   "units": 18.52
+  },
+  {
+   "id": "pp-229-1132",
+   "week": 14,
+   "label": "Romeo Doubs: Under 20.5 receiving yards",
+   "units": 18.02
+  },
+  {
+   "id": "pp-231-1140",
+   "week": 14,
+   "label": "Rhamondre Stevenson: Under 19.5 receiving yards",
+   "units": 18.56
+  },
+  {
+   "id": "pp-231-1141",
+   "week": 14,
+   "label": "Tommy DeVito: Under 3.5 rush attempts",
+   "units": 19.09
   }
  ],
  "clv_by_week": [
@@ -2325,16 +2349,16 @@
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 118,
-   "l": 98,
+   "w": 120,
+   "l": 100,
    "p": 0,
-   "units": 13.03,
-   "roi": 12.1,
+   "units": 13.1,
+   "roi": 11.9,
    "clv": null,
    "beat": null,
    "n_clv": 0,
    "clv_any": 0.4,
-   "n_clv_any": 206
+   "n_clv_any": 210
   },
   {
    "type": "Game-day picks, rules v2",
