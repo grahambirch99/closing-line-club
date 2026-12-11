@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-10T23:39:51.855414+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Kyren Williams (toe) resumes practicing, limited"
+  },
+  {
+   "at": "2026-12-10T23:33:47.687616+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Mike Evans absent, Deebo Samuel limited in Wk 14"
+  },
+  {
    "at": "2026-12-10T23:30:12.427576+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Parker Washington officially ruled out for Week 13"
-  },
-  {
-   "at": "2026-12-04T21:24:36.945083+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Brenton Strange (JAX TE) status questionable -> out [Concussion]"
-  },
-  {
-   "at": "2026-12-04T21:24:36.945083+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Bhayshul Tuten (JAX RB) status questionable -> out [Ankle]"
   }
  ]
 }
