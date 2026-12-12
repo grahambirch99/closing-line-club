@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "at": "2026-12-12T04:42:06.346855+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Ollie Gordon II (MIA RB) status questionable -> doubtful [Ankle]"
+  },
+  {
+   "at": "2026-12-12T04:42:06.346855+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tyrone Tracy (hamstring) questionable after 3 LPs"
+  },
+  {
+   "at": "2026-12-12T04:42:06.346855+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Mike Evans again questionable for Week 14"
+  },
+  {
+   "at": "2026-12-12T04:42:06.346855+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Parker Washington (shoulder) limited again Friday"
+  },
+  {
+   "at": "2026-12-12T04:42:06.346855+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Josh Jacobs (finger/ankle) questionable vs. Bills"
+  },
+  {
    "at": "2026-12-10T23:39:51.855414+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -149,36 +179,6 @@
    "kind": "injury",
    "source": "tompelissero",
    "text": "Seahawks RB Jadarian Price suffered a torn ACL in practice Thursday and is out for the season, sources tell The Ringer and Netflix Sports. It was a non-contact injury for Price, the first-round draft pick from Notre Dame. Just the latest bad break for Seattle\u2019s offense."
-  },
-  {
-   "at": "2026-12-05T19:38:48.841596+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Schefter: Justin Herbert will start vs. Buccaneers"
-  },
-  {
-   "at": "2026-12-04T21:56:03.031735+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "RJ Harvey questionable after three full sessions"
-  },
-  {
-   "at": "2026-12-04T21:34:19.719932+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Cam Skattebo (NYG RB) status questionable -> out [Calf]"
-  },
-  {
-   "at": "2026-12-04T21:31:17.674997+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Among players ruled out today: Giants RB Cam Skattebo, Jaguars WR Parker Washington, and RB Bhayshul Tuten."
-  },
-  {
-   "at": "2026-12-04T21:28:15.728853+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Parker Washington officially ruled out for Week 13"
   }
  ]
 }

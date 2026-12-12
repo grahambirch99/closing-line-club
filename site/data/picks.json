@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:27:32Z",
+ "generated_at": "2026-12-12T05:09:58Z",
  "current_week": 14,
  "weeks": [
   {
@@ -153,6 +153,37 @@
      "system": "Props model: Kalshi only \u00b7 Pinnacle has no line",
      "strategy": "props-midweek",
      "live": true
+    },
+    {
+     "id": "2026-W14-0172",
+     "week": 14,
+     "kind": "trial",
+     "tier": "A",
+     "market": "player_receptions",
+     "title": "Zavion Thomas",
+     "bet": "Over 1.5 receptions",
+     "game": "Bears at Dolphins",
+     "kick": "2026-12-13T18:00:00Z",
+     "kick_label": "Sun 10:00 AM PT",
+     "venue": "Novig",
+     "price": "-106",
+     "stake": 7.5,
+     "implied": 51.5,
+     "fair": 53.7,
+     "edge": 4.3,
+     "worst": "-109",
+     "analysis": "Novig at -106 beats Pinnacle's no-vig price (54% to hit), a +4.3% edge right after news broke (Ollie Gordon II (MIA RB) status questionable -> doubtful [An).",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-12T04:42:30Z",
+     "rules": "nfl-v2-paper",
+     "clv_method": "",
+     "close_moved": "",
+     "clv_ok": false,
+     "strategy": "nfl-v2",
+     "live": false
     },
     {
      "id": "pp-237-1251",
