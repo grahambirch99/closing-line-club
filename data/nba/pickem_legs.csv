@@ -737,6 +737,6 @@ pk-478c873076-pr-assis-laurimarkkanen-1.5,nba,2026-12-11T02:10:55Z,2026-12-11T03
 pk-ab300cf206-pr-rebou-treylyles-5,nba,2026-12-11T02:10:55Z,2026-12-11T03:10:00Z,Minnesota Timberwolves @ Sacramento Kings,prizepicks,player_rebounds,Trey Lyles,5,Over,0.5514,Kalshi,0,450,0.5588,W,7
 pk-34ff61dda6-pr-assis-alperensengun-6.5,nba,2026-12-11T02:40:58Z,2026-12-11T03:40:00Z,Houston Rockets @ Los Angeles Clippers,prizepicks,player_assists,Alperen Sengun,6.5,Under,0.551,Pinnacle,0,451,0.5606,L,11
 pk-34ff61dda6-pr-rebou-tarieason-5,nba,2026-12-11T02:40:58Z,2026-12-11T03:40:00Z,Houston Rockets @ Los Angeles Clippers,prizepicks,player_rebounds,Tari Eason,5,Under,0.5442,Kalshi,0,451,0.5442,L,6
-pk-dbacd94b21-pr-assis-devinvassell-2.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,prizepicks,player_assists,Devin Vassell,2.5,Over,0.5435,Kalshi,0,454,,pending,
-pk-dbacd94b21-un-assis-devinvassell-2.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,underdog,player_assists,Devin Vassell,2.5,Over,0.5435,Kalshi,0,454,,pending,
-pk-dbacd94b21-pr-rebou-stephoncastle-5.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,prizepicks,player_rebounds,Stephon Castle,5.5,Under,0.5448,Pinnacle,0,454,,pending,
+pk-dbacd94b21-pr-assis-devinvassell-2.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,prizepicks,player_assists,Devin Vassell,2.5,Over,0.5435,Kalshi,0,454,0.5435,W,3
+pk-dbacd94b21-un-assis-devinvassell-2.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,underdog,player_assists,Devin Vassell,2.5,Over,0.5435,Kalshi,0,454,0.5435,W,3
+pk-dbacd94b21-pr-rebou-stephoncastle-5.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,prizepicks,player_rebounds,Stephon Castle,5.5,Under,0.5448,Pinnacle,0,454,0.5448,W,5
