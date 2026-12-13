@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-13T19:54:11.099400+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Denzel Boston (concussion) ruled out Week 14"
+  },
+  {
    "at": "2026-12-13T19:23:02.214890+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Jayden Daniels (WAS QB) status out -> questionable [Ankle]"
-  },
-  {
-   "at": "2026-12-10T01:53:27.563102+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "The Texans have placed RB David Montgomery on Injured Reserve, ending his season."
   }
  ]
 }
