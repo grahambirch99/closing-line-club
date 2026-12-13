@@ -387,3 +387,4 @@
 {"kind": "injury", "team": "", "player": "Denzel Boston", "pos": "", "source": "rapsheet", "text": "Browns WR Denzel Boston has been ruled out with a concussion.", "at": "2026-12-13T19:23:02.214890+00:00"}
 {"kind": "injury", "team": "", "player": "Denzel Boston", "pos": "", "source": "rotoworld-fb", "text": "Denzel Boston (concussion) ruled out Week 14", "at": "2026-12-13T19:54:11.099400+00:00"}
 {"kind": "injury", "team": "", "player": "Caleb Douglas", "pos": "", "source": "rotoworld-fb", "text": "Caleb Douglas (quad) questionable to return vs CHI", "at": "2026-12-13T20:31:13.048312+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "DET", "player": "Sione Vaki", "pos": "RB", "text": "Sione Vaki (DET RB) status questionable -> out [Ribs]", "at": "2026-12-13T21:02:40.954139+00:00"}
