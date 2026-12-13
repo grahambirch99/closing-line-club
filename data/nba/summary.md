@@ -1,4 +1,4 @@
-# NBA Test: paper tracking (updated Sun Dec 13 2:50 PM PT)
+# NBA Test: paper tracking (updated Sun Dec 13 3:00 PM PT)
 
 Rules v2 (research/nba_rules_v2_PREREG.md): fair = Pinnacle + Kalshi ladder; Unders >= 3% edge, Overs >= 6% and no
 longer than +233; Novig/ProphetX only. Scorecard: CLV vs the Kalshi ladder at tip ('Kalshi CLV').
@@ -16,22 +16,22 @@ Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5935 bets; grad
 
 | Group | Edges | Avg est. edge | With close | Avg CLV vs Pinnacle (pts) | Beat close |
 |---|---|---|---|---|---|
-| Paper bets | 1163 | +6.3% | 884 | +1.59 | 76% |
-| All Tier A/B | 3087 | +5.6% | 2256 | +1.55 | 78% |
-| Tier A | 1947 | +6.9% | 1401 | +1.82 | 79% |
-| Tier B | 1140 | +3.5% | 855 | +1.11 | 77% |
-| Tier C (2-3%) | 1860 | +2.5% | 1376 | +0.90 | 74% |
-| A/B h2h | 58 | +7.3% | 57 | +1.47 | 89% |
-| A/B assists | 857 | +6.3% | 475 | +1.76 | 80% |
-| A/B points | 1269 | +5.3% | 1098 | +1.26 | 74% |
-| A/B rebounds | 895 | +5.4% | 623 | +1.94 | 85% |
+| Paper bets | 1163 | +6.3% | 885 | +1.60 | 76% |
+| All Tier A/B | 3087 | +5.6% | 2268 | +1.56 | 79% |
+| Tier A | 1947 | +6.9% | 1409 | +1.82 | 79% |
+| Tier B | 1140 | +3.5% | 859 | +1.11 | 77% |
+| Tier C (2-3%) | 1860 | +2.5% | 1377 | +0.90 | 74% |
+| A/B h2h | 58 | +7.3% | 58 | +1.46 | 90% |
+| A/B assists | 857 | +6.3% | 477 | +1.75 | 81% |
+| A/B points | 1269 | +5.3% | 1104 | +1.26 | 74% |
+| A/B rebounds | 895 | +5.4% | 626 | +1.95 | 85% |
 | A/B spreads | 4 | +3.9% | 2 | -0.90 | 0% |
 | A/B totals | 4 | +3.7% | 1 | -1.15 | 0% |
 
 Independent checks on v2 paper bets (CLV vs Pinnacle mostly restates the starting edge, because Pinnacle's NBA
 prop prices rarely move before tip):
-- Pinnacle fair move, bet to close: -1.23 (n=884, 31% > 0) pts (+ = moved our way)
-- Beat the venue's own closing price: +2.20 (n=1125, 50% > 0) pts
+- Pinnacle fair move, bet to close: -1.23 (n=885, 31% > 0) pts (+ = moved our way)
+- Beat the venue's own closing price: +2.19 (n=1127, 50% > 0) pts
 - CLV vs Kalshi ladder at tip (independent): +2.56 (n=1158, 90% > 0) pts
 - Over share of paper bets: 21%
 
