@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-13T21:02:40.954139+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Sione Vaki (DET RB) status questionable -> out [Ribs]"
+  },
+  {
    "at": "2026-12-13T20:31:13.048312+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Rico Dowdle (concussion) practies on Thursday"
-  },
-  {
-   "at": "2026-12-10T18:07:27.906183+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brenton Strange (concussion) practices on Thursday"
   }
  ]
 }
