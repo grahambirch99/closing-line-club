@@ -740,9 +740,9 @@ pk-34ff61dda6-pr-rebou-tarieason-5,nba,2026-12-11T02:40:58Z,2026-12-11T03:40:00Z
 pk-dbacd94b21-pr-assis-devinvassell-2.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,prizepicks,player_assists,Devin Vassell,2.5,Over,0.5435,Kalshi,0,454,0.5435,W,3
 pk-dbacd94b21-un-assis-devinvassell-2.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,underdog,player_assists,Devin Vassell,2.5,Over,0.5435,Kalshi,0,454,0.5435,W,3
 pk-dbacd94b21-pr-rebou-stephoncastle-5.5,nba,2026-12-12T00:10:02Z,2026-12-12T01:10:00Z,San Antonio Spurs @ Boston Celtics,prizepicks,player_rebounds,Stephon Castle,5.5,Under,0.5448,Pinnacle,0,454,0.5448,W,5
-pk-2bc28d93b1-pr-rebou-nateament-4,nba,2026-12-12T21:10:01Z,2026-12-12T22:10:00Z,Milwaukee Bucks @ Memphis Grizzlies,prizepicks,player_rebounds,Nate Ament,4,Under,0.5473,Kalshi,0,456,,pending,
-pk-2bc28d93b1-pr-rebou-camspencer-4,nba,2026-12-12T21:10:01Z,2026-12-12T22:10:00Z,Milwaukee Bucks @ Memphis Grizzlies,prizepicks,player_rebounds,Cam Spencer,4,Under,0.547,Kalshi,0,456,,pending,
-pk-2bc28d93b1-pr-rebou-isaiahstewart-4.5,nba,2026-12-12T21:10:01Z,2026-12-12T22:10:00Z,Milwaukee Bucks @ Memphis Grizzlies,prizepicks,player_rebounds,Isaiah Stewart,4.5,Over,0.5606,Pinnacle,0,456,,pending,
+pk-2bc28d93b1-pr-rebou-nateament-4,nba,2026-12-12T21:10:01Z,2026-12-12T22:10:00Z,Milwaukee Bucks @ Memphis Grizzlies,prizepicks,player_rebounds,Nate Ament,4,Under,0.5473,Kalshi,0,456,0.5473,P,4
+pk-2bc28d93b1-pr-rebou-camspencer-4,nba,2026-12-12T21:10:01Z,2026-12-12T22:10:00Z,Milwaukee Bucks @ Memphis Grizzlies,prizepicks,player_rebounds,Cam Spencer,4,Under,0.547,Kalshi,0,456,0.547,W,3
+pk-2bc28d93b1-pr-rebou-isaiahstewart-4.5,nba,2026-12-12T21:10:01Z,2026-12-12T22:10:00Z,Milwaukee Bucks @ Memphis Grizzlies,prizepicks,player_rebounds,Isaiah Stewart,4.5,Over,0.5606,Pinnacle,0,456,0.5301,L,4
 pk-60f59ebe9a-un-assis-cobywhite-4.5,nba,2026-12-12T23:10:07Z,2026-12-13T00:10:00Z,Charlotte Hornets @ Washington Wizards,underdog,player_assists,Coby White,4.5,Over,0.5478,Pinnacle,0,458,,pending,
 pk-60f59ebe9a-pr-point-alexsarr-8.5,nba,2026-12-12T23:10:07Z,2026-12-13T00:10:00Z,Charlotte Hornets @ Washington Wizards,prizepicks,player_points,Alex Sarr,8.5,Under,0.5427,Pinnacle,0,458,,pending,
 pk-60f59ebe9a-pr-point-moussadiabate-10,nba,2026-12-12T23:10:07Z,2026-12-13T00:10:00Z,Charlotte Hornets @ Washington Wizards,prizepicks,player_points,Moussa Diabate,10,Under,0.5432,Kalshi,0,458,,pending,
