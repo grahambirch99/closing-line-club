@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 196,
-  "l": 161,
+  "w": 215,
+  "l": 183,
   "p": 0,
-  "units": 19.09,
-  "roi": 10.0,
-  "clv": 1.11,
-  "beat": 75,
-  "n_clv": 71,
-  "clv_any": 0.66,
-  "n_clv_any": 316
+  "units": 18.88,
+  "roi": 8.8,
+  "clv": 1.18,
+  "beat": 73,
+  "n_clv": 83,
+  "clv_any": 0.69,
+  "n_clv_any": 354
  },
  "real_money": {
-  "w": 106,
-  "l": 113,
+  "w": 114,
+  "l": 126,
   "p": 0,
-  "units": 2.14,
-  "roi": 1.9,
+  "units": -0.54,
+  "roi": -0.4,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.45,
-  "n_clv_any": 208
+  "clv_any": 0.44,
+  "n_clv_any": 228
  },
  "status": {
   "nfl-v1": {
@@ -51,30 +51,30 @@
   }
  },
  "gate": {
-  "w": 29,
-  "l": 25,
+  "w": 34,
+  "l": 27,
   "p": 0,
-  "units": 3.14,
-  "roi": 8.4,
-  "clv": 0.98,
-  "beat": 74,
-  "n_clv": 27,
-  "clv_any": 0.95,
-  "n_clv_any": 48,
+  "units": 5.82,
+  "roi": 13.6,
+  "clv": 1.11,
+  "beat": 72,
+  "n_clv": 29,
+  "clv_any": 1.1,
+  "n_clv_any": 55,
   "goal": 150,
   "deadline": "2027-01-13"
  },
  "xmkt": {
-  "w": 9,
-  "l": 17,
+  "w": 10,
+  "l": 19,
   "p": 0,
-  "units": -5.01,
-  "roi": -26.4,
-  "clv": 1.85,
-  "beat": 87,
-  "n_clv": 15,
-  "clv_any": 1.75,
-  "n_clv_any": 26,
+  "units": -5.73,
+  "roi": -27.0,
+  "clv": 1.88,
+  "beat": 88,
+  "n_clv": 17,
+  "clv_any": 1.79,
+  "n_clv_any": 29,
   "goal": 50
  },
  "cfb": {
@@ -2311,6 +2311,252 @@
    "week": 14,
    "label": "Tommy DeVito: Under 3.5 rush attempts",
    "units": 19.09
+  },
+  {
+   "id": "2026-W14-0173",
+   "week": 14,
+   "label": "Woody Marks: Over 2.5 receptions",
+   "units": 20.12
+  },
+  {
+   "id": "2026-W14-0174",
+   "week": 14,
+   "label": "Cyrus Allen: Over 1.5 receptions",
+   "units": 19.62
+  },
+  {
+   "id": "2026-W14-0175",
+   "week": 14,
+   "label": "Darius Cooper: Over 2.5 receptions",
+   "units": 18.87
+  },
+  {
+   "id": "2026-W14-0176",
+   "week": 14,
+   "label": "Treylon Burks: Over 2.5 receptions",
+   "units": 18.12
+  },
+  {
+   "id": "2026-W14-0177",
+   "week": 14,
+   "label": "Chase Brown: Over 3.5 receptions",
+   "units": 18.92
+  },
+  {
+   "id": "2026-W14-0178",
+   "week": 14,
+   "label": "Xavier Restrepo: Over 3.5 receptions",
+   "units": 19.57
+  },
+  {
+   "id": "2026-W14-0179",
+   "week": 14,
+   "label": "Luther Burden III: Over 4.5 receptions",
+   "units": 18.82
+  },
+  {
+   "id": "2026-W14-0180",
+   "week": 14,
+   "label": "KC Concepcion: Over 3.5 receptions",
+   "units": 19.6
+  },
+  {
+   "id": "2026-W14-0181",
+   "week": 14,
+   "label": "Jahan Dotson: Over 21.5 receiving yards",
+   "units": 18.85
+  },
+  {
+   "id": "2026-W14-0182",
+   "week": 14,
+   "label": "Bucky Irving: Over 85.5 rushing yards",
+   "units": 18.1
+  },
+  {
+   "id": "2026-W14-0183",
+   "week": 14,
+   "label": "Sam Roush: Over 13.5 receiving yards",
+   "units": 18.97
+  },
+  {
+   "id": "2026-W14-0184",
+   "week": 14,
+   "label": "Mitchell Evans: Under 1.5 receptions",
+   "units": 20.03
+  },
+  {
+   "id": "2026-W14-0185",
+   "week": 14,
+   "label": "Marvin Harrison Jr.: Over 2.5 receptions",
+   "units": 20.89
+  },
+  {
+   "id": "2026-W14-0186",
+   "week": 14,
+   "label": "Greg Dulcich: Over 2.5 receptions",
+   "units": 21.47
+  },
+  {
+   "id": "2026-W14-0187",
+   "week": 14,
+   "label": "Evan Engram: Over 18.5 receiving yards",
+   "units": 22.28
+  },
+  {
+   "id": "2026-W14-0188",
+   "week": 14,
+   "label": "Denzel Boston: Over 33.5 receiving yards",
+   "units": 21.53
+  },
+  {
+   "id": "2026-W14-0189",
+   "week": 14,
+   "label": "Patrick Mahomes: Over 12.5 rushing yards",
+   "units": 22.31
+  },
+  {
+   "id": "2026-W14-0190",
+   "week": 14,
+   "label": "Dylan Sampson: Over 12.5 rush attempts",
+   "units": 21.56
+  },
+  {
+   "id": "pp-233-1159",
+   "week": 14,
+   "label": "Bo Nix: Under 3.5 rush attempts",
+   "units": 21.06
+  },
+  {
+   "id": "pp-233-1160",
+   "week": 14,
+   "label": "Joe Burrow: Under 35.5 pass attempts",
+   "units": 21.67
+  },
+  {
+   "id": "pp-233-1161",
+   "week": 14,
+   "label": "Emmett Johnson: Under 2.5 receptions",
+   "units": 22.07
+  },
+  {
+   "id": "pp-233-1164",
+   "week": 14,
+   "label": "Tommy Tremble: Under 17.5 receiving yards",
+   "units": 21.57
+  },
+  {
+   "id": "pp-233-1168",
+   "week": 14,
+   "label": "Chuba Hubbard: Under 86.5 rushing yards",
+   "units": 21.07
+  },
+  {
+   "id": "pp-233-1169",
+   "week": 14,
+   "label": "Carnell Tate: Under 75.5 receiving yards",
+   "units": 20.57
+  },
+  {
+   "id": "pp-233-1170",
+   "week": 14,
+   "label": "RJ Harvey: Under 22.5 receiving yards",
+   "units": 20.07
+  },
+  {
+   "id": "pp-233-1180",
+   "week": 14,
+   "label": "Cam Ward: Under 233.5 passing yards",
+   "units": 19.57
+  },
+  {
+   "id": "pp-237-1251",
+   "week": 14,
+   "label": "Travis Kelce: Under 46.5 receiving yards",
+   "units": 19.07
+  },
+  {
+   "id": "pp-237-1268",
+   "week": 14,
+   "label": "Bryce Young: Under 1.5 rushing yards",
+   "units": 19.65
+  },
+  {
+   "id": "pp-237-1274",
+   "week": 14,
+   "label": "Josh Downs: Under 4.5 receptions",
+   "units": 20.02
+  },
+  {
+   "id": "pp-237-1279",
+   "week": 14,
+   "label": "Shedeur Sanders: Under 180.5 passing yards",
+   "units": 19.52
+  },
+  {
+   "id": "pp-237-1286",
+   "week": 14,
+   "label": "Bijan Robinson: Under 28.5 receiving yards",
+   "units": 19.98
+  },
+  {
+   "id": "pp-237-1294",
+   "week": 14,
+   "label": "Anthony Richardson: Under 41.5 rushing yards",
+   "units": 19.48
+  },
+  {
+   "id": "pp-237-1295",
+   "week": 14,
+   "label": "Tank Dell: Under 2.5 receptions",
+   "units": 18.98
+  },
+  {
+   "id": "pp-239-1325",
+   "week": 14,
+   "label": "Raheim Sanders: Under 26.5 rushing yards",
+   "units": 18.48
+  },
+  {
+   "id": "pp-239-1332",
+   "week": 14,
+   "label": "Saquon Barkley: Under 60.5 rushing yards",
+   "units": 18.91
+  },
+  {
+   "id": "pp-239-1333",
+   "week": 14,
+   "label": "Omar Cooper Jr.: Under 31.5 receiving yards",
+   "units": 19.43
+  },
+  {
+   "id": "pp-239-1335",
+   "week": 14,
+   "label": "Kyle Pitts: Under 22.5 receiving yards",
+   "units": 18.93
+  },
+  {
+   "id": "pp-239-1350",
+   "week": 14,
+   "label": "Calvin Ridley: Under 16.5 receiving yards",
+   "units": 19.38
+  },
+  {
+   "id": "pp-239-1351",
+   "week": 14,
+   "label": "Devontez Walker: Under 10.5 receiving yards",
+   "units": 18.88
+  },
+  {
+   "id": "wind-2c6added7199a59f1e9dae8492c29da4-39.5",
+   "week": 14,
+   "label": "Bears at Dolphins: Under 39.5 points",
+   "units": 18.88
+  },
+  {
+   "id": "wind-5dc9cb8fba610d682dc670ae4e7d59f3-45.5",
+   "week": 14,
+   "label": "Texans at Commanders: Under 45.5 points",
+   "units": 18.88
   }
  ],
  "clv_by_week": [
@@ -2343,70 +2589,75 @@
    "week": 13,
    "clv": 0.99,
    "n": 22
+  },
+  {
+   "week": 14,
+   "clv": 1.55,
+   "n": 12
   }
  ],
  "by_type": [
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 120,
-   "l": 100,
+   "w": 128,
+   "l": 113,
    "p": 0,
-   "units": 13.1,
-   "roi": 11.9,
+   "units": 10.41,
+   "roi": 8.6,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.4,
-   "n_clv_any": 210
+   "clv_any": 0.39,
+   "n_clv_any": 230
   },
   {
    "type": "Game-day picks, rules v2",
    "id": "nfl-v2",
-   "w": 29,
-   "l": 25,
+   "w": 34,
+   "l": 27,
    "p": 0,
-   "units": 3.14,
-   "roi": 8.4,
-   "clv": 0.98,
-   "beat": 74,
-   "n_clv": 27,
-   "clv_any": 0.95,
-   "n_clv_any": 48
+   "units": 5.82,
+   "roi": 13.6,
+   "clv": 1.11,
+   "beat": 72,
+   "n_clv": 29,
+   "clv_any": 1.1,
+   "n_clv_any": 55
   },
   {
    "type": "Saturday preview",
    "id": "sat-preview",
-   "w": 17,
-   "l": 10,
+   "w": 21,
+   "l": 14,
    "p": 0,
-   "units": 6.71,
-   "roi": 33.6,
-   "clv": 0.55,
-   "beat": 73,
-   "n_clv": 22,
-   "clv_any": 0.55,
-   "n_clv_any": 22
+   "units": 7.22,
+   "roi": 28.1,
+   "clv": 0.69,
+   "beat": 70,
+   "n_clv": 30,
+   "clv_any": 0.69,
+   "n_clv_any": 30
   },
   {
    "type": "Game-day picks, new markets",
    "id": "nfl-xmkt",
-   "w": 9,
-   "l": 17,
+   "w": 10,
+   "l": 19,
    "p": 0,
-   "units": -5.01,
-   "roi": -26.4,
-   "clv": 1.85,
-   "beat": 87,
-   "n_clv": 15,
-   "clv_any": 1.75,
-   "n_clv_any": 26
+   "units": -5.73,
+   "roi": -27.0,
+   "clv": 1.88,
+   "beat": 88,
+   "n_clv": 17,
+   "clv_any": 1.79,
+   "n_clv_any": 29
   },
   {
    "type": "Wind Unders angle",
    "id": "wind",
-   "w": 15,
-   "l": 5,
+   "w": 16,
+   "l": 6,
    "p": 0,
    "units": 0,
    "roi": null,
