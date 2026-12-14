@@ -1,18 +1,18 @@
-# NBA Test: paper tracking (updated Sun Dec 13 5:51 PM PT)
+# NBA Test: paper tracking (updated Sun Dec 13 9:01 PM PT)
 
 Rules v2 (research/nba_rules_v2_PREREG.md): fair = Pinnacle + Kalshi ladder; Unders >= 3% edge, Overs >= 6% and no
 longer than +233; Novig/ProphetX only. Scorecard: CLV vs the Kalshi ladder at tip ('Kalshi CLV').
 Gate (100+ graded): Kalshi CLV >= +1.0 pt with lower 95% bound > 0, >= 55% beat it, wins not significantly below expected.
 
-v3.1 picks (no caps, from Oct 28; the posted NBA bets; gate at 400): 382 picks; graded 177-193, +0.41u; lean (win - cost) +0.5 pts
+v3.1 picks (no caps, from Oct 28; the posted NBA bets; gate at 400): 382 picks; graded 180-194, +1.52u; lean (win - cost) +0.8 pts
 v3 picks Oct 26-27 (3/game, 8/night caps): 14 picks; graded 5-9, -1.56u; lean (win - cost) -8.8 pts
   v3.1 matchup agree: 66 picks; graded 31-34, +0.07u; lean (win - cost) +0.6 pts
-  v3.1 matchup disagree: 83 picks; graded 39-41, +0.87u; lean (win - cost) +1.8 pts
-  v3.1 matchup none: 233 picks; graded 107-118, -0.54u; lean (win - cost) +0.0 pts
+  v3.1 matchup disagree: 83 picks; graded 40-41, +1.38u; lean (win - cost) +2.4 pts
+  v3.1 matchup none: 233 picks; graded 109-119, +0.06u; lean (win - cost) +0.2 pts
 
-v2 paper bets (no longer posted; its Kalshi-CLV gate was circular): 1166 bets; graded 509-639-0, -11.38u (-1.6% ROI)
+v2 paper bets (no longer posted; its Kalshi-CLV gate was circular): 1166 bets; graded 511-641-0, -11.31u (-1.6% ROI)
 v1 (retired Oct 22, Pinnacle-only fair): 56 bets; graded 17-39-0, -10.66u (-31.4% ROI)
-Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5959 bets; graded 3006-2787-0, -38.51u (-1.3% ROI); lean vs entry price +2.0 pts (n=5793)
+Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5959 bets; graded 3026-2805-0, -38.75u (-1.3% ROI); lean vs entry price +2.0 pts (n=5831)
 
 | Group | Edges | Avg est. edge | With close | Avg CLV vs Pinnacle (pts) | Beat close |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Independent checks on v2 paper bets (CLV vs Pinnacle mostly restates the startin
 prop prices rarely move before tip):
 - Pinnacle fair move, bet to close: -1.24 (n=887, 31% > 0) pts (+ = moved our way)
 - Beat the venue's own closing price: +2.21 (n=1130, 50% > 0) pts
-- CLV vs Kalshi ladder at tip (independent): +2.56 (n=1162, 90% > 0) pts
+- CLV vs Kalshi ladder at tip (independent): +2.56 (n=1163, 90% > 0) pts
 - Over share of paper bets: 20%
 
 Nights tracked: 50; edges per night: 2026-10-22 31, 2026-10-23 200, 2026-10-24 211, 2026-10-25 168, 2026-10-26 201, 2026-10-27 80, 2026-10-28 237, 2026-10-29 50, 2026-10-30 198, 2026-10-31 172, 2026-11-01 52, 2026-11-02 223, 2026-11-04 173, 2026-11-05 20, 2026-11-06 110, 2026-11-07 82, 2026-11-08 63, 2026-11-09 86, 2026-11-10 93, 2026-11-11 96, 2026-11-12 63, 2026-11-13 100, 2026-11-14 68, 2026-11-15 96, 2026-11-16 91, 2026-11-17 50, 2026-11-18 102, 2026-11-19 50, 2026-11-20 102, 2026-11-21 62, 2026-11-22 75, 2026-11-23 166, 2026-11-24 38, 2026-11-25 115, 2026-11-27 155, 2026-11-28 61, 2026-11-29 130, 2026-11-30 57, 2026-12-01 110, 2026-12-02 126, 2026-12-03 47, 2026-12-04 28, 2026-12-05 40, 2026-12-06 87, 2026-12-07 41, 2026-12-08 35, 2026-12-10 158, 2026-12-11 19, 2026-12-12 95, 2026-12-13 51
