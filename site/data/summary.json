@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 219,
-  "l": 190,
+  "w": 223,
+  "l": 192,
   "p": 0,
-  "units": 17.08,
-  "roi": 7.7,
-  "clv": 1.14,
-  "beat": 73,
-  "n_clv": 85,
-  "clv_any": 0.71,
-  "n_clv_any": 363
+  "units": 17.96,
+  "roi": 8.0,
+  "clv": 1.12,
+  "beat": 72,
+  "n_clv": 86,
+  "clv_any": 0.72,
+  "n_clv_any": 369
  },
  "real_money": {
-  "w": 117,
-  "l": 130,
+  "w": 120,
+  "l": 131,
   "p": 0,
-  "units": -0.88,
-  "roi": -0.7,
+  "units": -0.16,
+  "roi": -0.1,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.47,
-  "n_clv_any": 234
+  "clv_any": 0.48,
+  "n_clv_any": 238
  },
  "status": {
   "nfl-v1": {
@@ -45,9 +45,9 @@
    "reason": "Failed its pre-registered test at 1,500 bets; post-mortem found a look-ahead leak (273 bets saved after tip)"
   },
   "nfl-v2": {
-   "status": "live",
-   "since": "2026-12-14T01:02:19Z",
-   "reason": "61 graded, ROI +13.6% (> +10%)"
+   "status": "paper",
+   "since": "2026-12-14T05:29:46Z",
+   "reason": "ROI fell to +9.6% (< +10%) on 65 graded"
   },
   "sat-preview": {
    "status": "live",
@@ -57,29 +57,29 @@
  },
  "gate": {
   "w": 35,
-  "l": 30,
+  "l": 31,
   "p": 0,
-  "units": 4.37,
-  "roi": 9.6,
-  "clv": 1.03,
-  "beat": 71,
-  "n_clv": 31,
-  "clv_any": 1.08,
-  "n_clv_any": 58,
+  "units": 3.62,
+  "roi": 7.8,
+  "clv": 0.97,
+  "beat": 69,
+  "n_clv": 32,
+  "clv_any": 1.04,
+  "n_clv_any": 59,
   "goal": 150,
   "deadline": "2027-01-13"
  },
  "xmkt": {
-  "w": 10,
+  "w": 11,
   "l": 19,
   "p": 0,
-  "units": -5.73,
-  "roi": -27.0,
+  "units": -4.83,
+  "roi": -22.0,
   "clv": 1.88,
   "beat": 88,
   "n_clv": 17,
-  "clv_any": 1.79,
-  "n_clv_any": 29,
+  "clv_any": 1.82,
+  "n_clv_any": 30,
   "goal": 50
  },
  "cfb": {
@@ -2628,6 +2628,42 @@
    "week": 14,
    "label": "Zach Charbonnet: Under 69.5 rushing yards",
    "units": 17.08
+  },
+  {
+   "id": "2026-W14-0195",
+   "week": 14,
+   "label": "James Cook: Under 1.5 receptions",
+   "units": 16.33
+  },
+  {
+   "id": "2026-W14-0196",
+   "week": 14,
+   "label": "Savion Williams: Over 4.5 rushing yards",
+   "units": 17.23
+  },
+  {
+   "id": "pp-233-1163",
+   "week": 14,
+   "label": "Josh Allen: Under 222.5 passing yards",
+   "units": 16.73
+  },
+  {
+   "id": "pp-233-1174",
+   "week": 14,
+   "label": "Dalton Kincaid: Under 38.5 receiving yards",
+   "units": 17.18
+  },
+  {
+   "id": "pp-237-1281",
+   "week": 14,
+   "label": "Ty Johnson: Under 2.5 receptions",
+   "units": 17.5
+  },
+  {
+   "id": "pp-239-1344",
+   "week": 14,
+   "label": "Jordan Love: Under 35.5 pass attempts",
+   "units": 17.96
   }
  ],
  "clv_by_week": [
@@ -2663,38 +2699,38 @@
   },
   {
    "week": 14,
-   "clv": 1.31,
-   "n": 14
+   "clv": 1.17,
+   "n": 15
   }
  ],
  "by_type": [
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 131,
-   "l": 117,
+   "w": 134,
+   "l": 118,
    "p": 0,
-   "units": 10.07,
-   "roi": 8.1,
+   "units": 10.79,
+   "roi": 8.6,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.43,
-   "n_clv_any": 236
+   "clv_any": 0.44,
+   "n_clv_any": 240
   },
   {
    "type": "Game-day picks, rules v2",
    "id": "nfl-v2",
    "w": 35,
-   "l": 30,
+   "l": 31,
    "p": 0,
-   "units": 4.37,
-   "roi": 9.6,
-   "clv": 1.03,
-   "beat": 71,
-   "n_clv": 31,
-   "clv_any": 1.08,
-   "n_clv_any": 58
+   "units": 3.62,
+   "roi": 7.8,
+   "clv": 0.97,
+   "beat": 69,
+   "n_clv": 32,
+   "clv_any": 1.04,
+   "n_clv_any": 59
   },
   {
    "type": "Saturday preview",
@@ -2713,16 +2749,16 @@
   {
    "type": "Game-day picks, new markets",
    "id": "nfl-xmkt",
-   "w": 10,
+   "w": 11,
    "l": 19,
    "p": 0,
-   "units": -5.73,
-   "roi": -27.0,
+   "units": -4.83,
+   "roi": -22.0,
    "clv": 1.88,
    "beat": 88,
    "n_clv": 17,
-   "clv_any": 1.79,
-   "n_clv_any": 29
+   "clv_any": 1.82,
+   "n_clv_any": 30
   },
   {
    "type": "Wind Unders angle",
