@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 215,
-  "l": 183,
+  "w": 219,
+  "l": 190,
   "p": 0,
-  "units": 18.88,
-  "roi": 8.8,
-  "clv": 1.18,
+  "units": 17.08,
+  "roi": 7.7,
+  "clv": 1.14,
   "beat": 73,
-  "n_clv": 83,
-  "clv_any": 0.69,
-  "n_clv_any": 354
+  "n_clv": 85,
+  "clv_any": 0.71,
+  "n_clv_any": 363
  },
  "real_money": {
-  "w": 114,
-  "l": 126,
+  "w": 117,
+  "l": 130,
   "p": 0,
-  "units": -0.54,
-  "roi": -0.4,
+  "units": -0.88,
+  "roi": -0.7,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.44,
-  "n_clv_any": 228
+  "clv_any": 0.47,
+  "n_clv_any": 234
  },
  "status": {
   "nfl-v1": {
@@ -35,9 +35,9 @@
    "reason": "Kalshi teaser legs cost what they win (76.8% vs 76.9%, n=39); sportsbook teasers not legal in CA"
   },
   "props-midweek": {
-   "status": "live",
-   "since": "2026-11-02T17:59:27Z",
-   "reason": "60 graded, ROI +26.8% (> +10%)"
+   "status": "paper",
+   "since": "2026-12-14T01:02:19Z",
+   "reason": "ROI fell to +8.6% (< +10%) on 241 graded"
   },
   "nba-h2h": {
    "status": "retired",
@@ -45,22 +45,27 @@
    "reason": "Failed its pre-registered test at 1,500 bets; post-mortem found a look-ahead leak (273 bets saved after tip)"
   },
   "nfl-v2": {
-   "status": "paper",
-   "since": "2026-11-23T01:06:52Z",
-   "reason": "ROI fell to +5.9% (< +10%) on 34 graded"
+   "status": "live",
+   "since": "2026-12-14T01:02:19Z",
+   "reason": "61 graded, ROI +13.6% (> +10%)"
+  },
+  "sat-preview": {
+   "status": "live",
+   "since": "2026-12-14T01:02:19Z",
+   "reason": "35 graded, ROI +28.1% (> +10%)"
   }
  },
  "gate": {
-  "w": 34,
-  "l": 27,
+  "w": 35,
+  "l": 30,
   "p": 0,
-  "units": 5.82,
-  "roi": 13.6,
-  "clv": 1.11,
-  "beat": 72,
-  "n_clv": 29,
-  "clv_any": 1.1,
-  "n_clv_any": 55,
+  "units": 4.37,
+  "roi": 9.6,
+  "clv": 1.03,
+  "beat": 71,
+  "n_clv": 31,
+  "clv_any": 1.08,
+  "n_clv_any": 58,
   "goal": 150,
   "deadline": "2027-01-13"
  },
@@ -2557,6 +2562,72 @@
    "week": 14,
    "label": "Texans at Commanders: Under 45.5 points",
    "units": 18.88
+  },
+  {
+   "id": "2026-W14-0191",
+   "week": 14,
+   "label": "Ladd McConkey: Under 4.5 receptions",
+   "units": 18.13
+  },
+  {
+   "id": "2026-W14-0192",
+   "week": 14,
+   "label": "Quentin Johnston: Under 22.5 receiving yards",
+   "units": 17.38
+  },
+  {
+   "id": "pp-233-1172",
+   "week": 14,
+   "label": "Omarion Hampton: Under 5.5 receiving yards",
+   "units": 16.88
+  },
+  {
+   "id": "pp-237-1304",
+   "week": 14,
+   "label": "Brock Bowers: Under 5.5 receptions",
+   "units": 17.34
+  },
+  {
+   "id": "pp-239-1341",
+   "week": 14,
+   "label": "Ashton Jeanty: Under 27.5 receiving yards",
+   "units": 16.84
+  },
+  {
+   "id": "2026-W14-0193",
+   "week": 14,
+   "label": "Christian McCaffrey: Under 3.5 receptions",
+   "units": 17.64
+  },
+  {
+   "id": "2026-W14-0194",
+   "week": 14,
+   "label": "Konata Mumpfield: Over 52.5 receiving yards",
+   "units": 16.89
+  },
+  {
+   "id": "pp-233-1158",
+   "week": 14,
+   "label": "Colby Parkinson: Under 21.5 receiving yards",
+   "units": 16.39
+  },
+  {
+   "id": "pp-233-1175",
+   "week": 14,
+   "label": "Rashid Shaheed: Under 17.5 receiving yards",
+   "units": 16.96
+  },
+  {
+   "id": "pp-233-1182",
+   "week": 14,
+   "label": "Brock Purdy: Under 15.5 rushing yards",
+   "units": 16.46
+  },
+  {
+   "id": "pp-237-1263",
+   "week": 14,
+   "label": "Zach Charbonnet: Under 69.5 rushing yards",
+   "units": 17.08
   }
  ],
  "clv_by_week": [
@@ -2592,38 +2663,38 @@
   },
   {
    "week": 14,
-   "clv": 1.55,
-   "n": 12
+   "clv": 1.31,
+   "n": 14
   }
  ],
  "by_type": [
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 128,
-   "l": 113,
+   "w": 131,
+   "l": 117,
    "p": 0,
-   "units": 10.41,
-   "roi": 8.6,
+   "units": 10.07,
+   "roi": 8.1,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.39,
-   "n_clv_any": 230
+   "clv_any": 0.43,
+   "n_clv_any": 236
   },
   {
    "type": "Game-day picks, rules v2",
    "id": "nfl-v2",
-   "w": 34,
-   "l": 27,
+   "w": 35,
+   "l": 30,
    "p": 0,
-   "units": 5.82,
-   "roi": 13.6,
-   "clv": 1.11,
-   "beat": 72,
-   "n_clv": 29,
-   "clv_any": 1.1,
-   "n_clv_any": 55
+   "units": 4.37,
+   "roi": 9.6,
+   "clv": 1.03,
+   "beat": 71,
+   "n_clv": 31,
+   "clv_any": 1.08,
+   "n_clv_any": 58
   },
   {
    "type": "Saturday preview",
