@@ -766,3 +766,9 @@ pk-da1f721bc9-pr-point-kevinhuerter-9.5,nba,2026-12-13T21:10:01Z,2026-12-13T22:1
 pk-da1f721bc9-pr-rebou-pascalsiakam-6,nba,2026-12-13T21:10:01Z,2026-12-13T22:10:00Z,Detroit Pistons @ Indiana Pacers,prizepicks,player_rebounds,Pascal Siakam,6,Under,0.5481,Kalshi,0,476,0.5481,W,5
 pk-668bd6ef91-pr-point-buddyhield-12.5,nba,2026-12-13T22:10:05Z,2026-12-13T23:10:00Z,Houston Rockets @ Chicago Bulls,prizepicks,player_points,Buddy Hield,12.5,Under,0.5439,Pinnacle,0,478,0.5439,L,14
 pk-ad23131e87-pr-point-devinvassell-15.5,nba,2026-12-13T23:10:08Z,2026-12-14T00:10:00Z,Los Angeles Clippers @ San Antonio Spurs,prizepicks,player_points,Devin Vassell,15.5,Under,0.5427,Pinnacle,0,480,0.527,W,12
+pk-f4d948ed32-pr-point-isaiahjoe-17.5,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Brooklyn Nets @ Detroit Pistons,prizepicks,player_points,Isaiah Joe,17.5,Under,0.5439,Pinnacle,0,484,,pending,
+pk-f4d948ed32-pr-rebou-dannywolf-6,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Brooklyn Nets @ Detroit Pistons,prizepicks,player_rebounds,Danny Wolf,6,Over,0.5476,Kalshi,0,484,,pending,
+pk-a3ab4b705b-pr-point-jamalshead-7.5,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Toronto Raptors @ Charlotte Hornets,prizepicks,player_points,Jamal Shead,7.5,Under,0.5434,Kalshi,0,484,,pending,
+pk-a3ab4b705b-pr-rebou-moussadiabate-10,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Toronto Raptors @ Charlotte Hornets,prizepicks,player_rebounds,Moussa Diabate,10,Over,0.5427,Kalshi,0,484,,pending,
+pk-8c46b2e825-pr-rebou-gogabitadze-8.5,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Philadelphia 76ers @ Orlando Magic,prizepicks,player_rebounds,Goga Bitadze,8.5,Under,0.5498,Pinnacle,0,484,,pending,
+pk-8c46b2e825-un-rebou-gogabitadze-8.5,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Philadelphia 76ers @ Orlando Magic,underdog,player_rebounds,Goga Bitadze,8.5,Under,0.5498,Pinnacle,0,484,,pending,
