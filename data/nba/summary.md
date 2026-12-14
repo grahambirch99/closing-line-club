@@ -17,13 +17,13 @@ Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5959 bets; grad
 | Group | Edges | Avg est. edge | With close | Avg CLV vs Pinnacle (pts) | Beat close |
 |---|---|---|---|---|---|
 | Paper bets | 1166 | +6.3% | 887 | +1.59 | 76% |
-| All Tier A/B | 3097 | +5.7% | 2273 | +1.55 | 78% |
-| Tier A | 1956 | +6.9% | 1414 | +1.81 | 79% |
-| Tier B | 1141 | +3.5% | 859 | +1.11 | 77% |
-| Tier C (2-3%) | 1867 | +2.5% | 1379 | +0.90 | 74% |
+| All Tier A/B | 3097 | +5.7% | 2275 | +1.55 | 79% |
+| Tier A | 1956 | +6.9% | 1415 | +1.81 | 79% |
+| Tier B | 1141 | +3.5% | 860 | +1.11 | 77% |
+| Tier C (2-3%) | 1867 | +2.5% | 1381 | +0.90 | 74% |
 | A/B h2h | 59 | +7.6% | 59 | +1.21 | 88% |
-| A/B assists | 859 | +6.3% | 478 | +1.75 | 81% |
-| A/B points | 1274 | +5.3% | 1106 | +1.26 | 74% |
+| A/B assists | 859 | +6.3% | 479 | +1.76 | 81% |
+| A/B points | 1274 | +5.3% | 1107 | +1.26 | 74% |
 | A/B rebounds | 897 | +5.4% | 627 | +1.94 | 85% |
 | A/B spreads | 4 | +3.9% | 2 | -0.90 | 0% |
 | A/B totals | 4 | +3.7% | 1 | -1.15 | 0% |
@@ -31,7 +31,7 @@ Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 5959 bets; grad
 Independent checks on v2 paper bets (CLV vs Pinnacle mostly restates the starting edge, because Pinnacle's NBA
 prop prices rarely move before tip):
 - Pinnacle fair move, bet to close: -1.24 (n=887, 31% > 0) pts (+ = moved our way)
-- Beat the venue's own closing price: +2.21 (n=1129, 50% > 0) pts
+- Beat the venue's own closing price: +2.21 (n=1130, 50% > 0) pts
 - CLV vs Kalshi ladder at tip (independent): +2.56 (n=1162, 90% > 0) pts
 - Over share of paper bets: 20%
 
