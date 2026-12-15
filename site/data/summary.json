@@ -1,27 +1,27 @@
 {
  "season": {
-  "w": 225,
-  "l": 193,
+  "w": 226,
+  "l": 197,
   "p": 0,
-  "units": 18.11,
-  "roi": 8.0,
+  "units": 16.27,
+  "roi": 7.1,
   "clv": 1.07,
   "beat": 71,
   "n_clv": 87,
-  "clv_any": 0.66,
-  "n_clv_any": 372
+  "clv_any": 0.68,
+  "n_clv_any": 377
  },
  "real_money": {
-  "w": 122,
-  "l": 131,
+  "w": 123,
+  "l": 134,
   "p": 0,
-  "units": 0.75,
-  "roi": 0.6,
+  "units": -0.34,
+  "roi": -0.3,
   "clv": -0.22,
   "beat": 64,
   "n_clv": 28,
-  "clv_any": 0.42,
-  "n_clv_any": 240
+  "clv_any": 0.45,
+  "n_clv_any": 244
  },
  "status": {
   "nfl-v1": {
@@ -71,15 +71,15 @@
  },
  "xmkt": {
   "w": 11,
-  "l": 19,
+  "l": 20,
   "p": 0,
-  "units": -4.83,
-  "roi": -22.0,
+  "units": -5.58,
+  "roi": -24.5,
   "clv": 1.88,
   "beat": 88,
   "n_clv": 17,
-  "clv_any": 1.82,
-  "n_clv_any": 30,
+  "clv_any": 1.77,
+  "n_clv_any": 31,
   "goal": 50
  },
  "cfb": {
@@ -2694,6 +2694,36 @@
    "week": 14,
    "label": "Jordan Love: Under 35.5 pass attempts",
    "units": 18.11
+  },
+  {
+   "id": "2026-W14-0197",
+   "week": 14,
+   "label": "Rico Dowdle: Over 30.5 rushing yards",
+   "units": 17.36
+  },
+  {
+   "id": "pp-233-1157",
+   "week": 14,
+   "label": "DK Metcalf: Under 38.5 receiving yards",
+   "units": 16.86
+  },
+  {
+   "id": "pp-237-1276",
+   "week": 14,
+   "label": "Jaylen Warren: Under 2.5 receptions",
+   "units": 16.36
+  },
+  {
+   "id": "pp-237-1285",
+   "week": 14,
+   "label": "Pat Freiermuth: Under 2.5 receptions",
+   "units": 15.86
+  },
+  {
+   "id": "pp-239-1340",
+   "week": 14,
+   "label": "Michael Pittman Jr.: Under 14.5 receiving yards",
+   "units": 16.27
   }
  ],
  "clv_by_week": [
@@ -2737,16 +2767,16 @@
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 136,
-   "l": 118,
+   "w": 137,
+   "l": 121,
    "p": 0,
-   "units": 11.7,
-   "roi": 9.2,
+   "units": 10.61,
+   "roi": 8.2,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.38,
-   "n_clv_any": 242
+   "clv_any": 0.4,
+   "n_clv_any": 246
   },
   {
    "type": "Game-day picks, rules v2",
@@ -2780,15 +2810,15 @@
    "type": "Game-day picks, new markets",
    "id": "nfl-xmkt",
    "w": 11,
-   "l": 19,
+   "l": 20,
    "p": 0,
-   "units": -4.83,
-   "roi": -22.0,
+   "units": -5.58,
+   "roi": -24.5,
    "clv": 1.88,
    "beat": 88,
    "n_clv": 17,
-   "clv_any": 1.82,
-   "n_clv_any": 30
+   "clv_any": 1.77,
+   "n_clv_any": 31
   },
   {
    "type": "Wind Unders angle",
