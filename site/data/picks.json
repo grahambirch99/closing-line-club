@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:05:09Z",
+ "generated_at": "2026-12-15T00:15:51Z",
  "current_week": 14,
  "weeks": [
   {
@@ -1992,6 +1992,37 @@
      "system": "Props model: Kalshi only \u00b7 Pinnacle has no line",
      "strategy": "props-midweek",
      "live": true
+    },
+    {
+     "id": "2026-W14-0197",
+     "week": 14,
+     "kind": "trial",
+     "tier": "A",
+     "market": "player_rush_yds",
+     "title": "Rico Dowdle",
+     "bet": "Over 30.5 rushing yards",
+     "game": "Steelers at Jaguars",
+     "kick": "2026-12-15T01:15:00Z",
+     "kick_label": "Mon 5:15 PM PT",
+     "venue": "Novig",
+     "price": "+115",
+     "stake": 7.5,
+     "implied": 46.5,
+     "fair": 48.9,
+     "edge": 5.1,
+     "worst": "+111",
+     "analysis": "Novig at +115 beats Pinnacle's no-vig price (49% to hit), a +5.1% edge after inactives were announced.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-14T23:54:44Z",
+     "rules": "nfl-xmkt-paper",
+     "clv_method": "",
+     "close_moved": "",
+     "clv_ok": false,
+     "strategy": "nfl-xmkt",
+     "live": false
     },
     {
      "id": "pp-233-1157",
