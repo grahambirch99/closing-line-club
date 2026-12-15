@@ -777,12 +777,12 @@ pk-c4840ea749-pr-point-trejones-12.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:0
 pk-c4840ea749-pr-point-nicclaxton-6.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:00Z,Miami Heat @ Chicago Bulls,prizepicks,player_points,Nic Claxton,6.5,Over,0.5435,Kalshi,0,487,0.547,L,6
 pk-2884281116-pr-assis-brandinpodziemsk-3.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:00Z,Golden State Warriors @ Memphis Grizzlies,prizepicks,player_assists,Brandin Podziemski,3.5,Over,0.545,Kalshi,0,487,0.525,W,5
 pk-2884281116-pr-point-krismurray-6.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:00Z,Golden State Warriors @ Memphis Grizzlies,prizepicks,player_points,Kris Murray,6.5,Under,0.5498,Pinnacle,0,487,,W,4
-pk-18b48d840f-pr-point-luguentzdort-9.5,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Atlanta Hawks @ Phoenix Suns,prizepicks,player_points,Luguentz Dort,9.5,Under,0.545,Kalshi,0,491,,pending,
-pk-18b48d840f-pr-rebou-kingstonflemings-4,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Atlanta Hawks @ Phoenix Suns,prizepicks,player_rebounds,Kingston Flemings,4,Under,0.5619,Kalshi,0,491,,pending,
-pk-522e09623b-pr-rebou-rudygobert-11,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Rudy Gobert,11,Under,0.5569,Kalshi,0,491,,pending,
-pk-522e09623b-pr-rebou-laurimarkkanen-6,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Lauri Markkanen,6,Under,0.556,Kalshi,0,491,,pending,
-pk-522e09623b-pr-rebou-ayodosunmu-4,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Ayo Dosunmu,4,Under,0.5433,Kalshi,0,491,,pending,
-pk-522e09623b-pr-rebou-keyontegeorge-4,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Keyonte George,4,Under,0.5525,Kalshi,0,491,,pending,
+pk-18b48d840f-pr-point-luguentzdort-9.5,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Atlanta Hawks @ Phoenix Suns,prizepicks,player_points,Luguentz Dort,9.5,Under,0.545,Kalshi,0,491,0.545,W,5
+pk-18b48d840f-pr-rebou-kingstonflemings-4,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Atlanta Hawks @ Phoenix Suns,prizepicks,player_rebounds,Kingston Flemings,4,Under,0.5619,Kalshi,0,491,0.5619,W,2
+pk-522e09623b-pr-rebou-rudygobert-11,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Rudy Gobert,11,Under,0.5569,Kalshi,0,491,0.5569,L,12
+pk-522e09623b-pr-rebou-laurimarkkanen-6,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Lauri Markkanen,6,Under,0.556,Kalshi,0,491,0.556,W,5
+pk-522e09623b-pr-rebou-ayodosunmu-4,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Ayo Dosunmu,4,Under,0.5433,Kalshi,0,491,0.5433,P,4
+pk-522e09623b-pr-rebou-keyontegeorge-4,nba,2026-12-15T01:10:12Z,2026-12-15T02:10:00Z,Minnesota Timberwolves @ Utah Jazz,prizepicks,player_rebounds,Keyonte George,4,Under,0.5525,Kalshi,0,491,0.5525,W,2
 pk-d14b3874b1-pr-assis-collinsexton-2.5,nba,2026-12-15T02:13:09Z,2026-12-15T03:10:00Z,New Orleans Pelicans @ Los Angeles Lakers,prizepicks,player_assists,Collin Sexton,2.5,Over,0.5559,Kalshi,0,495,,pending,
 pk-d14b3874b1-pr-point-matissethybulle-6.5,nba,2026-12-15T02:13:09Z,2026-12-15T03:10:00Z,New Orleans Pelicans @ Los Angeles Lakers,prizepicks,player_points,Matisse Thybulle,6.5,Over,0.5518,Kalshi,0,495,,pending,
 pk-d14b3874b1-pr-assis-sandromamukelash-1.5,nba,2026-12-15T02:13:09Z,2026-12-15T03:10:00Z,New Orleans Pelicans @ Los Angeles Lakers,prizepicks,player_assists,Sandro Mamukelashvili,1.5,Under,0.545,Kalshi,0,495,,pending,
