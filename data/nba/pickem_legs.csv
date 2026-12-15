@@ -773,3 +773,7 @@ pk-a3ab4b705b-pr-rebou-moussadiabate-10,nba,2026-12-14T23:10:01Z,2026-12-15T00:1
 pk-8c46b2e825-pr-rebou-gogabitadze-8.5,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Philadelphia 76ers @ Orlando Magic,prizepicks,player_rebounds,Goga Bitadze,8.5,Under,0.5498,Pinnacle,0,484,,pending,
 pk-8c46b2e825-un-rebou-gogabitadze-8.5,nba,2026-12-14T23:10:01Z,2026-12-15T00:10:00Z,Philadelphia 76ers @ Orlando Magic,underdog,player_rebounds,Goga Bitadze,8.5,Under,0.5498,Pinnacle,0,484,,pending,
 pk-d046e964a1-un-point-baylorscheierman-8.5,nba,2026-12-14T23:40:04Z,2026-12-15T00:40:00Z,Washington Wizards @ Boston Celtics,underdog,player_points,Baylor Scheierman,8.5,Over,0.5476,Kalshi,0,485,,pending,
+pk-c4840ea749-pr-point-trejones-12.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:00Z,Miami Heat @ Chicago Bulls,prizepicks,player_points,Tre Jones,12.5,Under,0.5498,Kalshi,0,487,,pending,
+pk-c4840ea749-pr-point-nicclaxton-6.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:00Z,Miami Heat @ Chicago Bulls,prizepicks,player_points,Nic Claxton,6.5,Over,0.5435,Kalshi,0,487,,pending,
+pk-2884281116-pr-assis-brandinpodziemsk-3.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:00Z,Golden State Warriors @ Memphis Grizzlies,prizepicks,player_assists,Brandin Podziemski,3.5,Over,0.545,Kalshi,0,487,,pending,
+pk-2884281116-pr-point-krismurray-6.5,nba,2026-12-15T00:10:07Z,2026-12-15T01:10:00Z,Golden State Warriors @ Memphis Grizzlies,prizepicks,player_points,Kris Murray,6.5,Under,0.5498,Pinnacle,0,487,,pending,
