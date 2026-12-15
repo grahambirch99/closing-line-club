@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-15T09:03:55.653409+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Mike Evans (Achilles) listed as DNP on Monday"
+  },
+  {
+   "at": "2026-12-15T09:03:55.653409+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tre\u2019 Harris (back) limited to start week"
+  },
+  {
    "at": "2026-12-14T03:24:55.655703+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "KC Concepcion (hamstring) limited again in Wk 14"
-  },
-  {
-   "at": "2026-12-10T22:41:03.138858+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "DeVonta Smith (glute/elbow) limited again on Thu."
-  },
-  {
-   "at": "2026-12-10T20:58:27.848165+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "D'Andre Swift (knee) limited again on Thursday"
   }
  ]
 }
