@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-16T21:14:11.393222+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jahmyr Gibbs (ankle) officially limited on Wed."
+  },
+  {
    "at": "2026-12-16T20:31:08.267110+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Josh Jacobs (finger/ankle) questionable vs. Bills"
-  },
-  {
-   "at": "2026-12-10T23:39:51.855414+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Kyren Williams (toe) resumes practicing, limited"
   }
  ]
 }
