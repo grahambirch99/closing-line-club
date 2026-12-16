@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-16T05:21:18.663149+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Rashid Shaheed (ankle) DNP Tuesday"
+  },
+  {
+   "at": "2026-12-16T05:21:18.663149+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tre' Harris, David Njoku still limited Tuesday"
+  },
+  {
    "at": "2026-12-15T09:03:55.653409+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Brock Bowers (ankle) limited again on Thursday"
-  },
-  {
-   "at": "2026-12-10T23:05:20.168082+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Quinshon Judkins (concussion) misses practice"
-  },
-  {
-   "at": "2026-12-10T22:59:16.035007+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "KC Concepcion (hamstring) limited again in Wk 14"
   }
  ]
 }
