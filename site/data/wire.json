@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-16T20:31:08.267110+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Kedon Slovis will start in Week 15 vs. Jets"
+  },
+  {
+   "at": "2026-12-16T20:31:08.267110+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "T.J. Hockenson (illness/chest) DNP on Wednesday"
+  },
+  {
    "at": "2026-12-16T05:21:18.663149+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Kyren Williams (toe) resumes practicing, limited"
-  },
-  {
-   "at": "2026-12-10T23:33:47.687616+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Mike Evans absent, Deebo Samuel limited in Wk 14"
-  },
-  {
-   "at": "2026-12-10T23:30:12.427576+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brock Bowers (ankle) limited again on Thursday"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:05:39Z",
+ "generated_at": "2026-12-16T20:58:52Z",
  "current_week": 15,
  "weeks": [
   {
@@ -41,7 +41,36 @@
     "clv_any": null,
     "n_clv_any": 0
    },
-   "picks": []
+   "picks": [
+    {
+     "id": "pp-260-1368",
+     "week": 15,
+     "kind": "paper",
+     "tier": "A",
+     "market": "player_rush_yds",
+     "title": "Kaelon Black",
+     "bet": "Under 29.5 rushing yards",
+     "game": "49ers at Chargers",
+     "kick": "2026-12-18T01:15:00Z",
+     "kick_label": "Thu 5:15 PM PT",
+     "venue": "Novig",
+     "price": "+115",
+     "stake": 5.0,
+     "implied": 46.5,
+     "fair": 50.0,
+     "edge": 7.5,
+     "worst": "",
+     "analysis": "Mid-week props model (paper): price +7.5% vs the sharp fair price (Pinnacle). Pinnacle only; Kalshi disagrees.",
+     "status": "pending",
+     "actual": "",
+     "clv": null,
+     "units": null,
+     "posted": "2026-12-16T19:53:51Z",
+     "system": "Props model: Pinnacle only \u00b7 Kalshi disagrees",
+     "strategy": "props-midweek",
+     "live": false
+    }
+   ]
   },
   {
    "week": 14,
