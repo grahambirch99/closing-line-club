@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-16T22:41:16.135605+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Darius Cooper (knee) gets another DNP on Wednesday"
+  },
+  {
+   "at": "2026-12-16T22:29:07.077165+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Zay Flowers (foot) limited to begin Week 15"
+  },
+  {
    "at": "2026-12-16T22:10:12.061130+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Chris Godwin (shoulder) inactive vs. Ravens"
-  },
-  {
-   "at": "2026-12-13T18:11:14.354955+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "D'Andre Swift (knee) officially out for Week 14"
-  },
-  {
-   "at": "2026-12-13T03:27:44.561834+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "Dolphins QB Kyle McCord will start vs. the Bears, sources say. Malik Willis is continuing to work his way back from his groin/core muscle injury and took some first-team reps in practice this week, but is still progressing in his return to play."
   }
  ]
 }
