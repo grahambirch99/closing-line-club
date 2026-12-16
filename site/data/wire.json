@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-16T21:39:10.367253+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Kyren Williams (toe) is limited in Wed. practice"
+  },
+  {
+   "at": "2026-12-16T21:30:01.056335+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Harold Fannin (groin) limited to begin Week 15"
+  },
+  {
    "at": "2026-12-16T21:14:11.393222+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Mike Evans again questionable for Week 14"
-  },
-  {
-   "at": "2026-12-12T04:42:06.346855+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Parker Washington (shoulder) limited again Friday"
-  },
-  {
-   "at": "2026-12-12T04:42:06.346855+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Josh Jacobs (finger/ankle) questionable vs. Bills"
   }
  ]
 }
