@@ -391,3 +391,5 @@
 {"kind": "injury", "source": "sleeper", "team": "GB", "player": "Tucker Kraft", "pos": "TE", "text": "Tucker Kraft (GB TE) status questionable -> out [Knee]", "at": "2026-12-14T03:24:55.655703+00:00"}
 {"kind": "injury", "team": "", "player": "Mike Evans", "pos": "", "source": "rotoworld-fb", "text": "Mike Evans (Achilles) listed as DNP on Monday", "at": "2026-12-15T09:03:55.653409+00:00"}
 {"kind": "injury", "team": "", "player": "Tre Harris", "pos": "", "source": "rotoworld-fb", "text": "Tre\u2019 Harris (back) limited to start week", "at": "2026-12-15T09:03:55.653409+00:00"}
+{"kind": "injury", "team": "", "player": "Rashid Shaheed", "pos": "", "source": "rotoworld-fb", "text": "Rashid Shaheed (ankle) DNP Tuesday", "at": "2026-12-16T05:21:18.663149+00:00"}
+{"kind": "injury", "team": "", "player": "Tre Harris", "pos": "", "source": "rotoworld-fb", "text": "Tre' Harris, David Njoku still limited Tuesday", "at": "2026-12-16T05:21:18.663149+00:00"}
