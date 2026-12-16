@@ -162,3 +162,4 @@ at,kind,events,credits,remaining,in_pick_window,line_picks,prop_pulls,prop_pulls
 2026-12-16T01:48:00Z,close,47,3,17120,0,0,0,0,0,
 2026-12-16T01:58:00Z,close,47,3,17114,0,0,0,0,0,
 2026-12-16T21:30:00Z,entry,45,3,17068,0,0,0,0,0,
+2026-12-16T23:15:00Z,pick,45,3,17041,1,0,1,0,0,
