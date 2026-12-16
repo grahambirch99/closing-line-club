@@ -404,3 +404,4 @@
 {"kind": "injury", "source": "sleeper", "team": "MIA", "player": "Greg Dulcich", "pos": "TE", "text": "Greg Dulcich (MIA TE) status healthy -> doubtful [Ankle]", "at": "2026-12-16T22:10:12.061130+00:00"}
 {"kind": "injury", "team": "", "player": "Zay Flowers", "pos": "", "source": "rotoworld-fb", "text": "Zay Flowers (foot) limited to begin Week 15", "at": "2026-12-16T22:29:07.077165+00:00"}
 {"kind": "injury", "team": "", "player": "Darius Cooper", "pos": "", "source": "rotoworld-fb", "text": "Darius Cooper (knee) gets another DNP on Wednesday", "at": "2026-12-16T22:41:16.135605+00:00"}
+{"kind": "injury", "team": "", "player": "Brock Bowers", "pos": "", "source": "rotoworld-fb", "text": "Brock Bowers (ankle) limited on Wednesday", "at": "2026-12-16T23:15:16.081063+00:00"}
