@@ -405,3 +405,6 @@
 {"kind": "injury", "team": "", "player": "Zay Flowers", "pos": "", "source": "rotoworld-fb", "text": "Zay Flowers (foot) limited to begin Week 15", "at": "2026-12-16T22:29:07.077165+00:00"}
 {"kind": "injury", "team": "", "player": "Darius Cooper", "pos": "", "source": "rotoworld-fb", "text": "Darius Cooper (knee) gets another DNP on Wednesday", "at": "2026-12-16T22:41:16.135605+00:00"}
 {"kind": "injury", "team": "", "player": "Brock Bowers", "pos": "", "source": "rotoworld-fb", "text": "Brock Bowers (ankle) limited on Wednesday", "at": "2026-12-16T23:15:16.081063+00:00"}
+{"kind": "injury", "team": "", "player": "Xavier Hutchinson", "pos": "", "source": "rotoworld-fb", "text": "Xavier Hutchinson (hip) starts Week 15 limited", "at": "2026-12-16T23:22:00.318355+00:00"}
+{"kind": "injury", "team": "", "player": "Bhayshul Tuten", "pos": "", "source": "rotoworld-fb", "text": "Bhayshul Tuten (ankle/foot) limited on Wednesday", "at": "2026-12-16T23:40:14.885892+00:00"}
+{"kind": "qb", "team": "JAX", "player": "Trevor Lawrence", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Trevor Lawrence (concussion) sidelined Wednesday", "at": "2026-12-16T23:46:19.425867+00:00"}
