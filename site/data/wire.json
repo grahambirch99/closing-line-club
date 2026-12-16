@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-16T23:46:19.425867+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Trevor Lawrence (concussion) sidelined Wednesday"
+  },
+  {
+   "at": "2026-12-16T23:40:14.885892+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Bhayshul Tuten (ankle/foot) limited on Wednesday"
+  },
+  {
+   "at": "2026-12-16T23:22:00.318355+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Xavier Hutchinson (hip) starts Week 15 limited"
+  },
+  {
    "at": "2026-12-16T23:15:16.081063+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rapsheet",
    "text": "Lions RB Jahmyr Gibbs is unlikely to play today against the Titans, sources tell Adam Schefter and me. Gibbs\u2019 ankle was sore Saturday after a limited practice Friday. The Lions are holding out hope he feels good during pregame, but they are bracing for him to be a no go."
-  },
-  {
-   "at": "2026-12-13T18:11:14.354955+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Packers RB Josh Jacobs, listed as questionable with an ankle injury and a broken finger, is expected to play tonight, sources say."
-  },
-  {
-   "at": "2026-12-13T18:11:14.354955+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Falcons TE Kyle Pitts, listed as questionable with a foot injury, is expected to go today, source says."
-  },
-  {
-   "at": "2026-12-13T18:11:14.354955+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Ollie Gordon (ankle) inactive for Week 14 vs. CHI"
   }
  ]
 }
