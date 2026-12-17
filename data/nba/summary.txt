@@ -1,2 +1,2 @@
 POLICY legs (fair >= 56.2%): 65-51 (56.0% vs fair 58.7%, break-even 56.2%), 80 games
-shadow legs (54.2-56.2%): 351-303 (53.7% vs fair 54.9%, break-even 56.2%), 234 games
+shadow legs (54.2-56.2%): 351-304 (53.6% vs fair 54.9%, break-even 56.2%), 235 games
