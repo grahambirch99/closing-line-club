@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-17T21:59:50.690629+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jahmyr Gibbs (ankle) officially limited on Thurs."
+  },
+  {
    "at": "2026-12-17T21:37:57.264010+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Denzel Boston (concussion) ruled out Week 14"
-  },
-  {
-   "at": "2026-12-13T19:23:02.214890+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Browns WR Denzel Boston has been ruled out with a concussion."
   }
  ]
 }
