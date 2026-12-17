@@ -790,31 +790,31 @@ pk-e57194a228-pr-rebou-peytonwatson-4,nba,2026-12-16T00:11:01Z,2026-12-16T01:11:
 pk-bade131861-un-assis-scoothenderson-2.5,nba,2026-12-16T03:10:01Z,2026-12-16T04:10:00Z,Denver Nuggets @ Portland Trail Blazers,underdog,player_assists,Scoot Henderson,2.5,Over,0.5685,Kalshi,1,499,,L,2
 pk-bade131861-pr-point-donovanclingan-12.5,nba,2026-12-16T03:10:01Z,2026-12-16T04:10:00Z,Denver Nuggets @ Portland Trail Blazers,prizepicks,player_points,Donovan Clingan,12.5,Over,0.5547,Pinnacle,0,499,0.5547,W,13
 pk-bade131861-pr-rebou-robertwilliams-5.5,nba,2026-12-16T03:10:01Z,2026-12-16T04:10:00Z,Denver Nuggets @ Portland Trail Blazers,prizepicks,player_rebounds,Robert Williams,5.5,Over,0.545,Kalshi,0,499,0.545,W,7
-pk-049474ab26-pr-assis-kyshawngeorge-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Washington Wizards @ Boston Celtics,prizepicks,player_assists,Kyshawn George,4,Under,0.5544,Kalshi,0,501,,pending,
-pk-049474ab26-pr-rebou-paulgeorge-5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Washington Wizards @ Boston Celtics,prizepicks,player_rebounds,Paul George,5,Under,0.5631,Kalshi,1,501,,pending,
-pk-7cf4e4adc4-pr-rebou-brooklopez-4.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Brook Lopez,4.5,Under,0.5498,Pinnacle,0,501,,pending,
-pk-7cf4e4adc4-pr-rebou-maxstrus-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Max Strus,4,Under,0.5657,Kalshi,1,501,,pending,
-pk-7cf4e4adc4-pr-rebou-derrickjones-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Derrick Jones,4,Under,0.5544,Kalshi,0,501,,pending,
-pk-7cf4e4adc4-pr-rebou-brandonmiller-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Brandon Miller,4,Over,0.5522,Kalshi,0,501,,pending,
-pk-f1c980f857-pr-point-jamesharden-18.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_points,James Harden,18.5,Under,0.5606,Pinnacle,0,501,,pending,
-pk-f1c980f857-pr-point-kevinporter-10.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_points,Kevin Porter Jr.,10.5,Over,0.5547,Pinnacle,0,501,,pending,
-pk-f1c980f857-pr-point-wendellcarter-10.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_points,Wendell Carter Jr,10.5,Over,0.5426,Kalshi,0,501,,pending,
-pk-f1c980f857-pr-rebou-kevinporter-3.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_rebounds,Kevin Porter Jr.,3.5,Under,0.545,Kalshi,0,501,,pending,
-pk-2d35573021-un-rebou-jalenduren-7.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Phoenix Suns @ Detroit Pistons,underdog,player_rebounds,Jalen Duren,7.5,Under,0.5427,Pinnacle,0,501,,pending,
-pk-acd1531293-pr-assis-yaxellendeborg-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Golden State Warriors @ Indiana Pacers,prizepicks,player_assists,Yaxel Lendeborg,4,Over,0.5522,Kalshi,0,501,,pending,
-pk-acd1531293-pr-point-aaronnesmith-14,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Golden State Warriors @ Indiana Pacers,prizepicks,player_points,Aaron Nesmith,14,Under,0.5463,Kalshi,0,501,,pending,
-pk-acd1531293-pr-rebou-deanthonymelton-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Golden State Warriors @ Indiana Pacers,prizepicks,player_rebounds,De'Anthony Melton,4,Under,0.5526,Kalshi,0,501,,pending,
-pk-2b68e7dbac-un-point-juliusrandle-21.5,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,Dallas Mavericks @ Brooklyn Nets,underdog,player_points,Julius Randle,21.5,Over,0.5439,Pinnacle,0,502,,pending,
-pk-2b68e7dbac-pr-rebou-danielgafford-8,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,Dallas Mavericks @ Brooklyn Nets,prizepicks,player_rebounds,Daniel Gafford,8,Under,0.552,Kalshi,0,502,,pending,
-pk-8f086ea69c-pr-assis-scottiebarnes-6,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,San Antonio Spurs @ Toronto Raptors,prizepicks,player_assists,Scottie Barnes,6,Under,0.5423,Kalshi,0,502,,pending,
-pk-8f086ea69c-pr-point-jakobpoeltl-10,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,San Antonio Spurs @ Toronto Raptors,prizepicks,player_points,Jakob Poeltl,10,Over,0.5746,Kalshi,1,502,,pending,
-pk-e746cc4d68-pr-assis-acebailey-1.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_assists,Ace Bailey,1.5,Over,0.545,Kalshi,0,504,,pending,
-pk-e746cc4d68-pr-point-nicclaxton-6.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_points,Nic Claxton,6.5,Over,0.5564,Kalshi,0,504,,pending,
-pk-e746cc4d68-pr-rebou-jusufnurkic-9,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_rebounds,Jusuf Nurkic,9,Under,0.5427,Kalshi,0,504,,pending,
-pk-e746cc4d68-pr-assis-jaxsonhayes-1.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_assists,Jaxson Hayes,1.5,Under,0.55,Kalshi,0,504,,pending,
-pk-22473e82c5-pr-rebou-giannisantetokou-12,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Miami Heat @ Memphis Grizzlies,prizepicks,player_rebounds,Giannis Antetokounmpo,12,Under,0.5498,Kalshi,0,504,,pending,
-pk-7016851950-pr-point-jeremiahfears-13.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,New York Knicks @ New Orleans Pelicans,prizepicks,player_points,Jeremiah Fears,13.5,Under,0.5439,Pinnacle,0,504,,pending,
-pk-7016851950-un-point-jeremiahfears-13.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,New York Knicks @ New Orleans Pelicans,underdog,player_points,Jeremiah Fears,13.5,Under,0.5439,Pinnacle,0,504,,pending,
+pk-049474ab26-pr-assis-kyshawngeorge-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Washington Wizards @ Boston Celtics,prizepicks,player_assists,Kyshawn George,4,Under,0.5544,Kalshi,0,501,0.5544,W,1
+pk-049474ab26-pr-rebou-paulgeorge-5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Washington Wizards @ Boston Celtics,prizepicks,player_rebounds,Paul George,5,Under,0.5631,Kalshi,1,501,,void,did not play
+pk-7cf4e4adc4-pr-rebou-brooklopez-4.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Brook Lopez,4.5,Under,0.5498,Pinnacle,0,501,,W,3
+pk-7cf4e4adc4-pr-rebou-maxstrus-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Max Strus,4,Under,0.5657,Kalshi,1,501,,W,3
+pk-7cf4e4adc4-pr-rebou-derrickjones-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Derrick Jones,4,Under,0.5544,Kalshi,0,501,0.5563,W,3
+pk-7cf4e4adc4-pr-rebou-brandonmiller-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Los Angeles Clippers @ Charlotte Hornets,prizepicks,player_rebounds,Brandon Miller,4,Over,0.5522,Kalshi,0,501,0.5522,W,13
+pk-f1c980f857-pr-point-jamesharden-18.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_points,James Harden,18.5,Under,0.5606,Pinnacle,0,501,0.5397,L,26
+pk-f1c980f857-pr-point-kevinporter-10.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_points,Kevin Porter Jr.,10.5,Over,0.5547,Pinnacle,0,501,0.5547,W,15
+pk-f1c980f857-pr-point-wendellcarter-10.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_points,Wendell Carter Jr,10.5,Over,0.5426,Kalshi,0,501,0.5455,W,11
+pk-f1c980f857-pr-rebou-kevinporter-3.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Cleveland Cavaliers @ Orlando Magic,prizepicks,player_rebounds,Kevin Porter Jr.,3.5,Under,0.545,Kalshi,0,501,0.54,L,4
+pk-2d35573021-un-rebou-jalenduren-7.5,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Phoenix Suns @ Detroit Pistons,underdog,player_rebounds,Jalen Duren,7.5,Under,0.5427,Pinnacle,0,501,0.527,W,6
+pk-acd1531293-pr-assis-yaxellendeborg-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Golden State Warriors @ Indiana Pacers,prizepicks,player_assists,Yaxel Lendeborg,4,Over,0.5522,Kalshi,0,501,0.5427,P,4
+pk-acd1531293-pr-point-aaronnesmith-14,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Golden State Warriors @ Indiana Pacers,prizepicks,player_points,Aaron Nesmith,14,Under,0.5463,Kalshi,0,501,0.5555,W,13
+pk-acd1531293-pr-rebou-deanthonymelton-4,nba,2026-12-16T23:10:01Z,2026-12-17T00:10:00Z,Golden State Warriors @ Indiana Pacers,prizepicks,player_rebounds,De'Anthony Melton,4,Under,0.5526,Kalshi,0,501,,void,did not play
+pk-2b68e7dbac-un-point-juliusrandle-21.5,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,Dallas Mavericks @ Brooklyn Nets,underdog,player_points,Julius Randle,21.5,Over,0.5439,Pinnacle,0,502,0.5406,W,28
+pk-2b68e7dbac-pr-rebou-danielgafford-8,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,Dallas Mavericks @ Brooklyn Nets,prizepicks,player_rebounds,Daniel Gafford,8,Under,0.552,Kalshi,0,502,0.572,W,7
+pk-8f086ea69c-pr-assis-scottiebarnes-6,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,San Antonio Spurs @ Toronto Raptors,prizepicks,player_assists,Scottie Barnes,6,Under,0.5423,Kalshi,0,502,,W,3
+pk-8f086ea69c-pr-point-jakobpoeltl-10,nba,2026-12-16T23:40:06Z,2026-12-17T00:40:00Z,San Antonio Spurs @ Toronto Raptors,prizepicks,player_points,Jakob Poeltl,10,Over,0.5746,Kalshi,1,502,,W,24
+pk-e746cc4d68-pr-assis-acebailey-1.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_assists,Ace Bailey,1.5,Over,0.545,Kalshi,0,504,0.545,L,1
+pk-e746cc4d68-pr-point-nicclaxton-6.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_points,Nic Claxton,6.5,Over,0.5564,Kalshi,0,504,0.5528,L,6
+pk-e746cc4d68-pr-rebou-jusufnurkic-9,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_rebounds,Jusuf Nurkic,9,Under,0.5427,Kalshi,0,504,0.5427,W,5
+pk-e746cc4d68-pr-assis-jaxsonhayes-1.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Utah Jazz @ Chicago Bulls,prizepicks,player_assists,Jaxson Hayes,1.5,Under,0.55,Kalshi,0,504,,W,1
+pk-22473e82c5-pr-rebou-giannisantetokou-12,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Miami Heat @ Memphis Grizzlies,prizepicks,player_rebounds,Giannis Antetokounmpo,12,Under,0.5498,Kalshi,0,504,0.5476,L,20
+pk-7016851950-pr-point-jeremiahfears-13.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,New York Knicks @ New Orleans Pelicans,prizepicks,player_points,Jeremiah Fears,13.5,Under,0.5439,Pinnacle,0,504,0.5345,W,12
+pk-7016851950-un-point-jeremiahfears-13.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,New York Knicks @ New Orleans Pelicans,underdog,player_points,Jeremiah Fears,13.5,Under,0.5439,Pinnacle,0,504,0.5345,W,12
 pk-7e166451c3-pr-point-braydenburries-13,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,prizepicks,player_points,Brayden Burries,13,Over,0.5452,Kalshi,0,506,,pending,
 pk-7e166451c3-pr-point-alperensengun-21.5,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,prizepicks,player_points,Alperen Sengun,21.5,Under,0.5478,Kalshi,0,506,,pending,
 pk-7e166451c3-un-point-alperensengun-21.5,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,underdog,player_points,Alperen Sengun,21.5,Under,0.5478,Kalshi,0,506,,pending,
