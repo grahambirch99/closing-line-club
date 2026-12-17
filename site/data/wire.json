@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-17T22:52:52.907233+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brock Bowers (ankle) remains limited on Thursday"
+  },
+  {
    "at": "2026-12-17T22:30:57.951102+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Sione Vaki (DET RB) status questionable -> out [Ribs]"
-  },
-  {
-   "at": "2026-12-13T20:31:13.048312+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Caleb Douglas (quad) questionable to return vs CHI"
   }
  ]
 }
