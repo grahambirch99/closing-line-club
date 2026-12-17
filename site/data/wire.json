@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-16T23:53:02.050975+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Adonai Mitchell (hip) limited on Wednesday"
+  },
+  {
    "at": "2026-12-16T23:46:19.425867+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rapsheet",
    "text": "With Drake Maye out for several more weeks, the Patriots QB room consists of Tommy DeVito, Behren Morton and Brandon Allen."
-  },
-  {
-   "at": "2026-12-13T18:11:14.354955+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Lions RB Jahmyr Gibbs is unlikely to play today against the Titans, sources tell Adam Schefter and me. Gibbs\u2019 ankle was sore Saturday after a limited practice Friday. The Lions are holding out hope he feels good during pregame, but they are bracing for him to be a no go."
   }
  ]
 }
