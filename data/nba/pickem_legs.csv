@@ -815,7 +815,7 @@ pk-e746cc4d68-pr-assis-jaxsonhayes-1.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10
 pk-22473e82c5-pr-rebou-giannisantetokou-12,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,Miami Heat @ Memphis Grizzlies,prizepicks,player_rebounds,Giannis Antetokounmpo,12,Under,0.5498,Kalshi,0,504,0.5476,L,20
 pk-7016851950-pr-point-jeremiahfears-13.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,New York Knicks @ New Orleans Pelicans,prizepicks,player_points,Jeremiah Fears,13.5,Under,0.5439,Pinnacle,0,504,0.5345,W,12
 pk-7016851950-un-point-jeremiahfears-13.5,nba,2026-12-17T00:10:09Z,2026-12-17T01:10:00Z,New York Knicks @ New Orleans Pelicans,underdog,player_points,Jeremiah Fears,13.5,Under,0.5439,Pinnacle,0,504,0.5345,W,12
-pk-7e166451c3-pr-point-braydenburries-13,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,prizepicks,player_points,Brayden Burries,13,Over,0.5452,Kalshi,0,506,,pending,
-pk-7e166451c3-pr-point-alperensengun-21.5,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,prizepicks,player_points,Alperen Sengun,21.5,Under,0.5478,Kalshi,0,506,,pending,
-pk-7e166451c3-un-point-alperensengun-21.5,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,underdog,player_points,Alperen Sengun,21.5,Under,0.5478,Kalshi,0,506,,pending,
+pk-7e166451c3-pr-point-braydenburries-13,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,prizepicks,player_points,Brayden Burries,13,Over,0.5452,Kalshi,0,506,,W,18
+pk-7e166451c3-pr-point-alperensengun-21.5,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,prizepicks,player_points,Alperen Sengun,21.5,Under,0.5478,Kalshi,0,506,0.5478,W,15
+pk-7e166451c3-un-point-alperensengun-21.5,nba,2026-12-17T00:40:12Z,2026-12-17T01:40:00Z,Milwaukee Bucks @ Houston Rockets,underdog,player_points,Alperen Sengun,21.5,Under,0.5478,Kalshi,0,506,0.5478,W,15
 pk-16f867fb5d-pr-assis-ayodosunmu-3.5,nba,2026-12-17T01:45:17Z,2026-12-17T02:41:00Z,Los Angeles Lakers @ Minnesota Timberwolves,prizepicks,player_assists,Ayo Dosunmu,3.5,Over,0.545,Kalshi,0,509,,pending,
