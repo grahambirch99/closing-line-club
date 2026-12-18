@@ -825,3 +825,12 @@ pk-e70266663a-pr-rebou-obitoppin-4,nba,2026-12-17T23:10:01Z,2026-12-18T00:10:00Z
 pk-1dd29cca19-pr-assis-kingstonflemings-7,nba,2026-12-18T01:10:08Z,2026-12-18T02:10:00Z,Atlanta Hawks @ Denver Nuggets,prizepicks,player_assists,Kingston Flemings,7,Under,0.5527,Kalshi,0,513,0.5527,W,3
 pk-1dd29cca19-pr-rebou-onyekaokongwu-8,nba,2026-12-18T01:10:08Z,2026-12-18T02:10:00Z,Atlanta Hawks @ Denver Nuggets,prizepicks,player_rebounds,Onyeka Okongwu,8,Under,0.5431,Kalshi,0,513,0.5431,P,8
 pk-1dd29cca19-pr-rebou-coreykispert-2.5,nba,2026-12-18T01:10:08Z,2026-12-18T02:10:00Z,Atlanta Hawks @ Denver Nuggets,prizepicks,player_rebounds,Corey Kispert,2.5,Over,0.5504,Kalshi,0,513,0.5504,W,4
+pk-a62f407f6e-pr-point-dennisschroder-10.5,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,Oklahoma City Thunder @ Charlotte Hornets,prizepicks,player_points,Dennis Schroder,10.5,Under,0.5427,Pinnacle,0,515,,pending,
+pk-a62f407f6e-pr-rebou-jaylinwilliams-4.5,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,Oklahoma City Thunder @ Charlotte Hornets,prizepicks,player_rebounds,Jaylin Williams,4.5,Under,0.5826,Kalshi,1,515,,pending,
+pk-a62f407f6e-pr-rebou-ryankalkbrenner-4.5,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,Oklahoma City Thunder @ Charlotte Hornets,prizepicks,player_rebounds,Ryan Kalkbrenner,4.5,Under,0.5437,Kalshi,0,515,,pending,
+pk-3cecb31c2f-pr-point-guisantos-9.5,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,Golden State Warriors @ Toronto Raptors,prizepicks,player_points,Gui Santos,9.5,Under,0.545,Kalshi,0,515,,pending,
+pk-3cecb31c2f-pr-rebou-jakobewalter-4,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,Golden State Warriors @ Toronto Raptors,prizepicks,player_rebounds,Ja'Kobe Walter,4,Under,0.5619,Kalshi,0,515,,pending,
+pk-3cecb31c2f-pr-rebou-rjbarrett-6,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,Golden State Warriors @ Toronto Raptors,prizepicks,player_rebounds,R.J. Barrett,6,Under,0.5572,Kalshi,0,515,,pending,
+pk-ce2e98943e-pr-assis-joshhart-4.5,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,New York Knicks @ Washington Wizards,prizepicks,player_assists,Josh Hart,4.5,Over,0.5478,Pinnacle,0,515,,pending,
+pk-ce2e98943e-un-assis-joshhart-4.5,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,New York Knicks @ Washington Wizards,underdog,player_assists,Josh Hart,4.5,Over,0.5478,Pinnacle,0,515,,pending,
+pk-ce2e98943e-pr-assis-alexsarr-1.5,nba,2026-12-18T23:10:01Z,2026-12-19T00:10:00Z,New York Knicks @ Washington Wizards,prizepicks,player_assists,Alex Sarr,1.5,Under,0.555,Kalshi,0,515,,pending,
