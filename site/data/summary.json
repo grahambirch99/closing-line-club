@@ -1,15 +1,15 @@
 {
  "season": {
-  "w": 226,
-  "l": 197,
+  "w": 228,
+  "l": 200,
   "p": 0,
-  "units": 16.27,
-  "roi": 7.1,
-  "clv": 1.07,
-  "beat": 71,
-  "n_clv": 87,
-  "clv_any": 0.68,
-  "n_clv_any": 377
+  "units": 15.58,
+  "roi": 6.7,
+  "clv": 1.04,
+  "beat": 70,
+  "n_clv": 88,
+  "clv_any": 0.66,
+  "n_clv_any": 382
  },
  "real_money": {
   "w": 123,
@@ -57,15 +57,15 @@
  },
  "gate": {
   "w": 35,
-  "l": 32,
+  "l": 34,
   "p": 0,
-  "units": 2.87,
-  "roi": 6.1,
-  "clv": 0.84,
-  "beat": 67,
-  "n_clv": 33,
-  "clv_any": 0.97,
-  "n_clv_any": 60,
+  "units": 1.37,
+  "roi": 2.8,
+  "clv": 0.78,
+  "beat": 65,
+  "n_clv": 34,
+  "clv_any": 0.95,
+  "n_clv_any": 62,
   "goal": 150,
   "deadline": "2027-01-13"
  },
@@ -2724,6 +2724,36 @@
    "week": 14,
    "label": "Michael Pittman Jr.: Under 14.5 receiving yards",
    "units": 16.27
+  },
+  {
+   "id": "2026-W15-0198",
+   "week": 15,
+   "label": "Omarion Hampton: Under 7.5 receiving yards",
+   "units": 15.52
+  },
+  {
+   "id": "2026-W15-0199",
+   "week": 15,
+   "label": "Christian McCaffrey: Under 3.5 receptions",
+   "units": 14.77
+  },
+  {
+   "id": "pp-260-1368",
+   "week": 15,
+   "label": "Kaelon Black: Under 29.5 rushing yards",
+   "units": 14.27
+  },
+  {
+   "id": "pp-261-1374",
+   "week": 15,
+   "label": "Keenan Allen: Under 2.5 receptions",
+   "units": 15.04
+  },
+  {
+   "id": "pp-261-1376",
+   "week": 15,
+   "label": "George Kittle: Under 53.5 receiving yards",
+   "units": 15.58
   }
  ],
  "clv_by_week": [
@@ -2761,36 +2791,41 @@
    "week": 14,
    "clv": 0.88,
    "n": 16
+  },
+  {
+   "week": 15,
+   "clv": -1.2,
+   "n": 1
   }
  ],
  "by_type": [
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 137,
-   "l": 121,
+   "w": 139,
+   "l": 122,
    "p": 0,
-   "units": 10.61,
-   "roi": 8.2,
+   "units": 11.42,
+   "roi": 8.7,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.4,
-   "n_clv_any": 246
+   "clv_any": 0.38,
+   "n_clv_any": 249
   },
   {
    "type": "Game-day picks, rules v2",
    "id": "nfl-v2",
    "w": 35,
-   "l": 32,
+   "l": 34,
    "p": 0,
-   "units": 2.87,
-   "roi": 6.1,
-   "clv": 0.84,
-   "beat": 67,
-   "n_clv": 33,
-   "clv_any": 0.97,
-   "n_clv_any": 60
+   "units": 1.37,
+   "roi": 2.8,
+   "clv": 0.78,
+   "beat": 65,
+   "n_clv": 34,
+   "clv_any": 0.95,
+   "n_clv_any": 62
   },
   {
    "type": "Saturday preview",
