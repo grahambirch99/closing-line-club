@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-18T17:41:56.178007+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Bucky Irving will not play this week:"
+  },
+  {
    "at": "2026-12-18T17:01:23.900933+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Rashid Shaheed (ankle) DNP Tuesday"
-  },
-  {
-   "at": "2026-12-16T05:21:18.663149+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Tre' Harris, David Njoku still limited Tuesday"
   }
  ]
 }
