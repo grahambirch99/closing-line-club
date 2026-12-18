@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-18T21:38:46.299385+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jeremiyah Love (ankle) officially questionable"
+  },
+  {
+   "at": "2026-12-18T21:26:36.714389+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Malik Willis (groin) questionable for Week 15"
+  },
+  {
    "at": "2026-12-18T18:32:17.398074+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Mike Evans, Deebo Samuel questionable for TNF"
-  },
-  {
-   "at": "2026-12-16T21:39:10.367253+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Kyren Williams (toe) is limited in Wed. practice"
-  },
-  {
-   "at": "2026-12-16T21:30:01.056335+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Harold Fannin (groin) limited to begin Week 15"
   }
  ]
 }
