@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-18T18:25:36.781313+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Browns rule out Quinshon Judkins (concussion)"
+  },
+  {
+   "at": "2026-12-18T18:13:13.566103+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Darren Waller (knee) doubtful vs. Bengals"
+  },
+  {
    "at": "2026-12-18T17:41:56.178007+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -167,18 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Kedon Slovis will start in Week 15 vs. Jets"
-  },
-  {
-   "at": "2026-12-16T20:31:08.267110+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "T.J. Hockenson (illness/chest) DNP on Wednesday"
-  },
-  {
-   "at": "2026-12-16T05:21:18.663149+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Rashid Shaheed (ankle) DNP Tuesday"
   }
  ]
 }
