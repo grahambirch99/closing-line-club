@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-18T21:48:24.733506+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Rhamondre Stevenson, TreVeyon Henderson limited"
+  },
+  {
    "at": "2026-12-18T21:38:46.299385+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Josh Jacobs (finger/quad) limited in practice"
-  },
-  {
-   "at": "2026-12-16T22:01:03.801204+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Mike Evans, Deebo Samuel questionable for TNF"
   }
  ]
 }
