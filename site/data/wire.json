@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-18T18:32:17.398074+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Browns RB Quinshon Judkins has been ruled out for the second straight week with a concussion."
+  },
+  {
+   "at": "2026-12-18T18:32:17.398074+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Denzel Boston (concussion/quad) questionable"
+  },
+  {
    "at": "2026-12-18T18:25:36.781313+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Harold Fannin (groin) limited to begin Week 15"
-  },
-  {
-   "at": "2026-12-16T21:14:11.393222+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Jahmyr Gibbs (ankle) officially limited on Wed."
-  },
-  {
-   "at": "2026-12-16T20:31:08.267110+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Kedon Slovis will start in Week 15 vs. Jets"
   }
  ]
 }
