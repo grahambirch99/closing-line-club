@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-17T23:55:06.407612+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Chargers declare WR Tre\u2019 Harris inactive for TNF"
+  },
+  {
    "at": "2026-12-17T22:52:52.907233+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Tucker Kraft (GB TE) status questionable -> out [Knee]"
-  },
-  {
-   "at": "2026-12-13T21:02:40.954139+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Sione Vaki (DET RB) status questionable -> out [Ribs]"
   }
  ]
 }
