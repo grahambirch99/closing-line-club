@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-18T04:13:57.079432+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Mike Evans (SF WR) status questionable -> out [Achilles]"
+  },
+  {
    "at": "2026-12-18T03:45:57.290398+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Mike Evans (Achilles) listed as DNP on Monday"
-  },
-  {
-   "at": "2026-12-15T09:03:55.653409+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Tre\u2019 Harris (back) limited to start week"
   }
  ]
 }
