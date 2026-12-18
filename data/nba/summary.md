@@ -1,4 +1,4 @@
-# NBA Test: paper tracking (updated Fri Dec 18 3:46 PM PT)
+# NBA Test: paper tracking (updated Fri Dec 18 3:56 PM PT)
 
 Rules v2 (research/nba_rules_v2_PREREG.md): fair = Pinnacle + Kalshi ladder; Unders >= 3% edge, Overs >= 6% and no
 longer than +233; Novig/ProphetX only. Scorecard: CLV vs the Kalshi ladder at tip ('Kalshi CLV').
@@ -16,24 +16,24 @@ Matchup test (research/nba_h2h_forward_PREREG.md, Kalshi taker): 6654 bets; grad
 
 | Group | Edges | Avg est. edge | With close | Avg CLV vs Pinnacle (pts) | Beat close |
 |---|---|---|---|---|---|
-| Paper bets | 1235 | +6.3% | 929 | +1.66 | 77% |
-| All Tier A/B | 3308 | +5.6% | 2390 | +1.58 | 79% |
-| Tier A | 2089 | +6.9% | 1482 | +1.86 | 80% |
-| Tier B | 1219 | +3.4% | 908 | +1.14 | 77% |
-| Tier C (2-3%) | 2007 | +2.5% | 1463 | +0.92 | 75% |
-| A/B h2h | 65 | +7.3% | 63 | +1.37 | 89% |
-| A/B assists | 915 | +6.2% | 500 | +1.73 | 80% |
-| A/B points | 1372 | +5.3% | 1173 | +1.33 | 75% |
-| A/B rebounds | 948 | +5.4% | 651 | +1.95 | 85% |
+| Paper bets | 1235 | +6.3% | 933 | +1.66 | 77% |
+| All Tier A/B | 3308 | +5.6% | 2402 | +1.58 | 79% |
+| Tier A | 2089 | +6.9% | 1489 | +1.85 | 80% |
+| Tier B | 1219 | +3.4% | 913 | +1.14 | 77% |
+| Tier C (2-3%) | 2007 | +2.5% | 1465 | +0.93 | 75% |
+| A/B h2h | 65 | +7.3% | 64 | +1.36 | 89% |
+| A/B assists | 915 | +6.2% | 503 | +1.73 | 80% |
+| A/B points | 1372 | +5.3% | 1180 | +1.34 | 75% |
+| A/B rebounds | 948 | +5.4% | 652 | +1.95 | 85% |
 | A/B spreads | 4 | +3.9% | 2 | -0.90 | 0% |
 | A/B totals | 4 | +3.7% | 1 | -1.15 | 0% |
 
 Independent checks on v2 paper bets (CLV vs Pinnacle mostly restates the starting edge, because Pinnacle's NBA
 prop prices rarely move before tip):
-- Pinnacle fair move, bet to close: -1.18 (n=929, 32% > 0) pts (+ = moved our way)
-- Beat the venue's own closing price: +2.24 (n=1189, 51% > 0) pts
+- Pinnacle fair move, bet to close: -1.18 (n=933, 32% > 0) pts (+ = moved our way)
+- Beat the venue's own closing price: +2.26 (n=1195, 51% > 0) pts
 - CLV vs Kalshi ladder at tip (independent): +2.55 (n=1222, 90% > 0) pts
 - Over share of paper bets: 22%
 
 Nights tracked: 55; edges per night: 2026-10-22 31, 2026-10-23 200, 2026-10-24 211, 2026-10-25 168, 2026-10-26 201, 2026-10-27 80, 2026-10-28 237, 2026-10-29 50, 2026-10-30 198, 2026-10-31 172, 2026-11-01 52, 2026-11-02 223, 2026-11-04 173, 2026-11-05 20, 2026-11-06 110, 2026-11-07 82, 2026-11-08 63, 2026-11-09 86, 2026-11-10 93, 2026-11-11 96, 2026-11-12 63, 2026-11-13 100, 2026-11-14 68, 2026-11-15 96, 2026-11-16 91, 2026-11-17 50, 2026-11-18 102, 2026-11-19 50, 2026-11-20 102, 2026-11-21 62, 2026-11-22 75, 2026-11-23 166, 2026-11-24 38, 2026-11-25 115, 2026-11-27 155, 2026-11-28 61, 2026-11-29 130, 2026-11-30 57, 2026-12-01 110, 2026-12-02 126, 2026-12-03 47, 2026-12-04 28, 2026-12-05 40, 2026-12-06 87, 2026-12-07 41, 2026-12-08 35, 2026-12-10 158, 2026-12-11 19, 2026-12-12 95, 2026-12-13 51, 2026-12-14 102, 2026-12-15 22, 2026-12-16 144, 2026-12-17 33, 2026-12-18 50
-Odds API credits: 16499 left (shared with NFL); NBA spend by night: 2026-12-12 96, 2026-12-13 72, 2026-12-14 105, 2026-12-15 24, 2026-12-16 108, 2026-12-17 30, 2026-12-18 24
+Odds API credits: 16477 left (shared with NFL); NBA spend by night: 2026-12-12 96, 2026-12-13 72, 2026-12-14 105, 2026-12-15 24, 2026-12-16 108, 2026-12-17 30, 2026-12-18 36
