@@ -419,3 +419,4 @@
 {"kind": "injury", "team": "", "player": "Brock Bowers", "pos": "", "source": "rotoworld-fb", "text": "Brock Bowers (ankle) remains limited on Thursday", "at": "2026-12-17T22:52:52.907233+00:00"}
 {"kind": "injury", "team": "", "player": "Tre Harris", "pos": "", "source": "rotoworld-fb", "text": "Chargers declare WR Tre\u2019 Harris inactive for TNF", "at": "2026-12-17T23:55:06.407612+00:00"}
 {"kind": "injury", "team": "", "player": "Mike Evans", "pos": "", "source": "rotoworld-fb", "text": "Mike Evans questionable to return to Week 15", "at": "2026-12-18T03:45:57.290398+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "SF", "player": "Mike Evans", "pos": "WR", "text": "Mike Evans (SF WR) status questionable -> out [Achilles]", "at": "2026-12-18T04:13:57.079432+00:00"}
