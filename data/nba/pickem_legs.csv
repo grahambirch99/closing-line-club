@@ -854,3 +854,8 @@ pk-d635602acc-un-point-kylekuzma-14.5,nba,2026-12-19T00:10:07Z,2026-12-19T01:10:
 pk-d635602acc-pr-rebou-jordangoodwin-5,nba,2026-12-19T00:10:07Z,2026-12-19T01:10:00Z,Phoenix Suns @ Milwaukee Bucks,prizepicks,player_rebounds,Jordan Goodwin,5,Over,0.5583,Kalshi,0,518,0.5583,L,3
 pk-d635602acc-un-rebou-jordangoodwin-5.5,nba,2026-12-19T00:10:07Z,2026-12-19T01:10:00Z,Phoenix Suns @ Milwaukee Bucks,underdog,player_rebounds,Jordan Goodwin,5.5,Under,0.5587,Pinnacle,0,518,0.5332,W,3
 pk-ec59d15063-pr-rebou-zionwilliamson-5.5,nba,2026-12-19T00:10:07Z,2026-12-19T01:10:00Z,Sacramento Kings @ New Orleans Pelicans,prizepicks,player_rebounds,Zion Williamson,5.5,Over,0.5489,Pinnacle,0,518,0.5489,W,6
+pk-6fd275fee7-pr-assis-deniavdija-6,nba,2026-12-19T22:10:01Z,2026-12-19T23:10:00Z,Portland Trail Blazers @ Charlotte Hornets,prizepicks,player_assists,Deni Avdija,6,Under,0.5473,Kalshi,0,521,,pending,
+pk-6fd275fee7-pr-point-donovanclingan-10.5,nba,2026-12-19T22:10:01Z,2026-12-19T23:10:00Z,Portland Trail Blazers @ Charlotte Hornets,prizepicks,player_points,Donovan Clingan,10.5,Under,0.5633,Pinnacle,1,521,,pending,
+pk-6fd275fee7-un-point-donovanclingan-10.5,nba,2026-12-19T22:10:01Z,2026-12-19T23:10:00Z,Portland Trail Blazers @ Charlotte Hornets,underdog,player_points,Donovan Clingan,10.5,Under,0.5633,Pinnacle,1,521,,pending,
+pk-6fd275fee7-pr-rebou-donovanclingan-10.5,nba,2026-12-19T22:10:01Z,2026-12-19T23:10:00Z,Portland Trail Blazers @ Charlotte Hornets,prizepicks,player_rebounds,Donovan Clingan,10.5,Under,0.5469,Pinnacle,0,521,,pending,
+pk-6fd275fee7-pr-assis-sidycissoko-1.5,nba,2026-12-19T22:10:01Z,2026-12-19T23:10:00Z,Portland Trail Blazers @ Charlotte Hornets,prizepicks,player_assists,Sidy Cissoko,1.5,Under,0.545,Kalshi,0,521,,pending,
