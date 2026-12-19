@@ -430,3 +430,5 @@
 {"kind": "injury", "team": "", "player": "Jeremiyah Love", "pos": "", "source": "rotoworld-fb", "text": "Jeremiyah Love (ankle) officially questionable", "at": "2026-12-18T21:38:46.299385+00:00"}
 {"kind": "injury", "team": "", "player": "Rhamondre Stevenson", "pos": "", "source": "rotoworld-fb", "text": "Rhamondre Stevenson, TreVeyon Henderson limited", "at": "2026-12-18T21:48:24.733506+00:00"}
 {"kind": "qb", "team": "KC", "player": "Patrick Mahomes", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Pelissero: Patrick Mahomes (hamstring) to start", "at": "2026-12-19T16:12:05.185960+00:00"}
+{"kind": "qb", "team": "MIA", "player": "Malik Willis", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Malik Willis activated, to start against Packers", "at": "2026-12-19T18:19:40.076707+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "MIA", "player": "Malik Willis", "pos": "QB", "text": "Malik Willis (MIA QB) status ir -> healthy", "at": "2026-12-19T18:28:51.575089+00:00"}
