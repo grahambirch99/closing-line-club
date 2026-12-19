@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-19T18:28:51.575089+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Malik Willis (MIA QB) status ir -> healthy"
+  },
+  {
+   "at": "2026-12-19T18:19:40.076707+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Malik Willis activated, to start against Packers"
+  },
+  {
    "at": "2026-12-19T16:12:05.185960+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Zay Flowers (foot) limited to begin Week 15"
-  },
-  {
-   "at": "2026-12-16T22:10:12.061130+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Greg Dulcich (MIA TE) status healthy -> doubtful [Ankle]"
-  },
-  {
-   "at": "2026-12-16T22:07:09.281133+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Malik Willis (groin) remains limited in practice"
   }
  ]
 }
