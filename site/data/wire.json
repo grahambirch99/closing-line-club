@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-19T16:12:05.185960+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Pelissero: Patrick Mahomes (hamstring) to start"
+  },
+  {
    "at": "2026-12-18T21:48:24.733506+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Malik Willis (groin) remains limited in practice"
-  },
-  {
-   "at": "2026-12-16T22:01:03.801204+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Josh Jacobs (finger/quad) limited in practice"
   }
  ]
 }
