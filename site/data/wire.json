@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-19T20:36:28.812118+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Darius Cooper, Dallas Goedert officially inactive"
+  },
+  {
    "at": "2026-12-19T18:28:51.575089+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Darius Cooper (knee) gets another DNP on Wednesday"
-  },
-  {
-   "at": "2026-12-16T22:29:07.077165+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Zay Flowers (foot) limited to begin Week 15"
   }
  ]
 }
