@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-19T21:07:29.987155+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jeremiyah Love not activated, ruled out for Sunday"
+  },
+  {
+   "at": "2026-12-19T21:04:26.577960+00:00",
+   "kind": "qb",
+   "source": "rapsheet",
+   "text": "Sources: The Dolphins are activating QB Malik Willis from Injured Reserve and he\u2019ll start against his old team, the Packers. Willis had his second good week of work and now returns."
+  },
+  {
    "at": "2026-12-19T20:36:28.812118+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Xavier Hutchinson (hip) starts Week 15 limited"
-  },
-  {
-   "at": "2026-12-16T23:15:16.081063+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brock Bowers (ankle) limited on Wednesday"
-  },
-  {
-   "at": "2026-12-16T22:41:16.135605+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Darius Cooper (knee) gets another DNP on Wednesday"
   }
  ]
 }
