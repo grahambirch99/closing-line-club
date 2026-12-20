@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-20T00:49:12.937641+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Zach Charbonnet (SEA RB) status healthy -> out [Concussion]"
+  },
+  {
    "at": "2026-12-19T23:49:36.453011+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Trevor Lawrence (concussion) sidelined Wednesday"
-  },
-  {
-   "at": "2026-12-16T23:40:14.885892+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Bhayshul Tuten (ankle/foot) limited on Wednesday"
   }
  ]
 }
