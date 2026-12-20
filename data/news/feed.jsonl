@@ -448,3 +448,5 @@
 {"kind": "injury", "team": "", "player": "Jaylen Wright", "pos": "", "source": "rotowire", "text": "Jaylen Wright: Questionable to return Sunday", "at": "2026-12-20T19:20:11.181567+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "TEN", "player": "Carnell Tate", "pos": "WR", "text": "Carnell Tate (TEN WR) status questionable -> out [Ankle]", "at": "2026-12-20T20:00:34.144287+00:00"}
 {"kind": "injury", "team": "", "player": "Jack Bech", "pos": "", "source": "rotowire", "text": "Jack Bech: Won't play Sunday", "at": "2026-12-20T20:06:39.395838+00:00"}
+{"kind": "qb", "team": "PHI", "player": "Joe Milton", "pos": "QB", "strong": false, "source": "rapsheet", "text": "With Joe Milton\u2019s season likely over because of a high-ankle sprain, the Eagles QB heads into his restricted free agency year after starting six games, throwing for 1,100 yards with 6 TDs, 4 INTs, and an epic win over the Cowboys on Thanksgiving.", "at": "2026-12-20T23:25:58.577120+00:00"}
+{"kind": "injury", "team": "", "player": "Brock Bowers", "pos": "", "source": "rotoworld-fb", "text": "Brock Bowers passes concussion check in Week 15", "at": "2026-12-20T23:25:58.577120+00:00"}
