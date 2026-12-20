@@ -158,7 +158,7 @@
     const winPct = s.w + s.l ? Math.round((100 * s.w) / (s.w + s.l)) : null;
     return [
       figure("Graded picks", fmtInt(g), isFinite(firstWeek) ? `Strategies still being tested, since Week ${firstWeek}` : "Strategies still being tested",
-        "Every NFL and college pick we posted that has a final result, from every strategy and rule version. Voids are not counted. NBA has its own page."),
+        "Every NFL and college pick we posted that has a final result, from every strategy and rule version. Voids are not counted."),
       figure("Record", rec(s), winPct != null ? `${winPct}% won` : "", "Wins–losses (–pushes). Win rate alone doesn't show skill: it depends on the prices taken."),
       figure("Units", `<span class="${tone(s.units)}">${fmtU(s.units)}</span>`, "Flat 0.5u–0.75u stakes",
         "Total profit or loss in units at the posted stakes, real money and paper alike."),
@@ -377,7 +377,7 @@
     $("#board-retired-note").hidden = !state0.hideRetired;
     if (state0.hideRetired) $("#board-retired-note").innerHTML = retiredNote();
     const rm = D.summary.real_money;
-    $("#perf-note").innerHTML = `Picks from the NFL and college strategies we're still testing, real money and paper. Strategies that failed their tests are removed, so this is a status board, not a lifetime record. NBA has its own page.${rm && graded(rm) ? ` Every real-money bet we've ever placed, retired strategies included: <b>${rec(rm)}, ${fmtU(rm.units)}</b>${isNum(rm.roi) ? ` (${fmtPct(rm.roi)})` : ""}.` : ""} <a href="#record">Full record and charts</a>`;
+    $("#perf-note").innerHTML = `Picks from the NFL and college strategies we're still testing, real money and paper. Strategies that failed their tests are removed, so this is a status board, not a lifetime record.${rm && graded(rm) ? ` Every real-money bet we've ever placed, retired strategies included: <b>${rec(rm)}, ${fmtU(rm.units)}</b>${isNum(rm.roi) ? ` (${fmtPct(rm.roi)})` : ""}.` : ""} <a href="#record">Full record and charts</a>`;
     $("#board-verdict").innerHTML = clvSentence(v.s, v.ci);
   }
 
@@ -725,8 +725,8 @@
   $("#market-filter").addEventListener("change", (e) => { state.market = e.target.value; renderBoard(); });
 
   /* ================= routing ================= */
-  const VIEWS = ["board", "record", "nba", "wire", "method"];
-  const ALIAS = { news: "wire", methodology: "method", research: "nba", alerts: "board", offers: "board" };
+  const VIEWS = ["board", "record", "wire", "method"];   // NBA page removed Dec 20, 2026
+  const ALIAS = { news: "wire", methodology: "method", research: "board", nba: "board", alerts: "board", offers: "board" };
   const rendered = {};
   function route() {
     const h = decodeURIComponent(location.hash.replace("#", ""));
@@ -737,9 +737,6 @@
     if (h.startsWith("pick-")) {
       const id = h.slice(5), wk = weeks.find((w) => (w.picks || []).some((p) => p.id === id));
       if (wk) { state.week = wk.week; v = "board"; target = h; }
-      else if ((D.nba.nights || []).some((n) => n.picks.some((p) => p.id === id))) {
-        state.night = D.nba.nights.find((n) => n.picks.some((p) => p.id === id)).night; v = "nba"; target = h;
-      }
     }
     if (h.startsWith("m-")) { v = "method"; target = h; }
     if (h === "alerts" || h === "offers") target = h;

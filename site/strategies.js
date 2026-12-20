@@ -8,7 +8,7 @@
 //         "experimental" tracked for measurement only (not posted as picks)
 //         "retired"  no longer run; removed from the site (Graham, Nov 16): list only strategies being tested
 // progress: which data block counts toward the verdict (filled in by app.js from data/bundle.js):
-//   "gate" | "cfb" | "cfb_props" (summary.json), "nba" (nba.json)
+//   "gate" | "cfb" | "cfb_props" (summary.json)
 window.CLC_STRATEGIES = [
   { id: "nfl-v2", sport: "NFL", name: "Game-day prices, rules v2", status: "paper", since: "Nov 1, 2026",
     rule: "Exchange prices at least 3% better than Pinnacle's no-margin price, judged on closing-line value against closes Pinnacle actually moved.",
@@ -19,7 +19,7 @@ window.CLC_STRATEGIES = [
     verdict: "Judged at 50 measurable picks: average CLV vs Pinnacle's close of at least +0.5 pt with the 95% range above zero, or it is dropped." },
   { id: "props-midweek", sport: "NFL", name: "Mid-week props model", status: "paper", since: "Oct 21, 2026",
     rule: "Mid-week player-prop prices compared with Pinnacle alone and with Kalshi alone; plays where both agree are flagged.",
-    verdict: "Counted in the record. Judged on closing-line value against Pinnacle and Kalshi separately." },
+    verdict: "Failed its test on Dec 20, 2026: over its first 150 plays the average CLV against Pinnacle's close was +0.13 pts (95% range −0.47 to +0.73), short of the +1.0 needed. Still posted and counted on paper for measurement; it will not move to real money." },
   { id: "sat-preview", sport: "NFL", name: "Saturday preview picks", status: "paper", since: "Oct 28, 2026",
     rule: "Saturday edges against Pinnacle, posted the day before games.",
     verdict: "Counted in the record." },
@@ -32,8 +32,4 @@ window.CLC_STRATEGIES = [
   { id: "cfb-props", sport: "College football", name: "College player props", status: "paper", since: "Oct 31, 2026",
     rule: "ProphetX player props against Pinnacle in every FBS game (all conferences since Nov 7).",
     verdict: "Judged on closing-line value at 150 measurable picks.", progress: "cfb_props" },
-  { id: "nba-v31", sport: "NBA", name: "NBA player props, rules v3.1", status: "paper", since: "Oct 28, 2026",
-    rule: "An exchange price (Novig or ProphetX) whose break-even after fees is at least 3 points below Kalshi's price.",
-    verdict: "Judged at 400 graded picks or Feb 15, 2027: wins at least 3 points above break-even, the 95% range above zero, and a profit.",
-    progress: "nba" },
 ];

@@ -53,6 +53,11 @@
    "status": "live",
    "since": "2026-12-14T01:02:19Z",
    "reason": "35 graded, ROI +28.1% (> +10%)"
+  },
+  "nba-v31": {
+   "status": "retired",
+   "since": "2026-12-20T17:15:00Z",
+   "reason": "pre-registered gate failed Dec 20, 2026: lean +0.56 [-4.39, +5.82], ROI +0.2% on 400; removed from site (Graham)"
   }
  },
  "gate": {

@@ -29,7 +29,6 @@
       <nav class="nav" aria-label="Sections">
         <a href="#board" data-tab="board"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9"/></svg><span>Board</span></a>
         <a href="#record" data-tab="record"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16l4-5 3 2 6-8"/><path d="M3 18h14"/></svg><span>Record</span></a>
-        <a href="#nba" data-tab="nba"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2" stroke-dasharray="3 2"/><path d="M7 10h6"/></svg><span><span class="nav-long">NBA research</span><span class="nav-short">NBA</span></span></a>
         <a href="#wire" data-tab="wire"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2"/><path d="M5.5 5.5a6.4 6.4 0 000 9M14.5 5.5a6.4 6.4 0 010 9"/></svg><span>News</span></a>
         <a href="#method" data-tab="method"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h9l3 3v11H4z"/><path d="M7 9h6M7 12h6"/></svg><span>Method</span></a>
       </nav>
@@ -182,59 +181,7 @@
       </section>
     </section>
 
-    <!-- ================= NBA ================= -->
-    <section class="view" id="view-nba" aria-labelledby="nba-title" hidden>
-      <header class="report-head">
-        <dl class="report-meta" id="nba-meta"></dl>
-        <div class="title-row">
-          <h1 id="nba-title" class="report-title">NBA player props</h1>
-          <span class="chip chip-paper chip-lg">Paper only</span>
-        </div>
-        <p class="report-lede">A paper experiment: every pick the rules would make is posted, graded and counted here, kept separate from the NFL record and out of the main Discord channel.</p>
-      </header>
 
-      <section class="block experiment" aria-labelledby="exp-title">
-        <div class="exp-grid">
-          <div class="exp-status">
-            <h2 id="exp-title" class="h2">Rules v3.1 test</h2>
-            <p class="exp-state" id="nba-state"></p>
-            <div class="progress-big">
-              <div class="progress-num"><b id="nba-n" class="num">0</b><span> of <span id="nba-goal" class="num">400</span> picks graded</span></div>
-              <div class="bar" role="progressbar" aria-label="Picks graded toward the 400-pick verdict" aria-valuemin="0" aria-valuemax="400" id="nba-bar"><span id="nba-fill"></span></div>
-              <p class="small" id="nba-progress-note"></p>
-            </div>
-          </div>
-          <div class="exp-gauge">
-            <h3 class="h3">Wins above break-even</h3>
-            <p class="block-note">How often picks won, minus how often the price we paid needed them to win, in percentage points, with the 95% range.</p>
-            <figure class="gauge" id="nba-gauge"></figure>
-          </div>
-        </div>
-        <div class="criteria" id="nba-criteria"></div>
-        <div class="figures" id="nba-figures"></div>
-      </section>
-
-      <div class="split">
-        <section class="block" aria-labelledby="nba-mkt-title">
-          <div class="block-head">
-            <h2 id="nba-mkt-title" class="h2">By market</h2>
-            <p class="block-note">v3.1 picks only.</p>
-          </div>
-          <div class="table-wrap"><table class="data" id="nba-type-table"></table></div>
-        </section>
-      </div>
-
-      <section class="block" aria-labelledby="nba-picks-title">
-        <div class="block-head">
-          <h2 id="nba-picks-title" class="h2">Picks by game night</h2>
-          <p class="block-note" id="nba-night-note"></p>
-        </div>
-        <div class="weeks" role="tablist" aria-label="Game night" id="nba-nights"></div>
-        <div id="nba-picks"></div>
-        <p class="legend">Break-even is the win rate each price needs after the venue's fee. The NBA tests are judged on how often picks win compared with that, not on closing-line value: the only NBA close we capture is Kalshi's, which is also the price v3.1 compares against and barely moves before games, so a "CLV" against it would mostly repeat the starting gap.</p>
-      </section>
-
-    </section>
 
     <!-- ================= NEWS ================= -->
     <section class="view" id="view-wire" aria-labelledby="wire-title" hidden>
@@ -270,7 +217,6 @@
             <li><a href="#m-grading">Grading</a></li>
             <li><a href="#m-paper">Real money and paper</a></li>
             <li><a href="#m-units">Units and staking</a></li>
-            <li><a href="#m-nba">NBA research</a></li>
             <li><a href="#m-history">Strategy versions</a></li>
             <li><a href="#m-limits">Limitations</a></li>
             <li><a href="#m-receipts">Receipts</a></li>
@@ -307,11 +253,11 @@
             <h2>Closing-line value</h2>
             <p>Closing-line value (CLV) is how much better our price was than the fair closing price, in points of win probability. If our price needed a 48% chance to break even and Pinnacle's no-margin price at kickoff said 51%, the pick beat the close by 3 points. Beating the close consistently is a better guide to long-run results than a few weeks of wins and losses, which are mostly noise below several hundred bets.</p>
             <p>The headline average counts only picks where Pinnacle quoted the same line at the close and its price changed after we posted. When the line moved, the close is estimated; when the price never changed, the number just repeats our starting edge. Those picks show a value, marked <i>est.</i> or <i>flat</i>, but are left out of the average. The all-picks figure is shown as reference only.</p>
-            <p>Ranges shown as "95% range" are uncertainty intervals: for NFL CLV, the average plus or minus about two standard errors; for the NBA tests, a bootstrap that resamples whole games. A range that includes zero means the data can't yet tell the result apart from no edge.</p>
+            <p>Ranges shown as "95% range" are uncertainty intervals: for NFL CLV, the average plus or minus about two standard errors. A range that includes zero means the data can't yet tell the result apart from no edge.</p>
           </section>
           <section id="m-grading">
             <h2>Grading</h2>
-            <p>Results come from official box scores. A player who doesn't play is void and counts as zero. Every pick is graded the same way and counted in the record. NFL picks are measured against Pinnacle's close. NBA picks have no closing-line measure: Pinnacle's NBA prop prices rarely move before the game, and Kalshi's close is the same price the picks are chosen against, so NBA is judged on wins compared with break-even.</p>
+            <p>Results come from official box scores. A player who doesn't play is void and counts as zero. Every pick is graded the same way and counted in the record. NFL and college picks are measured against Pinnacle's close.</p>
           </section>
           <section id="m-paper">
             <h2>Real money and paper</h2>
@@ -323,13 +269,10 @@
             <h2>Units and staking</h2>
             <p>Every stake and result is in units, so the record means the same thing whatever your bankroll. One unit is 2% of your bankroll. With a $500 bankroll, 1 unit is $10: a 0.5u pick is $5, a 0.75u Strong pick is $7.50, and a +1.2u week would be up $12. Picks are flat 0.5u to 0.75u, and long shots (+150 or longer) stay at 0.5u. Stakes never go up after losses.</p>
           </section>
-          <section id="m-nba">
-            <h2>NBA research</h2>
-            <p>NBA picks are on paper while we test them. Every bet the rules would make is posted, graded and counted on the NBA research page. Rules v3.1 (since Oct 28) needs an exchange price (Novig or ProphetX) whose break-even, after fees, is at least 3 points below Kalshi's price for the same side, with no limit per game or per night. To pass, 400 graded v3.1 picks must win at least 3 points more often than their break-even, with the 95% range above zero and a profit, judged by Feb 15, 2027 at the latest.</p>
-          </section>
+
           <section id="m-history">
             <h2>Strategy versions</h2>
-            <p>Every strategy being tested now, with its dates and how it will be judged. Records for each are on the Record and NBA research pages.</p>
+            <p>Every strategy being tested now, with its dates and how it will be judged. Records for each are on the Record page.</p>
             <ol class="history compact" id="method-history"></ol>
           </section>
           <section id="m-limits">
@@ -345,7 +288,7 @@
           </section>
           <section id="m-receipts">
             <h2>Receipts</h2>
-            <p>Every pick is committed to a public GitHub repository when it appears here, before kickoff, so the timestamps can be checked independently. The commit history of the <a id="receipt-picks" href="https://github.com/grahambirch99/closing-line-club/commits/main/site/data/picks.json">NFL picks file</a> and the <a id="receipt-nba" href="https://github.com/grahambirch99/closing-line-club/commits/main/data/nba/paper.csv">NBA paper file</a> are the record. The odds model and raw data are kept private.</p>
+            <p>Every pick is committed to a public GitHub repository when it appears here, before kickoff, so the timestamps can be checked independently. The commit history of the <a id="receipt-picks" href="https://github.com/grahambirch99/closing-line-club/commits/main/site/data/picks.json">NFL picks file</a> is the record. The odds model and raw data are kept private.</p>
           </section>
         </div>
       </div>
