@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-20T23:25:58.577120+00:00",
+   "kind": "qb",
+   "source": "rapsheet",
+   "text": "With Joe Milton\u2019s season likely over because of a high-ankle sprain, the Eagles QB heads into his restricted free agency year after starting six games, throwing for 1,100 yards with 6 TDs, 4 INTs, and an epic win over the Cowboys on Thanksgiving."
+  },
+  {
+   "at": "2026-12-20T23:25:58.577120+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brock Bowers passes concussion check in Week 15"
+  },
+  {
    "at": "2026-12-20T20:06:39.395838+00:00",
    "kind": "injury",
    "source": "rotowire",
@@ -167,18 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Trevor Lawrence (JAX QB) status questionable -> out [Concussion]"
-  },
-  {
-   "at": "2026-12-18T04:13:57.079432+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Mike Evans (SF WR) status questionable -> out [Achilles]"
-  },
-  {
-   "at": "2026-12-18T03:45:57.290398+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Mike Evans questionable to return to Week 15"
   }
  ]
 }
