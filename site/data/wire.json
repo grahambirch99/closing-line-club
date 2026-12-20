@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "at": "2026-12-20T16:50:04.668685+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Ollie Gordon II (MIA RB) status questionable -> out [Ankle]"
+  },
+  {
+   "at": "2026-12-20T16:47:02.022666+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Darren Waller (knee) inactive for Week 15"
+  },
+  {
+   "at": "2026-12-20T16:43:59.394609+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Ollie Gordon (ankle) inactive for Week 15"
+  },
+  {
+   "at": "2026-12-20T16:43:59.394609+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Bucky Irving officially inactive vs. Saints"
+  },
+  {
+   "at": "2026-12-20T16:28:46.155779+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Vikings TE TJ Hockenson, questionable with a chest injury and an illness, is slated to play tonight vs the Lions, source says."
+  },
+  {
+   "at": "2026-12-20T16:28:46.155779+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Dolphins RB Ollie Gordon II, questionable with an ankle injury, is not expected to play today, source says."
+  },
+  {
+   "at": "2026-12-20T16:28:46.155779+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Denzel Boston (concussion/quad) expected to play"
+  },
+  {
    "at": "2026-12-20T00:49:12.937641+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -137,48 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Jahmyr Gibbs (ankle) officially limited on Thurs."
-  },
-  {
-   "at": "2026-12-17T21:37:57.264010+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Zach Charbonnet (knee) questionable for Saturday"
-  },
-  {
-   "at": "2026-12-17T21:34:54.957314+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Darren Waller (CAR TE) status questionable -> doubtful [Knee]"
-  },
-  {
-   "at": "2026-12-17T21:28:49.874348+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Quinshon Judkins (concussion) sits out on Thurs."
-  },
-  {
-   "at": "2026-12-17T21:28:49.874348+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Zay Flowers (foot) remains limited on Thursday"
-  },
-  {
-   "at": "2026-12-17T21:28:49.874348+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Denzel Boston (concussion/quad) absent again"
-  },
-  {
-   "at": "2026-12-16T23:53:02.050975+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Adonai Mitchell (hip) limited on Wednesday"
-  },
-  {
-   "at": "2026-12-16T23:46:19.425867+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Trevor Lawrence (concussion) sidelined Wednesday"
   }
  ]
 }

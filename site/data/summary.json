@@ -2802,6 +2802,12 @@
    "week": 15,
    "label": "Bears at Bills: Under 56.5 points",
    "units": 14.11
+  },
+  {
+   "id": "wind-99719df35bc2efdcc72096f865ed8841-43.5",
+   "week": 15,
+   "label": "Dolphins at Packers: Under 43.5 points",
+   "units": 14.11
   }
  ],
  "clv_by_week": [
