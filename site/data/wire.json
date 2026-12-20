@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-20T20:06:39.395838+00:00",
+   "kind": "injury",
+   "source": "rotowire",
+   "text": "Jack Bech: Won't play Sunday"
+  },
+  {
+   "at": "2026-12-20T20:00:34.144287+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Carnell Tate (TEN WR) status questionable -> out [Ankle]"
+  },
+  {
    "at": "2026-12-20T19:20:11.181567+00:00",
    "kind": "injury",
    "source": "rotowire",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Mike Evans questionable to return to Week 15"
-  },
-  {
-   "at": "2026-12-17T23:55:06.407612+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Chargers declare WR Tre\u2019 Harris inactive for TNF"
-  },
-  {
-   "at": "2026-12-17T22:52:52.907233+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brock Bowers (ankle) remains limited on Thursday"
   }
  ]
 }
