@@ -871,3 +871,6 @@ pk-fc1961ecd8-pr-rebou-dannywolf-6,nba,2026-12-20T19:10:01Z,2026-12-20T20:10:00Z
 pk-b6dbc24afd-pr-point-kevindurant-22.5,nba,2026-12-20T19:40:04Z,2026-12-20T20:40:00Z,Houston Rockets @ Toronto Raptors,prizepicks,player_points,Kevin Durant,22.5,Under,0.5469,Pinnacle,0,530,,pending,
 pk-b6dbc24afd-un-point-marcussmart-7.5,nba,2026-12-20T19:40:04Z,2026-12-20T20:40:00Z,Houston Rockets @ Toronto Raptors,underdog,player_points,Marcus Smart,7.5,Under,0.5427,Pinnacle,0,530,,pending,
 pk-b6dbc24afd-pr-rebou-kevindurant-5,nba,2026-12-20T19:40:04Z,2026-12-20T20:40:00Z,Houston Rockets @ Toronto Raptors,prizepicks,player_rebounds,Kevin Durant,5,Under,0.5602,Kalshi,0,530,,pending,
+pk-f8ac339a66-pr-point-jordangoodwin-8.5,nba,2026-12-20T20:10:07Z,2026-12-20T21:10:00Z,Phoenix Suns @ Memphis Grizzlies,prizepicks,player_points,Jordan Goodwin,8.5,Over,0.5427,Kalshi,0,532,,pending,
+pk-f8ac339a66-pr-rebou-ryandunn-5,nba,2026-12-20T20:10:07Z,2026-12-20T21:10:00Z,Phoenix Suns @ Memphis Grizzlies,prizepicks,player_rebounds,Ryan Dunn,5,Under,0.5539,Kalshi,0,532,,pending,
+pk-f8ac339a66-pr-assis-ryandunn-1.5,nba,2026-12-20T20:10:07Z,2026-12-20T21:10:00Z,Phoenix Suns @ Memphis Grizzlies,prizepicks,player_assists,Ryan Dunn,1.5,Under,0.555,Kalshi,0,532,,pending,
