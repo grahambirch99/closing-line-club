@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-20T19:10:28.410500+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Drake London (ATL WR) status questionable -> out [Concussion]"
+  },
+  {
    "at": "2026-12-20T16:50:04.668685+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Rhamondre Stevenson (knee) limited to begin week"
-  },
-  {
-   "at": "2026-12-17T21:59:50.690629+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Jahmyr Gibbs (ankle) officially limited on Thurs."
   }
  ]
 }
