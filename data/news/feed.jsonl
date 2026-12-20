@@ -435,3 +435,4 @@
 {"kind": "injury", "team": "", "player": "Dallas Goedert", "pos": "", "source": "rotoworld-fb", "text": "Darius Cooper, Dallas Goedert officially inactive", "at": "2026-12-19T20:36:28.812118+00:00"}
 {"kind": "qb", "team": "MIA", "player": "Malik Willis", "pos": "QB", "strong": true, "source": "rapsheet", "text": "Sources: The Dolphins are activating QB Malik Willis from Injured Reserve and he\u2019ll start against his old team, the Packers. Willis had his second good week of work and now returns.", "at": "2026-12-19T21:04:26.577960+00:00"}
 {"kind": "injury", "team": "", "player": "Jeremiyah Love", "pos": "", "source": "rotoworld-fb", "text": "Jeremiyah Love not activated, ruled out for Sunday", "at": "2026-12-19T21:07:29.987155+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "PHI", "player": "Saquon Barkley", "pos": "RB", "text": "Saquon Barkley (PHI RB) status healthy -> out [Shoulder]", "at": "2026-12-19T23:49:36.453011+00:00"}
