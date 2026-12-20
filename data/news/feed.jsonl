@@ -446,3 +446,5 @@
 {"kind": "injury", "source": "sleeper", "team": "MIA", "player": "Ollie Gordon II", "pos": "RB", "text": "Ollie Gordon II (MIA RB) status questionable -> out [Ankle]", "at": "2026-12-20T16:50:04.668685+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "ATL", "player": "Drake London", "pos": "WR", "text": "Drake London (ATL WR) status questionable -> out [Concussion]", "at": "2026-12-20T19:10:28.410500+00:00"}
 {"kind": "injury", "team": "", "player": "Jaylen Wright", "pos": "", "source": "rotowire", "text": "Jaylen Wright: Questionable to return Sunday", "at": "2026-12-20T19:20:11.181567+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "TEN", "player": "Carnell Tate", "pos": "WR", "text": "Carnell Tate (TEN WR) status questionable -> out [Ankle]", "at": "2026-12-20T20:00:34.144287+00:00"}
+{"kind": "injury", "team": "", "player": "Jack Bech", "pos": "", "source": "rotowire", "text": "Jack Bech: Won't play Sunday", "at": "2026-12-20T20:06:39.395838+00:00"}
