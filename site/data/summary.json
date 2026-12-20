@@ -1,15 +1,15 @@
 {
  "season": {
-  "w": 228,
-  "l": 200,
+  "w": 230,
+  "l": 206,
   "p": 0,
-  "units": 15.58,
-  "roi": 6.7,
+  "units": 14.11,
+  "roi": 6.0,
   "clv": 1.04,
   "beat": 70,
   "n_clv": 88,
-  "clv_any": 0.66,
-  "n_clv_any": 382
+  "clv_any": 0.65,
+  "n_clv_any": 388
  },
  "real_money": {
   "w": 123,
@@ -2754,6 +2754,54 @@
    "week": 15,
    "label": "George Kittle: Under 53.5 receiving yards",
    "units": 15.58
+  },
+  {
+   "id": "pp-263-1392",
+   "week": 15,
+   "label": "Cooper Kupp: Under 17.5 receiving yards",
+   "units": 15.08
+  },
+  {
+   "id": "pp-267-1466",
+   "week": 15,
+   "label": "Joe Milton: Under 17.5 rushing yards",
+   "units": 14.58
+  },
+  {
+   "id": "pp-267-1469",
+   "week": 15,
+   "label": "Makai Lemon: Under 3.5 receptions",
+   "units": 14.08
+  },
+  {
+   "id": "pp-263-1393",
+   "week": 15,
+   "label": "Khalil Shakir: Under 54.5 receiving yards",
+   "units": 13.58
+  },
+  {
+   "id": "pp-263-1416",
+   "week": 15,
+   "label": "Keon Coleman: Under 18.5 receiving yards",
+   "units": 13.08
+  },
+  {
+   "id": "pp-267-1467",
+   "week": 15,
+   "label": "Ty Johnson: Under 1.5 rushing yards",
+   "units": 13.54
+  },
+  {
+   "id": "pp-267-1472",
+   "week": 15,
+   "label": "James Cook: Under 9.5 receiving yards",
+   "units": 14.11
+  },
+  {
+   "id": "wind-784568b1df055bf7eb8780c110d5e910-56.5",
+   "week": 15,
+   "label": "Bears at Bills: Under 56.5 points",
+   "units": 14.11
   }
  ],
  "clv_by_week": [
@@ -2802,16 +2850,16 @@
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 139,
-   "l": 122,
+   "w": 141,
+   "l": 127,
    "p": 0,
-   "units": 11.42,
-   "roi": 8.7,
+   "units": 9.94,
+   "roi": 7.4,
    "clv": null,
    "beat": null,
    "n_clv": 0,
    "clv_any": 0.38,
-   "n_clv_any": 249
+   "n_clv_any": 255
   },
   {
    "type": "Game-day picks, rules v2",
@@ -2859,7 +2907,7 @@
    "type": "Wind Unders angle",
    "id": "wind",
    "w": 16,
-   "l": 6,
+   "l": 7,
    "p": 0,
    "units": 0,
    "roi": null,
