@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-21T03:42:04.580111+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Amon-Ra St. Brown (DET WR) status questionable -> out [Ribs]"
+  },
+  {
    "at": "2026-12-20T23:29:35.465205+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Darren Waller (knee) doubtful vs. Bengals"
-  },
-  {
-   "at": "2026-12-18T17:41:56.178007+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Bucky Irving will not play this week:"
   }
  ]
 }
