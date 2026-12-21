@@ -1,15 +1,15 @@
 {
  "season": {
-  "w": 239,
-  "l": 223,
+  "w": 240,
+  "l": 224,
   "p": 0,
-  "units": 8.09,
-  "roi": 3.2,
+  "units": 8.16,
+  "roi": 3.3,
   "clv": 1.03,
   "beat": 70,
   "n_clv": 93,
   "clv_any": 0.68,
-  "n_clv_any": 411
+  "n_clv_any": 413
  },
  "real_money": {
   "w": 125,
@@ -2969,6 +2969,18 @@
    "week": 15,
    "label": "Dolphins at Packers: Under 43.5 points",
    "units": 8.09
+  },
+  {
+   "id": "pp-263-1396",
+   "week": 15,
+   "label": "Reggie Virgil: Under 22.5 receiving yards",
+   "units": 7.59
+  },
+  {
+   "id": "pp-263-1403",
+   "week": 15,
+   "label": "Garrett Wilson: Under 4.5 receptions",
+   "units": 8.16
   }
  ],
  "clv_by_week": [
@@ -3017,16 +3029,16 @@
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 144,
-   "l": 136,
+   "w": 145,
+   "l": 137,
    "p": 0,
-   "units": 7.07,
-   "roi": 5.0,
+   "units": 7.13,
+   "roi": 5.1,
    "clv": null,
    "beat": null,
    "n_clv": 0,
    "clv_any": 0.4,
-   "n_clv_any": 267
+   "n_clv_any": 269
   },
   {
    "type": "Game-day picks, rules v2",
