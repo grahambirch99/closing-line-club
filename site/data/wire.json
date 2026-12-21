@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-20T23:29:35.465205+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Kedon Slovis (ARI QB) status questionable -> out [Abdomen]"
+  },
+  {
    "at": "2026-12-20T23:25:58.577120+00:00",
    "kind": "qb",
    "source": "rapsheet",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rapsheet",
    "text": "Bucky Irving will not play this week:"
-  },
-  {
-   "at": "2026-12-18T17:01:23.900933+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Trevor Lawrence (JAX QB) status questionable -> out [Concussion]"
   }
  ]
 }
