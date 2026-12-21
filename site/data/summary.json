@@ -1,15 +1,15 @@
 {
  "season": {
   "w": 240,
-  "l": 224,
+  "l": 228,
   "p": 0,
-  "units": 8.16,
-  "roi": 3.3,
+  "units": 6.16,
+  "roi": 2.4,
   "clv": 1.03,
   "beat": 70,
   "n_clv": 93,
   "clv_any": 0.68,
-  "n_clv_any": 413
+  "n_clv_any": 417
  },
  "real_money": {
   "w": 125,
@@ -2981,6 +2981,30 @@
    "week": 15,
    "label": "Garrett Wilson: Under 4.5 receptions",
    "units": 8.16
+  },
+  {
+   "id": "pp-263-1386",
+   "week": 15,
+   "label": "Pat Bryant: Under 42.5 receiving yards",
+   "units": 7.66
+  },
+  {
+   "id": "pp-263-1394",
+   "week": 15,
+   "label": "RJ Harvey: Under 24.5 receiving yards",
+   "units": 7.16
+  },
+  {
+   "id": "pp-263-1414",
+   "week": 15,
+   "label": "Kyren Williams: Under 14.5 receiving yards",
+   "units": 6.66
+  },
+  {
+   "id": "pp-267-1482",
+   "week": 15,
+   "label": "Javonte Williams: Under 62.5 rushing yards",
+   "units": 6.16
   }
  ],
  "clv_by_week": [
@@ -3030,15 +3054,15 @@
    "type": "Mid-week props model",
    "id": "props-midweek",
    "w": 145,
-   "l": 137,
+   "l": 141,
    "p": 0,
-   "units": 7.13,
-   "roi": 5.1,
+   "units": 5.13,
+   "roi": 3.6,
    "clv": null,
    "beat": null,
    "n_clv": 0,
    "clv_any": 0.4,
-   "n_clv_any": 269
+   "n_clv_any": 273
   },
   {
    "type": "Game-day picks, rules v2",
