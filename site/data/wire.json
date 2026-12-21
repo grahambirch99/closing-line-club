@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "at": "2026-12-21T20:50:05.499108+00:00",
+   "kind": "qb",
+   "source": "rapsheet",
+   "text": "Steelers coach Mike McCarthy announced that Mason Rudolph has a multi-week hamstring injury, which means Will Howard will start moving forward. Injury creates a big opportunity."
+  },
+  {
+   "at": "2026-12-21T20:31:42.076265+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Mason Rudolph (PIT QB) status questionable -> out [Hamstring]"
+  },
+  {
+   "at": "2026-12-21T20:31:42.076265+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Falcons coach Kevin Stefanski says Drake London is in the concussion protocol, while RB Bijan Robinson got good results from tests, but his knee is stiff. They know he'll do everything he can to get on the field."
+  },
+  {
+   "at": "2026-12-21T20:31:42.076265+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Coen: Trevor Lawrence still in concussion protocol"
+  },
+  {
+   "at": "2026-12-21T20:31:42.076265+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Drake London lands in concussion protocol"
+  },
+  {
    "at": "2026-12-21T03:42:04.580111+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -149,36 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Jeremiyah Love (ankle) officially questionable"
-  },
-  {
-   "at": "2026-12-18T21:26:36.714389+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Malik Willis (groin) questionable for Week 15"
-  },
-  {
-   "at": "2026-12-18T18:32:17.398074+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Browns RB Quinshon Judkins has been ruled out for the second straight week with a concussion."
-  },
-  {
-   "at": "2026-12-18T18:32:17.398074+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Denzel Boston (concussion/quad) questionable"
-  },
-  {
-   "at": "2026-12-18T18:25:36.781313+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Browns rule out Quinshon Judkins (concussion)"
-  },
-  {
-   "at": "2026-12-18T18:13:13.566103+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Darren Waller (knee) doubtful vs. Bengals"
   }
  ]
 }
