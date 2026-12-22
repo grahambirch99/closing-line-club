@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-22T18:27:13.848021+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Taylor: Joe Burrow limited with 'general soreness'"
+  },
+  {
+   "at": "2026-12-22T18:27:13.848021+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Sione Vaki clears concussion protocol"
+  },
+  {
    "at": "2026-12-21T20:50:05.499108+00:00",
    "kind": "qb",
    "source": "rapsheet",
@@ -167,18 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Pelissero: Patrick Mahomes (hamstring) to start"
-  },
-  {
-   "at": "2026-12-18T21:48:24.733506+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Rhamondre Stevenson, TreVeyon Henderson limited"
-  },
-  {
-   "at": "2026-12-18T21:38:46.299385+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Jeremiyah Love (ankle) officially questionable"
   }
  ]
 }
