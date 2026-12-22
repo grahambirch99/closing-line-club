@@ -1,15 +1,15 @@
 {
  "season": {
-  "w": 241,
-  "l": 230,
+  "w": 243,
+  "l": 232,
   "p": 0,
-  "units": 5.45,
-  "roi": 2.1,
+  "units": 5.71,
+  "roi": 2.2,
   "clv": 1.03,
   "beat": 70,
   "n_clv": 93,
-  "clv_any": 0.66,
-  "n_clv_any": 419
+  "clv_any": 0.69,
+  "n_clv_any": 422
  },
  "real_money": {
   "w": 125,
@@ -3023,6 +3023,30 @@
    "week": 15,
    "label": "Jahmyr Gibbs: Under 23.5 receiving yards",
    "units": 5.45
+  },
+  {
+   "id": "pp-263-1381",
+   "week": 15,
+   "label": "Cyrus Allen: Under 1.5 receptions",
+   "units": 5.88
+  },
+  {
+   "id": "pp-267-1465",
+   "week": 15,
+   "label": "DeMario Douglas: Under 22.5 receiving yards",
+   "units": 5.38
+  },
+  {
+   "id": "pp-267-1474",
+   "week": 15,
+   "label": "Xavier Worthy: Under 1.5 receptions",
+   "units": 5.71
+  },
+  {
+   "id": "wind-b2759105c27a25289ea1938f290c50fd-37.5",
+   "week": 15,
+   "label": "Patriots at Chiefs: Under 37.5 points",
+   "units": 5.71
   }
  ],
  "clv_by_week": [
@@ -3071,16 +3095,16 @@
   {
    "type": "Mid-week props model",
    "id": "props-midweek",
-   "w": 146,
-   "l": 142,
+   "w": 148,
+   "l": 143,
    "p": 0,
-   "units": 5.17,
-   "roi": 3.6,
+   "units": 5.43,
+   "roi": 3.7,
    "clv": null,
    "beat": null,
    "n_clv": 0,
-   "clv_any": 0.37,
-   "n_clv_any": 275
+   "clv_any": 0.42,
+   "n_clv_any": 278
   },
   {
    "type": "Game-day picks, rules v2",
@@ -3128,7 +3152,7 @@
    "type": "Wind Unders angle",
    "id": "wind",
    "w": 19,
-   "l": 7,
+   "l": 8,
    "p": 0,
    "units": 0,
    "roi": null,
