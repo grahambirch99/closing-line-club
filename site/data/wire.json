@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-22T23:42:05.583418+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Saquon Barkley (neck) still DNP Tuesday"
+  },
+  {
    "at": "2026-12-22T21:27:39.894064+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rapsheet",
    "text": "Sources: The Dolphins are activating QB Malik Willis from Injured Reserve and he\u2019ll start against his old team, the Packers. Willis had his second good week of work and now returns."
-  },
-  {
-   "at": "2026-12-19T20:36:28.812118+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Darius Cooper, Dallas Goedert officially inactive"
   }
  ]
 }
