@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "at": "2026-12-23T22:31:23.845609+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jordyn Tyson (knee) limited to begin Week 16"
+  },
+  {
+   "at": "2026-12-23T22:19:12.873639+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Quinshon Judkins (concussion) practicing in full"
+  },
+  {
+   "at": "2026-12-23T22:13:07.055826+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "KC Concepcion (knee) limited to begin Week 16"
+  },
+  {
+   "at": "2026-12-23T22:13:07.055826+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Zach Charbonnet (concussion) misses practice again"
+  },
+  {
    "at": "2026-12-23T21:17:05.712770+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -155,30 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Brock Bowers passes concussion check in Week 15"
-  },
-  {
-   "at": "2026-12-20T20:06:39.395838+00:00",
-   "kind": "injury",
-   "source": "rotowire",
-   "text": "Jack Bech: Won't play Sunday"
-  },
-  {
-   "at": "2026-12-20T20:00:34.144287+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Carnell Tate (TEN WR) status questionable -> out [Ankle]"
-  },
-  {
-   "at": "2026-12-20T19:20:11.181567+00:00",
-   "kind": "injury",
-   "source": "rotowire",
-   "text": "Jaylen Wright: Questionable to return Sunday"
-  },
-  {
-   "at": "2026-12-20T19:10:28.410500+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Drake London (ATL WR) status questionable -> out [Concussion]"
   }
  ]
 }
