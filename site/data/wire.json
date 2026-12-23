@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-23T22:59:29.348773+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Trevor Lawrence (concussion) practicing in full"
+  },
+  {
    "at": "2026-12-23T22:31:23.845609+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rapsheet",
    "text": "With Joe Milton\u2019s season likely over because of a high-ankle sprain, the Eagles QB heads into his restricted free agency year after starting six games, throwing for 1,100 yards with 6 TDs, 4 INTs, and an epic win over the Cowboys on Thanksgiving."
-  },
-  {
-   "at": "2026-12-20T23:25:58.577120+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brock Bowers passes concussion check in Week 15"
   }
  ]
 }
