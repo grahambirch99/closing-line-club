@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-23T18:21:18.298860+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Eagles QB Joe Milton\u2019s season is over thanks to his high-ankle sprain, sources said after tests over the last few days. No surgery and a relatively quick recovery, but not enough time to play again in 2026 \u2014 as was expected. It\u2019s Tanner McKee the rest of the way."
+  },
+  {
+   "at": "2026-12-23T18:21:18.298860+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Ollie Gordon limited in Wednesday's practice"
+  },
+  {
+   "at": "2026-12-23T18:21:18.298860+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Carnell Tate (ankle) starts off week with 'DNP'"
+  },
+  {
    "at": "2026-12-23T10:37:49.578298+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Bucky Irving officially inactive vs. Saints"
-  },
-  {
-   "at": "2026-12-20T16:28:46.155779+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Vikings TE TJ Hockenson, questionable with a chest injury and an illness, is slated to play tonight vs the Lions, source says."
-  },
-  {
-   "at": "2026-12-20T16:28:46.155779+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Dolphins RB Ollie Gordon II, questionable with an ankle injury, is not expected to play today, source says."
-  },
-  {
-   "at": "2026-12-20T16:28:46.155779+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Denzel Boston (concussion/quad) expected to play"
   }
  ]
 }
