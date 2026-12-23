@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-23T01:15:44.188234+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Zach Charbonnet (concussion) DNP Tuesday"
+  },
+  {
    "at": "2026-12-23T00:22:45.759794+00:00",
    "kind": "injury",
    "source": "rotowire",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Zach Charbonnet (SEA RB) status healthy -> out [Concussion]"
-  },
-  {
-   "at": "2026-12-19T23:49:36.453011+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Saquon Barkley (PHI RB) status healthy -> out [Shoulder]"
   }
  ]
 }
