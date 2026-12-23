@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-23T10:37:49.578298+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Trevor Lawrence (JAX QB) status out -> questionable [Concussion]"
+  },
+  {
    "at": "2026-12-23T01:15:44.188234+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Denzel Boston (concussion/quad) expected to play"
-  },
-  {
-   "at": "2026-12-20T00:49:12.937641+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Zach Charbonnet (SEA RB) status healthy -> out [Concussion]"
   }
  ]
 }
