@@ -466,3 +466,4 @@
 {"kind": "injury", "team": "", "player": "Samaje Perine", "pos": "", "source": "rotowire", "text": "Samaje Perine: Limited Tuesday due to hip issue", "at": "2026-12-23T00:22:45.759794+00:00"}
 {"kind": "injury", "team": "", "player": "Chase Brown", "pos": "", "source": "rotoworld-fb", "text": "Chase Brown (ankle) listed limited Tuesday", "at": "2026-12-23T00:22:45.759794+00:00"}
 {"kind": "injury", "team": "", "player": "Zach Charbonnet", "pos": "", "source": "rotoworld-fb", "text": "Zach Charbonnet (concussion) DNP Tuesday", "at": "2026-12-23T01:15:44.188234+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "JAX", "player": "Trevor Lawrence", "pos": "QB", "text": "Trevor Lawrence (JAX QB) status out -> questionable [Concussion]", "at": "2026-12-23T10:37:49.578298+00:00"}
