@@ -473,3 +473,4 @@
 {"kind": "injury", "team": "", "player": "Kyle Pitts", "pos": "", "source": "rotoworld-fb", "text": "Kyle Pitts (foot) limited in Wednesday practice", "at": "2026-12-23T19:54:58.134433+00:00"}
 {"kind": "injury", "team": "", "player": "Christian Watson", "pos": "", "source": "rotoworld-fb", "text": "Christian Watson (quad) limited again on Wednesday", "at": "2026-12-23T20:55:00.405164+00:00"}
 {"kind": "injury", "team": "", "player": "Josh Jacobs", "pos": "", "source": "rotoworld-fb", "text": "Josh Jacobs (finger/illness) limited again on Wed.", "at": "2026-12-23T20:58:04.824109+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "PHI", "player": "Saquon Barkley", "pos": "RB", "text": "Saquon Barkley (PHI RB) status questionable -> ir [Neck]", "at": "2026-12-23T21:17:05.712770+00:00"}
