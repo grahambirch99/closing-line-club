@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-23T23:15:36.685897+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brock Bowers (ankle) continues limited Wednesdays"
+  },
+  {
+   "at": "2026-12-23T23:12:30.484254+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Bhayshul Tuten (ankle/foot) limited on Wednesday"
+  },
+  {
    "at": "2026-12-23T22:59:29.348773+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Amon-Ra St. Brown (DET WR) status questionable -> out [Ribs]"
-  },
-  {
-   "at": "2026-12-20T23:29:35.465205+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Kedon Slovis (ARI QB) status questionable -> out [Abdomen]"
-  },
-  {
-   "at": "2026-12-20T23:25:58.577120+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "With Joe Milton\u2019s season likely over because of a high-ankle sprain, the Eagles QB heads into his restricted free agency year after starting six games, throwing for 1,100 yards with 6 TDs, 4 INTs, and an epic win over the Cowboys on Thanksgiving."
   }
  ]
 }
