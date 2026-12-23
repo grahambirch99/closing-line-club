@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-23T21:17:05.712770+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Saquon Barkley (PHI RB) status questionable -> ir [Neck]"
+  },
+  {
    "at": "2026-12-23T20:58:04.824109+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Drake London (ATL WR) status questionable -> out [Concussion]"
-  },
-  {
-   "at": "2026-12-20T16:50:04.668685+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Ollie Gordon II (MIA RB) status questionable -> out [Ankle]"
   }
  ]
 }
