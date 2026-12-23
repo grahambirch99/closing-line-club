@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-23T20:58:04.824109+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Josh Jacobs (finger/illness) limited again on Wed."
+  },
+  {
+   "at": "2026-12-23T20:55:00.405164+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Christian Watson (quad) limited again on Wednesday"
+  },
+  {
    "at": "2026-12-23T19:54:58.134433+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Ollie Gordon II (MIA RB) status questionable -> out [Ankle]"
-  },
-  {
-   "at": "2026-12-20T16:47:02.022666+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Darren Waller (knee) inactive for Week 15"
-  },
-  {
-   "at": "2026-12-20T16:43:59.394609+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Ollie Gordon (ankle) inactive for Week 15"
   }
  ]
 }
