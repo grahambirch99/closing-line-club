@@ -478,3 +478,4 @@
 {"kind": "injury", "team": "", "player": "Zach Charbonnet", "pos": "", "source": "rotoworld-fb", "text": "Zach Charbonnet (concussion) misses practice again", "at": "2026-12-23T22:13:07.055826+00:00"}
 {"kind": "injury", "team": "", "player": "Quinshon Judkins", "pos": "", "source": "rotoworld-fb", "text": "Quinshon Judkins (concussion) practicing in full", "at": "2026-12-23T22:19:12.873639+00:00"}
 {"kind": "injury", "team": "", "player": "Jordyn Tyson", "pos": "", "source": "rotoworld-fb", "text": "Jordyn Tyson (knee) limited to begin Week 16", "at": "2026-12-23T22:31:23.845609+00:00"}
+{"kind": "qb", "team": "JAX", "player": "Trevor Lawrence", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Trevor Lawrence (concussion) practicing in full", "at": "2026-12-23T22:59:29.348773+00:00"}
