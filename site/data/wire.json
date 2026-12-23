@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-23T19:54:58.134433+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Kyle Pitts (foot) limited in Wednesday practice"
+  },
+  {
    "at": "2026-12-23T18:21:18.298860+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Ollie Gordon (ankle) inactive for Week 15"
-  },
-  {
-   "at": "2026-12-20T16:43:59.394609+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Bucky Irving officially inactive vs. Saints"
   }
  ]
 }
