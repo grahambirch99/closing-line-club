@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-24T18:00:36.773511+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Treylon Burks (quad) won't play vs. Vikings"
+  },
+  {
+   "at": "2026-12-24T18:00:36.773511+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jaylen Wright (shoulder) to be limited Thursday"
+  },
+  {
+   "at": "2026-12-24T18:00:36.773511+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Ollie Gordon (ankle) will be limited on Thursday"
+  },
+  {
    "at": "2026-12-24T00:18:14.542256+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Taylor: Joe Burrow limited with 'general soreness'"
-  },
-  {
-   "at": "2026-12-22T18:27:13.848021+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Sione Vaki clears concussion protocol"
-  },
-  {
-   "at": "2026-12-21T20:50:05.499108+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "Steelers coach Mike McCarthy announced that Mason Rudolph has a multi-week hamstring injury, which means Will Howard will start moving forward. Injury creates a big opportunity."
-  },
-  {
-   "at": "2026-12-21T20:31:42.076265+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Mason Rudolph (PIT QB) status questionable -> out [Hamstring]"
   }
  ]
 }
