@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-24T22:37:28.750191+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brock Bowers full, Michael Mayer DNP on Thursday"
+  },
+  {
+   "at": "2026-12-24T22:28:18.484182+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Amon-Ra St. Brown has broken rib, DNP on Thu."
+  },
+  {
+   "at": "2026-12-24T22:22:11.641718+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jeremiyah Love (ankle) officially limited again"
+  },
+  {
    "at": "2026-12-24T21:29:06.880887+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Zach Charbonnet (concussion) DNP Tuesday"
-  },
-  {
-   "at": "2026-12-23T00:22:45.759794+00:00",
-   "kind": "injury",
-   "source": "rotowire",
-   "text": "Samaje Perine: Limited Tuesday due to hip issue"
-  },
-  {
-   "at": "2026-12-23T00:22:45.759794+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Chase Brown (ankle) listed limited Tuesday"
-  },
-  {
-   "at": "2026-12-22T23:42:05.583418+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Saquon Barkley (neck) still DNP Tuesday"
   }
  ]
 }
