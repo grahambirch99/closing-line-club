@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-24T00:18:14.542256+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tank Dell (abdomen) questionable for Week 16"
+  },
+  {
    "at": "2026-12-23T23:53:14.129548+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Mason Rudolph (PIT QB) status questionable -> out [Hamstring]"
-  },
-  {
-   "at": "2026-12-21T20:31:42.076265+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Falcons coach Kevin Stefanski says Drake London is in the concussion protocol, while RB Bijan Robinson got good results from tests, but his knee is stiff. They know he'll do everything he can to get on the field."
   }
  ]
 }
