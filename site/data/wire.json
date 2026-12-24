@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-24T21:07:09.516810+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Seahawks rule out Zach Charbonnet (concussion)"
+  },
+  {
+   "at": "2026-12-24T20:48:54.074990+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Chase Brown (ankle) upgrades to full, questionable"
+  },
+  {
    "at": "2026-12-24T20:04:56.652898+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "T.J. Hockenson (chest) limited on Tuesday"
-  },
-  {
-   "at": "2026-12-22T21:27:39.894064+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Aaron Jones (knee) limited on Tuesday"
-  },
-  {
-   "at": "2026-12-22T21:18:28.815444+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Josh Jacobs (finger/illness) limited on Tuesday"
   }
  ]
 }
