@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "at": "2026-12-25T20:42:31.439936+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Bijan Robinson (ATL RB) status questionable -> out [Knee]"
+  },
+  {
+   "at": "2026-12-25T20:42:31.439936+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Drake London (ATL WR) status questionable -> out [Concussion]"
+  },
+  {
+   "at": "2026-12-25T20:42:31.439936+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Drake London (concussion) out for Week 16"
+  },
+  {
+   "at": "2026-12-25T20:42:31.439936+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Bijan Robinson (knee) ruled out for Week 16"
+  },
+  {
    "at": "2026-12-25T20:11:28.120193+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -155,30 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Saquon Barkley (PHI RB) status questionable -> ir [Neck]"
-  },
-  {
-   "at": "2026-12-23T20:58:04.824109+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Josh Jacobs (finger/illness) limited again on Wed."
-  },
-  {
-   "at": "2026-12-23T20:55:00.405164+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Christian Watson (quad) limited again on Wednesday"
-  },
-  {
-   "at": "2026-12-23T19:54:58.134433+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Kyle Pitts (foot) limited in Wednesday practice"
-  },
-  {
-   "at": "2026-12-23T18:21:18.298860+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Eagles QB Joe Milton\u2019s season is over thanks to his high-ankle sprain, sources said after tests over the last few days. No surgery and a relatively quick recovery, but not enough time to play again in 2026 \u2014 as was expected. It\u2019s Tanner McKee the rest of the way."
   }
  ]
 }
