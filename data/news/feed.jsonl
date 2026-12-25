@@ -503,3 +503,5 @@
 {"kind": "injury", "source": "sleeper", "team": "ATL", "player": "Drake London", "pos": "WR", "text": "Drake London (ATL WR) status questionable -> out [Concussion]", "at": "2026-12-25T20:42:31.439936+00:00"}
 {"kind": "injury", "team": "", "player": "Drake London", "pos": "", "source": "rotoworld-fb", "text": "Drake London (concussion) out for Week 16", "at": "2026-12-25T20:42:31.439936+00:00"}
 {"kind": "injury", "team": "", "player": "Bijan Robinson", "pos": "", "source": "rotoworld-fb", "text": "Bijan Robinson (knee) ruled out for Week 16", "at": "2026-12-25T20:42:31.439936+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "SF", "player": "Mike Evans", "pos": "WR", "text": "Mike Evans (SF WR) status questionable -> out [Achilles]", "at": "2026-12-25T21:10:35.601779+00:00"}
+{"kind": "injury", "team": "", "player": "Jalen Coker", "pos": "", "source": "rotoworld-fb", "text": "Jalen Coker (quad) ruled out vs. Steelers Week 16", "at": "2026-12-25T21:13:39.417933+00:00"}
