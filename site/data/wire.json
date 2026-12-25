@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-25T21:29:31.098195+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Mike Evans (Achilles) ruled out vs. Chiefs"
+  },
+  {
+   "at": "2026-12-25T21:23:26.141961+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Deebo Samuel (shoulder) out for Week 16"
+  },
+  {
    "at": "2026-12-25T21:13:39.417933+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Jordyn Tyson (knee) limited to begin Week 16"
-  },
-  {
-   "at": "2026-12-23T22:19:12.873639+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Quinshon Judkins (concussion) practicing in full"
-  },
-  {
-   "at": "2026-12-23T22:13:07.055826+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "KC Concepcion (knee) limited to begin Week 16"
   }
  ]
 }
