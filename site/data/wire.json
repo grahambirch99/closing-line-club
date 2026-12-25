@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-25T20:11:28.120193+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Carnell Tate (TEN WR) status questionable -> out [Ankle]"
+  },
+  {
+   "at": "2026-12-25T20:11:28.120193+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Carnell Tate (ankle) officially out for Week 16"
+  },
+  {
+   "at": "2026-12-25T20:02:17.566540+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Quinshon Judkins (concussion) to return Week 16"
+  },
+  {
    "at": "2026-12-25T18:00:41.603910+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rapsheet",
    "text": "Eagles QB Joe Milton\u2019s season is over thanks to his high-ankle sprain, sources said after tests over the last few days. No surgery and a relatively quick recovery, but not enough time to play again in 2026 \u2014 as was expected. It\u2019s Tanner McKee the rest of the way."
-  },
-  {
-   "at": "2026-12-23T18:21:18.298860+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Ollie Gordon limited in Wednesday's practice"
-  },
-  {
-   "at": "2026-12-23T18:21:18.298860+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Carnell Tate (ankle) starts off week with 'DNP'"
-  },
-  {
-   "at": "2026-12-23T10:37:49.578298+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Trevor Lawrence (JAX QB) status out -> questionable [Concussion]"
   }
  ]
 }
