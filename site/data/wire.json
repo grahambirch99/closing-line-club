@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-25T21:13:39.417933+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jalen Coker (quad) ruled out vs. Steelers Week 16"
+  },
+  {
+   "at": "2026-12-25T21:10:35.601779+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Mike Evans (SF WR) status questionable -> out [Achilles]"
+  },
+  {
    "at": "2026-12-25T20:42:31.439936+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "KC Concepcion (knee) limited to begin Week 16"
-  },
-  {
-   "at": "2026-12-23T22:13:07.055826+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Zach Charbonnet (concussion) misses practice again"
-  },
-  {
-   "at": "2026-12-23T21:17:05.712770+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Saquon Barkley (PHI RB) status questionable -> ir [Neck]"
   }
  ]
 }
