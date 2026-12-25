@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-25T18:00:41.603910+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "The Seahawks are planning to elevate RB Joe Mixon from the practice squad for tonight\u2019s against the Rams \u2014 his first game since the playoffs after the 2024 season. Emmanuel Wilson should be the lead back, with both Zach Charbonnet (concussion) and Jadarian Price (ACL) out."
+  },
+  {
    "at": "2026-12-24T22:37:28.750191+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "sleeper",
    "text": "Trevor Lawrence (JAX QB) status out -> questionable [Concussion]"
-  },
-  {
-   "at": "2026-12-23T01:15:44.188234+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Zach Charbonnet (concussion) DNP Tuesday"
   }
  ]
 }
