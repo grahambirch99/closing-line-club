@@ -507,3 +507,4 @@
 {"kind": "injury", "team": "", "player": "Jalen Coker", "pos": "", "source": "rotoworld-fb", "text": "Jalen Coker (quad) ruled out vs. Steelers Week 16", "at": "2026-12-25T21:13:39.417933+00:00"}
 {"kind": "injury", "team": "", "player": "Deebo Samuel", "pos": "", "source": "rotoworld-fb", "text": "Deebo Samuel (shoulder) out for Week 16", "at": "2026-12-25T21:23:26.141961+00:00"}
 {"kind": "injury", "team": "", "player": "Mike Evans", "pos": "", "source": "rotoworld-fb", "text": "Mike Evans (Achilles) ruled out vs. Chiefs", "at": "2026-12-25T21:29:31.098195+00:00"}
+{"kind": "injury", "source": "sleeper", "team": "PIT", "player": "Pat Freiermuth", "pos": "TE", "text": "Pat Freiermuth (PIT TE) status questionable -> out [Knee]", "at": "2026-12-26T17:32:24.447844+00:00"}
