@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-26T17:32:24.447844+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Pat Freiermuth (PIT TE) status questionable -> out [Knee]"
+  },
+  {
    "at": "2026-12-25T21:29:31.098195+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Trevor Lawrence (concussion) practicing in full"
-  },
-  {
-   "at": "2026-12-23T22:31:23.845609+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Jordyn Tyson (knee) limited to begin Week 16"
   }
  ]
 }
