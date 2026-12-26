@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-26T20:14:55.400076+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Chase Brown (CIN RB) status questionable -> out [Ankle]"
+  },
+  {
+   "at": "2026-12-26T20:11:52.572107+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Chase Brown (ankle) ruled out for Week 16"
+  },
+  {
+   "at": "2026-12-26T20:05:46.877371+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Bengals RB Chase Brown is officially inactive. He has been dealing with an ankle injury."
+  },
+  {
    "at": "2026-12-26T17:32:24.447844+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -161,24 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Aaron Jones (knee) limited again Wednesday"
-  },
-  {
-   "at": "2026-12-23T23:15:36.685897+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Brock Bowers (ankle) continues limited Wednesdays"
-  },
-  {
-   "at": "2026-12-23T23:12:30.484254+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Bhayshul Tuten (ankle/foot) limited on Wednesday"
-  },
-  {
-   "at": "2026-12-23T22:59:29.348773+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Trevor Lawrence (concussion) practicing in full"
   }
  ]
 }
