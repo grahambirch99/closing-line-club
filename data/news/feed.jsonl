@@ -514,3 +514,4 @@
 {"kind": "qb", "source": "sleeper", "team": "NYJ", "player": "Geno Smith", "pos": "QB", "text": "Geno Smith (NYJ QB) status questionable -> out [Knee]", "at": "2026-12-27T19:55:32.402448+00:00"}
 {"kind": "qb", "team": "NYJ", "player": "Geno Smith", "pos": "QB", "strong": true, "source": "rotoworld-fb", "text": "Geno Smith (knee) ruled out vs. Patriots", "at": "2026-12-27T19:59:08.527621+00:00"}
 {"kind": "qb", "team": "PIT", "player": "Will Howard", "pos": "QB", "strong": true, "source": "rotoworld-fb", "text": "Will Howard benched during four-pick debut vs. CAR", "at": "2026-12-27T21:19:52.547106+00:00"}
+{"kind": "qb", "team": "PIT", "player": "", "pos": "QB", "strong": true, "source": "rapsheet", "text": "Steelers QB Drew Allar will start next week, coach Mike McCarthy told reporters. They began the season with four QBs and now the fourth will get a start.", "at": "2026-12-27T22:06:43.817674+00:00"}
