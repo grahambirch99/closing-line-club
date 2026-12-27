@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-27T19:59:08.527621+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Geno Smith (knee) ruled out vs. Patriots"
+  },
+  {
    "at": "2026-12-27T19:55:32.402448+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Rhamondre Stevenson (knee) limited Wednesday"
-  },
-  {
-   "at": "2026-12-23T23:44:02.648630+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Pat Freiermuth DNP Wednesday with new knee injury"
   }
  ]
 }
