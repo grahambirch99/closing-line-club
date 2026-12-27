@@ -511,3 +511,4 @@
 {"kind": "injury", "team": "", "player": "Chase Brown", "pos": "", "source": "rapsheet", "text": "Bengals RB Chase Brown is officially inactive. He has been dealing with an ankle injury.", "at": "2026-12-26T20:05:46.877371+00:00"}
 {"kind": "injury", "team": "", "player": "Chase Brown", "pos": "", "source": "rotoworld-fb", "text": "Chase Brown (ankle) ruled out for Week 16", "at": "2026-12-26T20:11:52.572107+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "CIN", "player": "Chase Brown", "pos": "RB", "text": "Chase Brown (CIN RB) status questionable -> out [Ankle]", "at": "2026-12-26T20:14:55.400076+00:00"}
+{"kind": "qb", "source": "sleeper", "team": "NYJ", "player": "Geno Smith", "pos": "QB", "text": "Geno Smith (NYJ QB) status questionable -> out [Knee]", "at": "2026-12-27T19:55:32.402448+00:00"}
