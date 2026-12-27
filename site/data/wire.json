@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-27T21:19:52.547106+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Will Howard benched during four-pick debut vs. CAR"
+  },
+  {
    "at": "2026-12-27T19:59:08.527621+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Tank Dell (abdomen) questionable for Week 16"
-  },
-  {
-   "at": "2026-12-23T23:53:14.129548+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Rhamondre Stevenson (knee) limited Wednesday"
   }
  ]
 }
