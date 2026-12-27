@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-27T22:06:43.817674+00:00",
+   "kind": "qb",
+   "source": "rapsheet",
+   "text": "Steelers QB Drew Allar will start next week, coach Mike McCarthy told reporters. They began the season with four QBs and now the fourth will get a start."
+  },
+  {
    "at": "2026-12-27T21:19:52.547106+00:00",
    "kind": "qb",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Ollie Gordon (ankle) will be limited on Thursday"
-  },
-  {
-   "at": "2026-12-24T00:18:14.542256+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Tank Dell (abdomen) questionable for Week 16"
   }
  ]
 }
