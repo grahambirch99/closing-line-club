@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-27T19:55:32.402448+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Geno Smith (NYJ QB) status questionable -> out [Knee]"
+  },
+  {
    "at": "2026-12-26T20:14:55.400076+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Pat Freiermuth DNP Wednesday with new knee injury"
-  },
-  {
-   "at": "2026-12-23T23:34:50.888167+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Aaron Jones (knee) limited again Wednesday"
   }
  ]
 }
