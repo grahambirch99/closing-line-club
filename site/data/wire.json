@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-28T22:17:28.580364+00:00",
+   "kind": "qb",
+   "source": "sleeper",
+   "text": "Malik Willis (MIA QB) status questionable -> out [Abdomen]"
+  },
+  {
    "at": "2026-12-28T22:04:46.592615+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Seahawks rule out Zach Charbonnet (concussion)"
-  },
-  {
-   "at": "2026-12-24T20:48:54.074990+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Chase Brown (ankle) upgrades to full, questionable"
   }
  ]
 }
