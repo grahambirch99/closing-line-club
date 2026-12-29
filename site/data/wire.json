@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-29T17:00:13.820162+00:00",
+   "kind": "qb",
+   "source": "rapsheet",
+   "text": "The Giants now have seen their second starting QB suffer a significant injury. JJ McCarthy joins Jaxson Dart in watching Week 17 on the sidelines"
+  },
+  {
+   "at": "2026-12-29T17:00:13.820162+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Giants QB JJ McCarthy has a fractured thumb that will sideline him and could require surgery, sources tell ESPN and NFL Network. Medical evaluations are still ongoing, but it\u2019s Jameis Winston vs. the Cowboys moving forward."
+  },
+  {
    "at": "2026-12-28T23:54:37.194131+00:00",
    "kind": "injury",
    "source": "rapsheet",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Brock Bowers full, Michael Mayer DNP on Thursday"
-  },
-  {
-   "at": "2026-12-24T22:28:18.484182+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Amon-Ra St. Brown has broken rib, DNP on Thu."
-  },
-  {
-   "at": "2026-12-24T22:22:11.641718+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Jeremiyah Love (ankle) officially limited again"
   }
  ]
 }
