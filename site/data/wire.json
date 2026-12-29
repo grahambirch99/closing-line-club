@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-28T23:54:37.194131+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, sources say. The QB returned after rehab, but surgery was always on the table and is now necessary. His work for 2027 begins immediately."
+  },
+  {
+   "at": "2026-12-28T23:54:37.194131+00:00",
+   "kind": "qb",
+   "source": "rapsheet",
+   "text": "Jets QB Geno Smith suffered a low-grade MCL sprain, source said after his tests today. His status will be determined later in the week. But not ruled out vs the Vikings."
+  },
+  {
    "at": "2026-12-28T22:17:28.580364+00:00",
    "kind": "qb",
    "source": "sleeper",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Jeremiyah Love (ankle) officially limited again"
-  },
-  {
-   "at": "2026-12-24T21:29:06.880887+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Bhayshul Tuten (ankle/foot) limited on Thursday"
-  },
-  {
-   "at": "2026-12-24T21:07:09.516810+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Seahawks rule out Zach Charbonnet (concussion)"
   }
  ]
 }
