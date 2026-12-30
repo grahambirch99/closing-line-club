@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-30T23:15:48.126911+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "DeVonta Smith DNP with new calf injury Wednesday"
+  },
+  {
    "at": "2026-12-30T22:47:42.148039+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Deebo Samuel (shoulder) out for Week 16"
-  },
-  {
-   "at": "2026-12-25T21:13:39.417933+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Jalen Coker (quad) ruled out vs. Steelers Week 16"
   }
  ]
 }
