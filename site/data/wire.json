@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "at": "2026-12-30T00:55:05.496240+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Travis Hunter (thumb) gets limited estimation"
+  },
+  {
+   "at": "2026-12-30T00:48:59.634287+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Josh Cameron (neck) limited Tuesday"
+  },
+  {
+   "at": "2026-12-30T00:45:56.181883+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Brian Thomas (hamstring) DNP on Tuesday"
+  },
+  {
+   "at": "2026-12-30T00:42:53.302343+00:00",
+   "kind": "injury",
+   "source": "rotowire",
+   "text": "Brian Thomas: Estimated as DNP in walkthrough"
+  },
+  {
    "at": "2026-12-29T23:52:48.144086+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -155,30 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Drake London (ATL WR) status questionable -> out [Concussion]"
-  },
-  {
-   "at": "2026-12-25T20:42:31.439936+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Drake London (concussion) out for Week 16"
-  },
-  {
-   "at": "2026-12-25T20:42:31.439936+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Bijan Robinson (knee) ruled out for Week 16"
-  },
-  {
-   "at": "2026-12-25T20:11:28.120193+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Carnell Tate (TEN WR) status questionable -> out [Ankle]"
-  },
-  {
-   "at": "2026-12-25T20:11:28.120193+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Carnell Tate (ankle) officially out for Week 16"
   }
  ]
 }
