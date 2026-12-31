@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-31T22:27:26.085286+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
    "at": "2026-12-31T21:25:26.200478+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Will Howard benched during four-pick debut vs. CAR"
-  },
-  {
-   "at": "2026-12-27T19:59:08.527621+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Geno Smith (knee) ruled out vs. Patriots"
   }
  ]
 }
