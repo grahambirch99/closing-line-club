@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-31T23:39:10.980672+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "Christian McCaffrey (SF RB) status questionable -> doubtful [Abdomen]"
+  },
+  {
+   "at": "2026-12-31T23:23:56.514915+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
    "at": "2026-12-31T23:23:17.736625+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rapsheet",
    "text": "Giants QB JJ McCarthy has a fractured thumb that will sideline him and could require surgery, sources tell ESPN and NFL Network. Medical evaluations are still ongoing, but it\u2019s Jameis Winston vs. the Cowboys moving forward."
-  },
-  {
-   "at": "2026-12-28T23:54:37.194131+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, sources say. The QB returned after rehab, but surgery was always on the table and is now necessary. His work for 2027 begins immediately."
-  },
-  {
-   "at": "2026-12-28T23:54:37.194131+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "Jets QB Geno Smith suffered a low-grade MCL sprain, source said after his tests today. His status will be determined later in the week. But not ruled out vs the Vikings."
   }
  ]
 }
