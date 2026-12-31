@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2026-12-31T20:57:26.334162+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Drake London (concussion) upgrades to full on Thu."
+  },
+  {
+   "at": "2026-12-31T20:39:04.172708+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "For Chiefs-Chargers on Saturday night: -- Chiefs WR Xavier Worthy ruled out, while R Mason Thomas and L'Jarius Sneed are questionable. -- Chargers WR Tre' Harris and CB Deane Leonard are questionable, LB Daiyan Henley is out."
+  },
+  {
    "at": "2026-12-31T20:17:15.408848+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Chase Brown (ankle) ruled out for Week 16"
-  },
-  {
-   "at": "2026-12-26T20:05:46.877371+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Bengals RB Chase Brown is officially inactive. He has been dealing with an ankle injury."
-  },
-  {
-   "at": "2026-12-26T17:32:24.447844+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Pat Freiermuth (PIT TE) status questionable -> out [Knee]"
   }
  ]
 }
