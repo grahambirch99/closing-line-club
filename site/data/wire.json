@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "at": "2026-12-31T23:23:17.736625+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
+   "at": "2026-12-31T23:20:13.996165+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
+   "at": "2026-12-31T23:17:10.758582+00:00",
+   "kind": "injury",
+   "source": "rapsheet",
+   "text": "49ers RB Christian McCaffrey did not practice today because of what the team is calling a kidney issue."
+  },
+  {
+   "at": "2026-12-31T23:17:10.758582+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
+   "at": "2026-12-31T23:14:06.884622+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
+   "at": "2026-12-31T23:11:03.342776+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
+   "at": "2026-12-31T23:07:59.937117+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Trey McBride (knee) limited again on Thursday"
+  },
+  {
    "at": "2026-12-31T22:27:26.085286+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -137,48 +179,6 @@
    "kind": "qb",
    "source": "rapsheet",
    "text": "Jets QB Geno Smith suffered a low-grade MCL sprain, source said after his tests today. His status will be determined later in the week. But not ruled out vs the Vikings."
-  },
-  {
-   "at": "2026-12-28T22:17:28.580364+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Malik Willis (MIA QB) status questionable -> out [Abdomen]"
-  },
-  {
-   "at": "2026-12-28T22:04:46.592615+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Malik Willis to have surgery, miss end of season"
-  },
-  {
-   "at": "2026-12-28T03:21:23.709076+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Christian McCaffrey limited to 47 yards, 5 catches"
-  },
-  {
-   "at": "2026-12-27T23:52:37.273944+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Jaguars star CB/WR Travis Hunter will be out tonight against the Cowboys, source said. He was limited this week with a thumb injury."
-  },
-  {
-   "at": "2026-12-27T23:02:29.338233+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Mike Washington (concussion) ruled out in Week 16"
-  },
-  {
-   "at": "2026-12-27T22:06:43.817674+00:00",
-   "kind": "qb",
-   "source": "rapsheet",
-   "text": "Steelers QB Drew Allar will start next week, coach Mike McCarthy told reporters. They began the season with four QBs and now the fourth will get a start."
-  },
-  {
-   "at": "2026-12-27T21:19:52.547106+00:00",
-   "kind": "qb",
-   "source": "rotoworld-fb",
-   "text": "Will Howard benched during four-pick debut vs. CAR"
   }
  ]
 }
