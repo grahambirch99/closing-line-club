@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "at": "2026-12-31T21:25:26.200478+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "CeeDee Lamb (concussion) misses practice again"
+  },
+  {
+   "at": "2026-12-31T21:16:18.185019+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Geno Smith (knee) remains limited Thursday"
+  },
+  {
+   "at": "2026-12-31T21:07:10.026955+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Stefon Diggs questionable after limited session"
+  },
+  {
    "at": "2026-12-31T20:57:26.334162+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -161,24 +179,6 @@
    "kind": "qb",
    "source": "rotoworld-fb",
    "text": "Geno Smith (knee) ruled out vs. Patriots"
-  },
-  {
-   "at": "2026-12-27T19:55:32.402448+00:00",
-   "kind": "qb",
-   "source": "sleeper",
-   "text": "Geno Smith (NYJ QB) status questionable -> out [Knee]"
-  },
-  {
-   "at": "2026-12-26T20:14:55.400076+00:00",
-   "kind": "injury",
-   "source": "sleeper",
-   "text": "Chase Brown (CIN RB) status questionable -> out [Ankle]"
-  },
-  {
-   "at": "2026-12-26T20:11:52.572107+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Chase Brown (ankle) ruled out for Week 16"
   }
  ]
 }
