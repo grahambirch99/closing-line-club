@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-31T00:02:49.408891+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Emanuel Wilson (shoulder) limited Wednesday"
+  },
+  {
    "at": "2026-12-30T23:15:48.126911+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Mike Evans (Achilles) ruled out vs. Chiefs"
-  },
-  {
-   "at": "2026-12-25T21:23:26.141961+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Deebo Samuel (shoulder) out for Week 16"
   }
  ]
 }
