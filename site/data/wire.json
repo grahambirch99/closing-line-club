@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2026-12-31T20:17:15.408848+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Tre' Harris (back) questionable for Week 17"
+  },
+  {
    "at": "2026-12-31T00:02:49.408891+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "sleeper",
    "text": "Pat Freiermuth (PIT TE) status questionable -> out [Knee]"
-  },
-  {
-   "at": "2026-12-25T21:29:31.098195+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Mike Evans (Achilles) ruled out vs. Chiefs"
   }
  ]
 }
