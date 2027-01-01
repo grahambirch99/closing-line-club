@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2027-01-01T21:56:31.211888+00:00",
+   "kind": "qb",
+   "source": "rotoworld-fb",
+   "text": "Tommy DeVito (chest) questionable against Broncos"
+  },
+  {
+   "at": "2027-01-01T21:53:28.397549+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Rhamondre Stevenson (knee) questionable vs. DEN"
+  },
+  {
    "at": "2027-01-01T21:25:20.519103+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "DeVonta Smith DNP with new calf injury Wednesday"
-  },
-  {
-   "at": "2026-12-30T22:47:42.148039+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Kyle Pitts (foot) limited in Wednesday practice"
-  },
-  {
-   "at": "2026-12-30T21:51:18.286906+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Dalton Kincaid (hip) limited to begin Week 17"
   }
  ]
 }
