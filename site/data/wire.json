@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2027-01-01T00:13:46.161711+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Zach Charbonnet (concussion) practices fully again"
+  },
+  {
    "at": "2026-12-31T23:39:10.980672+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "qb",
    "source": "rapsheet",
    "text": "The Giants now have seen their second starting QB suffer a significant injury. JJ McCarthy joins Jaxson Dart in watching Week 17 on the sidelines"
-  },
-  {
-   "at": "2026-12-29T17:00:13.820162+00:00",
-   "kind": "injury",
-   "source": "rapsheet",
-   "text": "Giants QB JJ McCarthy has a fractured thumb that will sideline him and could require surgery, sources tell ESPN and NFL Network. Medical evaluations are still ongoing, but it\u2019s Jameis Winston vs. the Cowboys moving forward."
   }
  ]
 }
