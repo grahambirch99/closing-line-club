@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "at": "2027-01-01T20:57:14.516294+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "Jahmyr Gibbs (ankle) questionable for Week 17"
+  },
+  {
    "at": "2027-01-01T19:11:23.166687+00:00",
    "kind": "injury",
    "source": "sleeper",
@@ -173,12 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Travis Hunter (thumb) gets limited estimation"
-  },
-  {
-   "at": "2026-12-30T00:48:59.634287+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Josh Cameron (neck) limited Tuesday"
   }
  ]
 }
