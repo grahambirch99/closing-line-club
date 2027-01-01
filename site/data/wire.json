@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "at": "2027-01-01T21:25:20.519103+00:00",
+   "kind": "injury",
+   "source": "rotoworld-fb",
+   "text": "CeeDee Lamb (concussion) officially doubtful"
+  },
+  {
+   "at": "2027-01-01T21:19:12.682242+00:00",
+   "kind": "injury",
+   "source": "sleeper",
+   "text": "DeVonta Smith (PHI WR) status questionable -> out [Calf]"
+  },
+  {
    "at": "2027-01-01T20:57:14.516294+00:00",
    "kind": "injury",
    "source": "rotoworld-fb",
@@ -167,18 +179,6 @@
    "kind": "injury",
    "source": "rotoworld-fb",
    "text": "Dalton Kincaid (hip) limited to begin Week 17"
-  },
-  {
-   "at": "2026-12-30T18:50:05.050573+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "CeeDee Lamb remains in NFL's concussion protocol"
-  },
-  {
-   "at": "2026-12-30T00:55:05.496240+00:00",
-   "kind": "injury",
-   "source": "rotoworld-fb",
-   "text": "Travis Hunter (thumb) gets limited estimation"
   }
  ]
 }
