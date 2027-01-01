@@ -562,3 +562,5 @@
 {"kind": "injury", "team": "", "player": "Jahmyr Gibbs", "pos": "", "source": "rotoworld-fb", "text": "Jahmyr Gibbs (ankle) questionable for Week 17", "at": "2027-01-01T20:57:14.516294+00:00"}
 {"kind": "injury", "source": "sleeper", "team": "PHI", "player": "DeVonta Smith", "pos": "WR", "text": "DeVonta Smith (PHI WR) status questionable -> out [Calf]", "at": "2027-01-01T21:19:12.682242+00:00"}
 {"kind": "injury", "team": "", "player": "Ceedee Lamb", "pos": "", "source": "rotoworld-fb", "text": "CeeDee Lamb (concussion) officially doubtful", "at": "2027-01-01T21:25:20.519103+00:00"}
+{"kind": "injury", "team": "", "player": "Rhamondre Stevenson", "pos": "", "source": "rotoworld-fb", "text": "Rhamondre Stevenson (knee) questionable vs. DEN", "at": "2027-01-01T21:53:28.397549+00:00"}
+{"kind": "qb", "team": "NE", "player": "Tommy DeVito", "pos": "QB", "strong": false, "source": "rotoworld-fb", "text": "Tommy DeVito (chest) questionable against Broncos", "at": "2027-01-01T21:56:31.211888+00:00"}
